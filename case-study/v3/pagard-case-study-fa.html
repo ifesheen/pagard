@@ -1,0 +1,523 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<title>پاگرد · کیس‌استادی</title><meta name="viewport" content="width=1600">
+<style>@font-face { font-family: "Estedad"; font-weight: 100 900; src: url("assets/estedad-arabic-wght-normal.woff2") format("woff2"); unicode-range: U+0600-06FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: "Estedad"; font-weight: 100 900; src: url("assets/estedad-latin-wght-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+2190-21FF, U+2713-2715, U+25CF; }
+:root { --ink: #0B0B0F; --l2: #575A70; --l3: #9A9DB0; --sep: #E4E5EC; --fill: #F3F4F8; --blue: #3452FF; --blue-soft: #EEF1FF; --coral: #FF6A4D; --amber: #B84E00; --green: #0A7355; --paper: #FFFFFF; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #DCDDE3; }
+body { font-family: "Estedad", system-ui, sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+.ltr { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+h1, h2, h3, h4, p { margin: 0; }
+.board { width: 1600px; height: 1000px; background: var(--paper); position: relative; overflow: hidden; padding: 64px 80px 56px; display: flex; flex-direction: column; gap: 28px; margin: 0 auto 24px; page-break-after: always; break-after: page; }
+@media print { html, body { background: var(--paper); } .board { margin: 0; } }
+.board::after { content: ""; position: absolute; inset-inline: 80px; bottom: 32px; height: 1px; background: var(--sep); }
+
+/* header: big number, kicker, title, one ink rule (the app's section rule) */
+.bh { display: flex; align-items: flex-end; gap: 28px; border-bottom: 2px solid var(--ink); padding-bottom: 18px; }
+.bn { font-size: 96px; font-weight: 800; line-height: .8; color: var(--blue); letter-spacing: -.02em; }
+.en .bn { letter-spacing: -.04em; }
+.kick { font-size: 15px; font-weight: 600; color: var(--l2); margin-bottom: 6px; }
+.bh h2 { font-size: 44px; font-weight: 800; line-height: 1.15; }
+.lead { font-size: 22px; line-height: 1.75; color: var(--l2); max-width: 30em; }
+.lead2 { font-size: 19px; line-height: 1.85; color: var(--ink); max-width: 62em; }
+.note { font-size: 15px; line-height: 1.8; color: var(--l2); max-width: 70em; }
+.foot { font-size: 13px; line-height: 1.7; color: var(--l2); margin-top: auto; padding-bottom: 6px; }
+.h4 { font-size: 18px; font-weight: 800; margin-bottom: 14px; }
+
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; flex: 1; min-height: 0; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.grid2.mid, .grid3.mid { flex: 0 0 auto; }
+.card { border-top: 1px solid var(--ink); padding-top: 16px; }
+.card h4 { font-size: 19px; font-weight: 800; margin-bottom: 10px; }
+.card p { font-size: 16px; line-height: 1.85; color: var(--l2); }
+.card.accent { border-top: 3px solid var(--blue); }
+.card.accent h4 { color: var(--blue); }
+
+.stats { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--ink); border-bottom: 1px solid var(--sep); }
+.stats div { padding: 22px 0 22px; border-inline-end: 1px solid var(--sep); padding-inline: 20px; }
+.stats div:last-child { border: 0; }
+.stats b { display: block; font-size: 56px; font-weight: 800; line-height: 1.1; color: var(--blue); }
+.stats span { font-size: 16px; color: var(--l2); }
+
+/* cover */
+.cover { flex-direction: row; padding: 0; gap: 0; }
+.cover::after { display: none; }
+.cover-l { flex: 1; padding: 96px 80px 72px; display: flex; flex-direction: column; gap: 26px; }
+.cover-logo { height: 64px; width: auto; align-self: flex-start; }
+.cover h1 { font-size: 54px; line-height: 1.3; font-weight: 800; max-width: 12em; }
+.meta4 { margin: auto 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 20px 40px; border-top: 2px solid var(--ink); padding-top: 22px; }
+.meta4 dt { font-size: 13px; font-weight: 600; color: var(--l2); }
+.meta4 dd { margin: 4px 0 0; font-size: 17px; font-weight: 600; }
+.cover-r { width: 700px; background: var(--blue); position: relative; overflow: hidden; }
+.cover-r .phone { position: absolute; width: 300px; }
+.cover-r .p1 { top: 120px; inset-inline-start: 70px; }
+.cover-r .p2 { top: 220px; inset-inline-start: 350px; }
+
+/* phone frame (iPhone 17 proportions) */
+.phone { position: relative; border-radius: 46px; border: 9px solid var(--ink); background: var(--ink); overflow: hidden; aspect-ratio: 402 / 874; box-shadow: 0 30px 60px -30px rgba(11, 11, 15, .45); }
+.phone img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 37px; }
+.phone .island { position: absolute; top: 10px; left: 50%; width: 31%; height: 3.6%; margin-left: -15.5%; background: #000; border-radius: 20px; }
+.phones { display: flex; gap: 28px; justify-content: center; align-items: flex-start; flex: 1; min-height: 0; }
+.phones .phone { height: 100%; max-height: 640px; width: auto; }
+.phones.five .phone { max-height: 700px; }
+.phones.six .phone { max-height: 560px; }
+.phones.four .phone { max-height: 600px; }
+.ui .phones { align-items: center; }
+.ui.night { background: #0B0B0F; color: #fff; }
+.ui.night .bh { border-color: #F4F4F9; }
+.ui.night .bn { color: #7088FF; }
+.ui.night .kick { color: #9A9DB0; }
+.ui.night .phone { border-color: #2A2C3A; background: #2A2C3A; }
+.ui.night::after { background: #2A2C3A; }
+
+/* process */
+.process { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; border-top: 1px solid var(--ink); flex: 1; }
+.ph { padding: 24px 22px; border-inline-end: 1px solid var(--sep); }
+.ph:nth-child(5) { border: 0; }
+.ph .pw { display: inline-block; font-size: 13px; font-weight: 600; color: var(--blue); background: var(--blue-soft); padding: 4px 10px; border-radius: 6px; }
+.ph h4 { font-size: 24px; font-weight: 800; margin: 18px 0 16px; }
+.ph ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+.ph li { font-size: 16px; color: var(--l2); padding-inline-start: 18px; position: relative; }
+.ph li::before { content: ""; position: absolute; inset-inline-start: 0; top: .7em; width: 7px; height: 7px; border-radius: 50%; background: var(--ink); }
+.ph:nth-child(5) .pw { background: #FFE7E1; color: #BD3A20; }
+
+/* research */
+.find { border-top: 1px solid var(--ink); padding-top: 18px; }
+.find b { font-size: 64px; font-weight: 800; color: var(--blue); line-height: 1.1; }
+.find h4 { font-size: 19px; margin: 6px 0 10px; }
+.find p { font-size: 16px; line-height: 1.85; color: var(--l2); }
+.insight { margin-top: auto; display: flex; gap: 20px; align-items: baseline; background: var(--ink); color: #fff; padding: 22px 28px; border-radius: 14px; font-size: 21px; font-weight: 600; line-height: 1.6; }
+.insight span { color: var(--coral); font-weight: 800; flex: none; }
+
+table { border-collapse: collapse; width: 100%; }
+.cmp th, .cmp td { padding: 13px 12px; border-bottom: 1px solid var(--sep); text-align: center; font-size: 16px; }
+.cmp th { font-size: 15px; font-weight: 800; border-bottom: 2px solid var(--ink); }
+.cmp td:first-child { text-align: start; font-weight: 600; }
+.cmp td { color: var(--l3); }
+.cmp td:not(:first-child) { font-size: 18px; }
+.cmp .us { background: var(--blue-soft); color: var(--blue); font-weight: 800; }
+
+.bar { display: grid; grid-template-columns: 150px 1fr 56px; gap: 14px; align-items: center; margin-bottom: 14px; font-size: 16px; }
+.bar i { height: 26px; background: var(--blue); border-radius: 4px; display: block; }
+.bar.alt i { background: var(--ink); }
+.bar b { font-size: 20px; font-weight: 800; }
+.minis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 26px; border-top: 1px solid var(--ink); padding-top: 18px; }
+.minis b { display: block; font-size: 40px; font-weight: 800; color: var(--blue); }
+.minis span { font-size: 14px; color: var(--l2); line-height: 1.6; }
+
+/* persona */
+.persona { display: grid; grid-template-columns: 360px 1fr; gap: 48px; flex: 1; }
+.pcol { border-inline-end: 1px solid var(--sep); padding-inline-end: 40px; display: flex; flex-direction: column; gap: 12px; }
+.avatar { width: 120px; height: 120px; border-radius: 50%; background: var(--blue-soft); display: grid; place-items: center; }
+.avatar img { width: 62%; }
+.pcol h3 { font-size: 30px; font-weight: 800; }
+.sub { font-size: 16px; color: var(--l2); }
+.badge { align-self: flex-start; font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 8px; }
+.badge.warn { background: #FFF0DB; color: var(--amber); }
+.q { font-size: 19px; line-height: 1.85; font-weight: 600; border-inline-start: 3px solid var(--coral); padding-inline-start: 16px; margin-top: 8px; }
+.pgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 36px; align-content: start; }
+
+.qs { margin: 0; padding-inline-start: 26px; display: grid; gap: 11px; font-size: 16px; line-height: 1.7; }
+.qs li::marker { font-weight: 800; color: var(--blue); }
+.plan { display: grid; gap: 22px; align-content: start; }
+
+.statement { font-size: 30px; line-height: 1.75; font-weight: 600; border-inline-start: 6px solid var(--blue); padding-inline-start: 28px; max-width: 46em; }
+.statement b { color: var(--blue); }
+.principles { margin-top: auto; display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--ink); }
+.principles div { padding: 16px 16px 0 0; display: flex; gap: 10px; align-items: baseline; font-size: 16px; font-weight: 600; }
+.principles b { color: var(--coral); font-size: 22px; }
+
+.matrix { position: relative; border-inline-start: 2px solid var(--ink); border-bottom: 2px solid var(--ink); background: linear-gradient(var(--blue-soft), var(--blue-soft)) no-repeat; background-size: 50% 50%; background-position: right top; }
+.en .matrix { background-position: left top; }
+.matrix .ax { position: absolute; font-size: 13px; font-weight: 600; color: var(--l2); }
+.matrix .ay { top: -26px; inset-inline-start: 0; }
+.matrix .ax2 { bottom: -28px; inset-inline-end: 0; }
+.idea { position: absolute; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font-style: normal; font-size: 14px; font-weight: 800; }
+.idea.in { background: var(--blue); color: #fff; }
+.idea.out { background: var(--sep); color: var(--l2); }
+.ideas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 24px; align-content: start; }
+.ideas li { display: flex; gap: 12px; align-items: center; font-size: 16px; padding: 8px 0; border-bottom: 1px solid var(--sep); }
+.ideas b { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-size: 13px; flex: none; }
+.ideas .in b { background: var(--blue); color: #fff; }
+.ideas .out { color: var(--l3); text-decoration: line-through; }
+.ideas .out b { background: var(--sep); color: var(--l2); }
+
+.tree { display: flex; flex-direction: column; align-items: center; gap: 30px; flex: 1; }
+.root { background: var(--ink); color: #fff; font-size: 20px; font-weight: 800; padding: 12px 40px; border-radius: 10px; }
+.branches { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; width: 100%; border-top: 2px solid var(--ink); padding-top: 26px; }
+.br { display: grid; gap: 10px; align-content: start; }
+.node { background: var(--blue); color: #fff; font-weight: 800; font-size: 18px; padding: 12px 16px; border-radius: 10px; text-align: center; }
+.leaf { border: 1px solid var(--sep); border-radius: 10px; padding: 10px 14px; font-size: 15px; text-align: center; }
+
+.flow { display: flex; flex-wrap: wrap; gap: 10px 0; align-items: center; margin-bottom: 18px; }
+.st { font-size: 15px; font-weight: 600; padding: 12px 18px; border: 1.5px solid var(--ink); border-radius: 10px; position: relative; margin-inline-end: 34px; background: #fff; }
+.st:not(:last-child)::after { content: ""; position: absolute; inset-inline-end: -30px; top: 50%; width: 26px; height: 2px; background: var(--ink); }
+.st.start { background: var(--ink); color: #fff; }
+.st.end { background: var(--blue); color: #fff; border-color: var(--blue); }
+.st.q { border-color: var(--coral); color: #BD3A20; transform: none; border-style: dashed; }
+
+.grid-row { display: flex; gap: 48px; flex: 1; min-height: 0; }
+.grid-row .phones { flex: 1.4; }
+.specs { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 18px 28px; align-content: start; }
+.specs div { border-top: 1px solid var(--ink); padding-top: 10px; }
+.specs b { font-size: 36px; font-weight: 800; color: var(--blue); display: block; }
+.specs span { font-size: 15px; color: var(--l2); }
+.specs .note { grid-column: 1 / -1; }
+
+.names { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.nm { border: 1px solid var(--sep); border-radius: 14px; padding: 22px; }
+.nm b { font-size: 44px; font-weight: 800; color: var(--l3); }
+.nm p { font-size: 15px; line-height: 1.8; color: var(--l2); margin-top: 6px; }
+.nm.win { border: 2px solid var(--blue); }
+.nm.win b { color: var(--blue); }
+.bigidea { background: var(--blue); color: #fff; border-radius: 14px; padding: 30px 34px; display: flex; flex-direction: column; gap: 10px; }
+.bigidea span { font-size: 14px; font-weight: 600; opacity: .8; }
+.bigidea p { font-size: 27px; line-height: 1.6; font-weight: 800; }
+.values { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 28px; }
+.values div { border-top: 1px solid var(--ink); padding-top: 10px; }
+.values b { display: block; font-size: 18px; }
+.values span { font-size: 15px; color: var(--l2); }
+
+.logos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.lg .lgbox { height: 180px; border: 1px solid var(--sep); border-radius: 14px; display: grid; place-items: center; padding: 22px; margin-bottom: 14px; }
+.lg .lgbox img { max-width: 100%; max-height: 110px; }
+.lg h4 { font-size: 17px; margin-bottom: 6px; }
+.lg p { font-size: 14px; line-height: 1.75; color: var(--l2); }
+.lg.win .lgbox { border: 2px solid var(--blue); background: var(--blue-soft); }
+.lg.win h4 { color: var(--blue); }
+.lg.rej { opacity: .75; }
+.v1 { font-size: 64px; font-weight: 800; position: relative; padding-inline-start: 70px; color: #15172B; }
+.v1 i { position: absolute; inset-inline-start: 0; bottom: 18px; width: 54px; height: 54px; border-top: 6px solid var(--blue); border-inline-end: 6px solid var(--blue); clip-path: polygon(0 0, 100% 0, 100% 100%, 66% 100%, 66% 33%, 0 33%); }
+.lg.rej .lgbox { position: relative; }
+.lg.rej .lgbox::after { content: "✕"; position: absolute; top: 10px; inset-inline-end: 14px; color: var(--coral); font-size: 22px; font-weight: 800; }
+.construct { display: flex; gap: 24px; align-items: center; border-top: 1px solid var(--ink); padding-top: 18px; }
+.construct img { width: 150px; flex: none; background: repeating-linear-gradient(0deg, transparent 0 9px, #EEF0F6 9px 10px), repeating-linear-gradient(90deg, transparent 0 9px, #EEF0F6 9px 10px); padding: 14px; border-radius: 10px; }
+.construct img.icon { width: 130px; background: none; padding: 0; border-radius: 28px; }
+.construct h4 { font-size: 18px; margin-bottom: 6px; }
+.construct p { font-size: 15px; line-height: 1.8; color: var(--l2); }
+
+.variants { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
+.vb { height: 170px; border-radius: 14px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; border: 1px solid var(--sep); }
+.vb img { max-width: 70%; max-height: 64px; }
+.vb img.mk { max-height: 54px; }
+.vb img.ic { max-height: 84px; border-radius: 18px; }
+.vb span { font-size: 13px; font-weight: 600; color: var(--l2); }
+.vb.blue { background: var(--blue); border: 0; } .vb.blue span { color: #fff; }
+.vb.dark { background: #0B0B0F; border: 0; } .vb.dark span { color: #9A9DB0; }
+.clear { display: flex; gap: 28px; align-items: center; }
+.cs { padding: 34px; border: 1.5px dashed var(--coral); border-radius: 6px; flex: none; }
+.cs img { height: 64px; display: block; }
+.clear p { font-size: 15px; line-height: 1.85; color: var(--l2); }
+.misuse { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.mu { display: flex; flex-direction: column; gap: 8px; }
+.mb { height: 110px; border: 1px solid var(--sep); border-radius: 10px; display: grid; place-items: center; overflow: hidden; }
+.mb img { height: 40px; transform: var(--t, none); opacity: var(--o, 1); }
+.mu span { font-size: 13px; color: #BD3A20; font-weight: 600; }
+
+.swatches { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
+.sw { display: flex; flex-direction: column; gap: 4px; }
+.sw i { height: 150px; border-radius: 14px; border: 1px solid var(--sep); margin-bottom: 10px; }
+.sw b { font-size: 17px; }
+.sw span { font-size: 14px; color: var(--l2); }
+.tones { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.tones span { font-size: 17px; font-weight: 600; padding: 10px 20px; border-radius: 10px; }
+.daynight { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-content: start; }
+.dn { border-radius: 14px; padding: 26px; height: 140px; display: flex; flex-direction: column; justify-content: space-between; }
+.dn b { font-size: 26px; }
+.dn span { font-size: 13px; direction: ltr; text-align: start; }
+.dn.d { border: 1px solid var(--sep); } .dn.d b { color: var(--blue); }
+.dn.n { background: #0B0B0F; color: #fff; } .dn.n b { color: #7088FF; }
+.daynight .note { grid-column: 1 / -1; }
+
+.typeface b { font-size: 150px; font-weight: 800; line-height: 1.2; display: block; }
+.typeface > span { display: block; font-size: 24px; color: var(--l2); margin-bottom: 8px; }
+.weights { display: flex; gap: 28px; font-size: 26px; margin-top: 22px; border-top: 1px solid var(--ink); padding-top: 16px; }
+.scale div { display: grid; grid-template-columns: 150px 1fr; align-items: baseline; gap: 16px; border-bottom: 1px solid var(--sep); padding: 7px 0; }
+.tk { font-size: 12px; color: var(--l2); font-weight: 600; direction: ltr; text-align: start; }
+.scale p { line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.layers { display: flex; gap: 18px; align-items: stretch; }
+.ly { flex: 1; border: 1px solid var(--sep); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+.ly b { font-size: 52px; font-weight: 800; color: var(--blue); line-height: 1; }
+.ly h4 { font-size: 20px; }
+.ly code { font-family: ui-monospace, Menlo, monospace; font-size: 14px; line-height: 1.8; direction: ltr; text-align: left; background: var(--fill); border-radius: 8px; padding: 12px 14px; }
+.ly p { font-size: 15px; color: var(--l2); }
+.arrow { align-self: center; font-size: 28px; color: var(--l3); }
+.spaces { display: flex; align-items: flex-end; gap: 14px; }
+.spaces div { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 13px; color: var(--l2); }
+.spaces i { display: block; aspect-ratio: 1; background: var(--blue); }
+.radii { display: flex; gap: 16px; }
+.radii div { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 13px; color: var(--l2); }
+.radii i { width: 64px; height: 64px; border: 2px solid var(--ink); display: block; }
+.audit { font-size: 16px; line-height: 2; color: var(--l2); }
+.audit b { color: var(--blue); font-size: 22px; }
+
+.comps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px 26px; flex: 1; min-height: 0; align-content: start; }
+.comps figure { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.cb { border: 1px solid var(--sep); border-radius: 12px; height: 160px; display: grid; place-items: center; padding: 12px; background: #fff; overflow: hidden; }
+.cb img { max-width: 100%; max-height: 136px; object-fit: contain; }
+.comps.two { grid-template-columns: repeat(3, 1fr); flex: 0 0 auto; }
+.comps.two .cb { height: 230px; }
+.cb.pair { grid-template-columns: 1fr 1fr; gap: 10px; background: linear-gradient(to left, #fff 50%, #0B0B0F 50%); }
+.en .cb.pair { background: linear-gradient(to right, #fff 50%, #0B0B0F 50%); }
+.cb.pair img { max-height: 200px; }
+figcaption { font-size: 14px; font-weight: 600; color: var(--l2); }
+.spec th, .spec td, .heur th, .heur td, .cr td { padding: 10px 12px; border-bottom: 1px solid var(--sep); font-size: 15px; text-align: start; }
+.spec th, .heur th { border-bottom: 2px solid var(--ink); font-weight: 800; }
+.spec td:not(:first-child) { font-family: "Estedad", ui-monospace, monospace; color: var(--l2); }
+.heur td { line-height: 1.6; }
+.heur td:first-child { font-weight: 800; width: 180px; }
+.sev { font-size: 13px; font-weight: 600; padding: 3px 10px; border-radius: 6px; }
+.sev.s1 { background: var(--fill); color: var(--l2); }
+.sev.s2 { background: #FFF0DB; color: var(--amber); }
+.sev.s3 { background: #FFE7E1; color: #BD3A20; }
+
+.feat { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; align-content: start; flex: 1; }
+.feat li { border-top: 1px solid var(--ink); padding-top: 10px; font-size: 15px; line-height: 1.8; color: var(--l2); }
+.feat b { display: block; color: var(--ink); font-size: 18px; margin-bottom: 2px; }
+.phones.two .phone { max-height: 700px; }
+
+.ba { display: grid; grid-template-columns: 1fr 380px 1fr; gap: 32px; flex: 1; min-height: 0; }
+.ba .col { display: flex; flex-direction: column; gap: 14px; align-items: center; min-height: 0; }
+.ba .phones .phone { max-height: 640px; }
+.tag2 { font-size: 15px; font-weight: 800; padding: 6px 16px; border-radius: 8px; }
+.tag2.bad { background: #FFE7E1; color: #BD3A20; }
+.tag2.good { background: #E1F5EA; color: var(--green); }
+.why { display: flex; flex-direction: column; gap: 14px; justify-content: center; }
+.why h4 { font-size: 22px; }
+.why p { font-size: 16px; line-height: 1.9; }
+
+.cr td:nth-child(3) { font-weight: 800; }
+.cr td:last-child { font-weight: 800; color: var(--green); }
+.cr .chip { padding: 4px 12px; border-radius: 6px; font-weight: 800; border: 1px solid var(--sep); }
+
+.thanks { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; text-align: center; }
+.thanks img { height: 96px; }
+.thanks h2 { font-size: 64px; font-weight: 800; }
+.thanks p { font-size: 20px; color: var(--l2); }
+.thanks .foot { font-size: 13px; max-width: 70em; margin-top: 40px; }
+.end { background: var(--paper); }
+.tk2 { font-size: 12px; color: var(--amber); margin-bottom: 4px; }
+.heur th, .heur td { font-size: 17px; padding: 15px 14px; }
+.cr td { padding: 9px 12px; }
+.pgrid .card p { font-size: 17px; }
+
+.heur th, .heur td { font-size: 15.5px; padding: 11px 12px; }
+</style></head><body class="fa"><section class="board cover">
+      <div class="cover-l">
+        <img class="cover-logo" src="assets/pagard-logo-fa.svg" alt="Pagard">
+        <p class="kick">کیس‌استادی طراحی محصول · آذر ۱۴۰۵</p>
+        <h1>پاگرد: راهنمای هفتگی هنر، دیزاین و تجربه‌های تازه در تهران</h1>
+        <p class="lead">از ده‌ها پیج و سایت پراکنده تا یک اپ آیفون که هر هفته می‌گوید کجا برویم، با داده‌ی واقعی و منبع هر خبر.</p>
+        <dl class="meta4">
+          <div><dt>نقش</dt><dd>طراح محصول، از پژوهش تا رابط و هویت</dd></div>
+          <div><dt>زمان</dt><dd>۲ آبان تا ۱۰ آذر ۱۴۰۵ (۵ هفته و نیم)</dd></div>
+          <div><dt>پلتفرم</dt><dd>آیفون ۱۷ (iOS) و وب‌اپ نصب‌شدنی</dd></div>
+          <div><dt>ابزار</dt><dd>Figma · HTML/CSS/JS · Xcode · Python · Claude</dd></div>
+        </dl>
+      </div>
+      <div class="cover-r"><div class="phone p1"><img src="shots/home-light.jpg" alt=""><i class="island"></i></div><div class="phone p2"><img src="shots/home-exp-dark.jpg" alt=""><i class="island"></i></div></div></section><section class="board "><header class="bh"><div class="bn">۰۱</div><div><p class="kick">درباره‌ی پروژه</p><h2>مقدمه</h2></div></header>
+      <div class="grid3">
+        <div class="card "><h4>درباره‌ی پروژه</h4><p>پاگرد اپی اطلاع‌رسان است، نه بلیت‌فروش. هر هفته نمایشگاه‌ها، کارگاه‌ها، اجراها و تجربه‌های تازه‌ی تهران را از منبع اصلی جمع می‌کند و با تاریخ شمسی، ساعت تهران و لینک منبع نشان می‌دهد.</p></div>
+        <div class="card "><h4>مسئله</h4><p>جوان علاقه‌مند به هنر برای این‌که بداند این هفته کجا برود، باید ده‌ها پیج اینستاگرام، کانال و سایت را بگردد. مرجع موجود (گالری‌اینفو) فقط نمایشگاه تجسمی را پوشش می‌دهد، رشته‌ی دیزاین و تجربه ندارد و اپ موبایل هم ندارد.</p></div>
+        <div class="card "><h4>راه‌حل</h4><p>یک اپ فارسی‌اول با پنج حوزه (تجسمی، دیزاین، موسیقی، تئاتر، تجربه‌ی جدید)، وضعیت زنده‌ی «الان باز»، نقشه و مسیر گالری‌گردی، مسابقه‌ها با شمارش معکوس مهلت، و صداقت کامل درباره‌ی داده‌ی ناقص.</p></div>
+      </div>
+      <div class="stats">
+        <div><b>۲۳۲</b><span>رویداد جاری از ۴۳۳</span></div>
+        <div><b>۱۱۸</b><span>مکان</span></div>
+        <div><b>۲۴۵</b><span>منبع ثبت‌شده</span></div>
+        <div><b>۲۱۹</b><span>رویداد با عکس واقعی</span></div>
+        <div><b>۰</b><span>بلیت‌فروشی و حساب کاربری</span></div>
+      </div>
+      <p class="foot">اعداد از داده‌ی ۹ آذر ۱۴۰۵ اپ گرفته شده‌اند و با هر به‌روزرسانی عوض می‌شوند.</p></section><section class="board "><header class="bh"><div class="bn">۰۲</div><div><p class="kick">الماس دوگانه، در ۵ هفته و نیم</p><h2>فرایند طراحی</h2></div></header><div class="process"><div class="ph"><span class="pw">۲ تا ۶ آبان</span><h4>کشف</h4><ul><li>بررسی ۶ محصول خارجی</li><li>تحلیل رقیب داخلی</li><li>ممیزی منابع داده</li></ul></div><div class="ph"><span class="pw">۶ تا ۸ آبان</span><h4>تعریف</h4><ul><li>پرسونای فرضی</li><li>بیان مسئله و HMW</li><li>اصول محصول</li></ul></div><div class="ph"><span class="pw">۸ تا ۱۱ آبان</span><h4>ایده و ساختار</h4><ul><li>ایده‌ها و اولویت‌بندی</li><li>سایت‌مپ و یوزرفلو</li><li>۳۴ وایرفریم</li></ul></div><div class="ph"><span class="pw">۱۱ تا ۲۵ آبان</span><h4>هویت و طراحی</h4><ul><li>نام و لوگو</li><li>دیزاین‌سیستم</li><li>رابط روز و شب</li></ul></div><div class="ph"><span class="pw">۲۵ آبان تا ۱۰ آذر</span><h4>ارزیابی و تکرار</h4><ul><li>ارزیابی هیوریستیک</li><li>بازطراحی سوئیسی</li><li>اپ iOS آیفون ۱۷</li></ul></div></div>
+      <p class="note">فرایند خطی نبود: بعد از ارزیابی، دو بار به مرحله‌ی طراحی برگشتیم (سبک iOS به سوئیس مدرن، و بازبینی ۹ آذر). تاریخ‌ها از سابقه‌ی کار پروژه است.</p></section><section class="board "><header class="bh"><div class="bn">۰۳</div><div><p class="kick">آنچه در وب و منابع پیدا شد</p><h2>مطالعه‌ی میدانی و تحقیق میز</h2></div></header>
+      <p class="lead2">پیش از هر طراحی، منابعی را که یک علاقه‌مند به هنر امروز استفاده می‌کند یکی‌یکی بررسی کردم: سایت‌های تقویم، تیوال، گالری‌اینفو، کانال‌ها و پیج‌های اینستاگرام. سه کشف مسیر پروژه را عوض کرد.</p>
+      <div class="grid3 big">
+        <div class="find"><b>۰</b><h4>رویداد دیزاین در وب</h4><p>چند جست‌وجوی هدفمند برای نشست و نمایشگاه دیزاین در مهر و آبان هیچ مورد جاری نیاورد. رویدادهای دیزاین بیشتر در اینستاگرام اعلام می‌شوند.</p></div>
+        <div class="find"><b>۴ از ۹۹</b><h4>ردیف هنوز باز پس از ۱۵ روز</h4><p>فهرست‌های تقویمی خیلی زود بیات می‌شوند. پس داده باید هر هفته از منبع اصلی خوانده شود.</p></div>
+        <div class="find"><b>۲ از ۵</b><h4>رویداد با اطلاعات متناقض</h4><p>از پنج رویدادی که در دو منبع بود، دو مورد اختلاف داشت: یک گالری با دو نشانی و یک نمایشگاه با دو نام مکان.</p></div>
+      </div>
+      <div class="insight"><span>نتیجه</span>کیفیت داده خودِ تجربه‌ی کاربری است. رابط باید نشان دهد هر خبر از کجا آمده و چه چیزی هنوز تأیید نشده.</div></section><section class="board "><header class="bh"><div class="bn">۰۴</div><div><p class="kick">شش محصول، هفت معیار</p><h2>تحلیل رقبا</h2></div></header>
+      <table class="cmp"><thead><tr><th></th><th>گالری‌اینفو</th><th>تیوال</th><th>ArtRabbit</th><th>RA Guide</th><th>Dice</th><th>اینستاگرام</th><th class="us">پاگرد</th></tr></thead><tbody>
+      <tr><td>پوشش تهران</td><td>●</td><td>●</td><td>–</td><td>–</td><td>–</td><td>●</td><td class="us">●</td></tr><tr><td>دیزاین و تجربه</td><td>–</td><td>●</td><td>–</td><td>–</td><td>–</td><td>●</td><td class="us">●</td></tr><tr><td>برچسب «الان باز»</td><td>–</td><td>–</td><td>●</td><td>–</td><td>–</td><td>–</td><td class="us">●</td></tr><tr><td>نقشه و مسیر</td><td>–</td><td>–</td><td>●</td><td>–</td><td>●</td><td>–</td><td class="us">●</td></tr><tr><td>اپ موبایل فارسی</td><td>–</td><td>●</td><td>–</td><td>–</td><td>–</td><td>●</td><td class="us">●</td></tr><tr><td>منبع و تأیید هر خبر</td><td>●</td><td>●</td><td>–</td><td>●</td><td>–</td><td>–</td><td class="us">●</td></tr><tr><td>مسابقه و فراخوان</td><td>●</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td class="us">●</td></tr></tbody></table>
+      <div class="grid3">
+        <div class="card "><h4>ArtRabbit</h4><p>نزدیک‌ترین نمونه: ردیف «الان باز» و «رو به پایان». اما صفحه‌ی تهرانش در زمان بررسی فقط یک رویداد داشت.</p></div>
+        <div class="card "><h4>Dice · RA Guide</h4><p>از Dice یاد گرفتم که مانع اصلی رفتن تنها بودن است، و از RA که یک جامعه‌ی تخصصی اپ خودش را می‌خواهد.</p></div>
+        <div class="card accent"><h4>جایگاه پاگرد</h4><p>رویدادهای هنر و تجربه در تهران، با داده‌ی دقیق و منبع، روی گوشی. بدون بلیت و حساب کاربری.</p></div>
+      </div>
+      <p class="foot">● دارد   – ندارد. بررسی آبان ۱۴۰۵. بازبینی ۱۰ آذر: گالری‌اینفو فراخوان، «برنامه‌ی امروز» و «گالری‌های اطراف من» دارد و جدول اصلاح شد. تیوال آن روز باز نشد.</p></section><section class="board "><header class="bh"><div class="bn">۰۵</div><div><p class="kick">داده‌ی واقعی اپ، ۹ آذر ۱۴۰۵</p><h2>ممیزی داده</h2></div></header>
+      <div class="grid2">
+        <div><h4 class="h4">رویداد جاری در ۹ آذر، به تفکیک حوزه</h4>
+          <div class="bar"><span>تجربه‌ی جدید</span><i style="width:18%"></i><b>۲۵</b></div><div class="bar"><span>تئاتر</span><i style="width:100%"></i><b>۱۴۲</b></div><div class="bar"><span>هنرهای تجسمی</span><i style="width:28%"></i><b>۴۰</b></div><div class="bar"><span>موسیقی</span><i style="width:18%"></i><b>۲۵</b></div><div class="bar"><span>دیزاین</span><i style="width:2%"></i><b>۰</b></div>
+          <p class="note">دیزاین هیچ رویداد جاری ندارد. ۲۰۱ مورد از داده تمام شده، از جمله همه‌ی تجربه‌های اینستاگرامی. بزرگ‌ترین ریسک محصول تازه نگه داشتن داده است.</p></div>
+        <div><h4 class="h4">منبع کل رکوردها</h4>
+          <div class="bar alt"><span class="ltr">tiwall.com</span><i style="width:43%"></i><b>۱۸۶</b></div><div class="bar alt"><span class="ltr">instagram.com</span><i style="width:36%"></i><b>۱۵۶</b></div><div class="bar alt"><span class="ltr">galleryinfo.ir</span><i style="width:9%"></i><b>۴۰</b></div><div class="bar alt"><span class="ltr">خبرگزاری‌ها و دیگر</span><i style="width:12%"></i><b>۵۱</b></div>
+          <div class="minis"><div><b>۲۱۹</b><span>رویداد با تصویر خود صفحه‌ی رویداد</span></div>
+          <div><b>۴۹</b><span>مکان با جای دقیق روی نقشه</span></div>
+          <div><b>۱۸۲</b><span>کارگاه و دوره</span></div></div></div>
+      </div></section><section class="board "><header class="bh"><div class="bn">۰۶</div><div><p class="kick">فرضیه، نه یافته‌ی مصاحبه</p><h2>مخاطب و پرسونای فرضی</h2></div></header>
+      <div class="persona">
+        <div class="pcol">
+          <div class="avatar"><img src="assets/pagard-mark.svg" alt=""></div>
+          <h3>نیلوفر، ۲۴ ساله</h3><p class="sub">دانشجوی ارشد گرافیک، تهران · آیفون</p>
+          <span class="badge warn">پرسونای فرضی</span>
+          <p class="q">«آخر هفته می‌خوام یه چیز تازه ببینم یا یه کارگاه برم، ولی تا از ده تا پیج سر در بیارم، تموم شده.»</p>
+        </div>
+        <div class="pgrid">
+          <div class="card "><h4>هدف‌ها</h4><p>هر هفته بداند کجا نمایشگاه یا کارگاه تازه هست؛ تجربه‌ای متفاوت با دوستانش داشته باشد؛ مسابقه‌های دیزاین را از دست ندهد.</p></div>
+          <div class="card "><h4>دردها</h4><p>اطلاعات پخش در اینستاگرام و تلگرام؛ ساعت و روز تعطیل گالری معلوم نیست؛ خبر تمام‌شده دوباره دیده می‌شود؛ نمی‌داند منبع کدام درست است.</p></div>
+          <div class="card "><h4>کاری که اپ برایش انجام می‌دهد</h4><p>«وقتی آخر هفته وقت آزاد دارم، می‌خواهم در یک نگاه ببینم الان کجا باز است و نزدیک من است، تا بدون گشتن تصمیم بگیرم.»</p></div>
+          <div class="card accent"><h4>گروه هدف</h4><p>جوانان ۱۸ تا ۳۰ ساله‌ی علاقه‌مند به دنیای هنر و دنیای تجربه: دانشجوی هنر و دیزاین، تماشاگر تئاتر و موسیقی، و کسی که دنبال کارگاه و تجربه‌ی تازه است.</p></div>
+        </div>
+      </div>
+      <p class="foot">این پرسونا از تحقیق میز و دانش خود من ساخته شده و با مصاحبه تأیید نشده. برنامه‌ی تأییدش در بخش بعد آمده است.</p></section><section class="board "><header class="bh"><div class="bn">۰۷</div><div><p class="kick">آمار منتشرشده، بدون مشارکت کاربر</p><h2>پژوهش طراح: داده‌ی ثانویه</h2></div></header>
+      <div class="grid3 big">
+        <div class="find"><b>۸۷٫۲٪</b><h4>هرگز به تئاتر نمی‌روند</h4><p>پیمایش ملی مصرف کالاهای فرهنگی، ۱۳۹۸، ۱۵٬۶۰۶ نفر بالای ۱۵ سال، ۳۱ استان (به نقل از دنیای اقتصاد).</p></div>
+        <div class="find"><b>۳٫۳٪</b><h4>تنها به سینما و تئاتر می‌روند</h4><p>از میان کسانی که می‌روند: ۵۹٫۷٪ با خانواده و ۳۷٪ با دوستان. همان پیمایش.</p></div>
+        <div class="find"><b>۶۴٫۴٪</b><h4>کاربران اینترنت در اینستاگرام</h4><p>تلگرام ۴۸٫۵٪. نظرسنجی ایسپا، خرداد ۱۴۰۵، ۴٬۰۶۰ کاربر؛ از ترجمه‌ی غیررسمی گزارش خوانده شد، نه اصل آن.</p></div>
+      </div>
+      <div class="grid3 mid">
+        <div class="card "><h4>برداشت طراحی ۱</h4><p>رفتن کاری جمعی است؛ دکمه‌ی اشتراک باید کنار ذخیره و یادآوری دیده شود.</p></div>
+        <div class="card "><h4>برداشت طراحی ۲</h4><p>خبر بیشتر در شبکه‌های اجتماعی پخش می‌شود؛ پاگرد منبع هر خبر را نشان می‌دهد و به همان پست وصل می‌کند.</p></div>
+        <div class="card accent"><h4>محدودیت</h4><p>آمار ملی و همه‌ی سنین است، نه جوانان تهران. برداشت‌ها فرضیه‌ی طراحی‌اند، نه اثبات.</p></div>
+      </div></section><section class="board "><header class="bh"><div class="bn">۰۸</div><div><p class="kick">شش کار روی اپ واقعی، اجرای خود طراح</p><h2>گشت شناختی</h2></div></header>
+      <table class="heur"><thead><tr><th>کار</th><th>ضربه</th><th>نتیجه</th><th>یافته</th></tr></thead><tbody><tr><td>دیدن یک نمایشگاه باز امروز</td><td>۲</td><td>موفق</td><td>فیلتر «الان باز» بالای صفحه است.</td></tr><tr><td>ذخیره و یادآوری</td><td>۴</td><td>موفق، با ایراد</td><td>برچسب دکمه دو خط می‌شد. اصلاح شد.</td></tr><tr><td>پیدا کردن مسابقه‌ی رایگان</td><td>۳</td><td>موفق</td><td>مهلت و هزینه روی خود کارت است.</td></tr><tr><td>رسیدن به گالری از نقشه</td><td>۴</td><td>موفق</td><td>نام مکان فقط پس از لمس نقطه دیده می‌شود.</td></tr><tr><td>جست‌وجوی «سفال»</td><td>۱ + تایپ</td><td>ناموفق</td><td>همه‌ی موارد تمام شده بودند و صفحه راه بعدی نداشت. حالت خالی و جست‌وجوی برگزارکننده اصلاح شد.</td></tr><tr><td>دیدن رویداد دیزاین</td><td>۱</td><td>داده نبود</td><td>حالت خالی صادقانه راه بعدی را نشان می‌دهد.</td></tr></tbody></table>
+      <p class="foot">مسیرها با اسکریپت روی اپ اجرا و تصویر هر گام بازبینی شد، با ساعت ثابت ۹ آذر. این تست با کاربر نیست و زمان یا نرخ موفقیت انسانی را نشان نمی‌دهد.</p></section><section class="board "><header class="bh"><div class="bn">۰۹</div><div><p class="kick">مرحله‌ی بعد: آنچه هنوز انجام نشده</p><h2>برنامه‌ی تحقیق کاربر</h2></div></header>
+      <div class="grid2">
+        <div><h4 class="h4">راهنمای مصاحبه‌ی نیمه‌ساختاریافته (۸ نفر، ۳۰ دقیقه)</h4>
+          <ol class="qs"><li>آخرین باری که به نمایشگاه یا کارگاه رفتی، از کجا خبردار شدی؟</li><li>پیش از رفتن چه چیزی را چک می‌کنی؟ (ساعت، قیمت، مکان، همراه)</li><li>چند پیج یا کانال هنری را دنبال می‌کنی و چقدر می‌خوانی‌شان؟</li><li>کی شده جایی بروی و بسته یا تمام‌شده باشد؟ چه شد؟</li><li>تنها می‌روی یا با دوست؟ چه چیزی باعث می‌شود نروی؟</li><li>تجربه‌ی تازه برایت یعنی چه؟ آخرینش چه بود؟</li><li>مسابقه و فراخوان را از کجا پیدا می‌کنی؟</li><li>اگر یک اپ همه را جمع کند، اولین چیزی که در آن می‌خواهی چیست؟</li></ol></div>
+        <div class="plan">
+          <div class="card "><h4>پرسشنامه</h4><p>۱۰۰ پاسخ از دانشجویان هنر و دنبال‌کنندگان پیج‌های تجربه؛ سه سؤال کلیدی: منبع خبر، مانع رفتن، تناوب رفتن.</p></div>
+          <div class="card "><h4>تست کاربردپذیری</h4><p>۵ کاربر، ۴ تسک: پیدا کردن نمایشگاه باز امروز، ذخیره و یادآوری، پیدا کردن مسابقه‌ی دیزاین، رفتن به گالری از روی نقشه.</p></div>
+          <div class="card accent"><h4>معیار موفقیت پایلوت</h4><p>۵۰ کاربر، ۴ هفته: نرخ بازگشت هفتگی بالای ۴۰٪ و دست‌کم یک «ذخیره» در هفته برای هر کاربر.</p></div>
+          <p class="note">هیچ عدد یا نقل‌قولی در این کیس‌استادی ساختگی نیست؛ برای همین این بخش به‌جای «یافته» برنامه است.</p>
+        </div>
+      </div></section><section class="board "><header class="bh"><div class="bn">۱۰</div><div><p class="kick">از یافته‌ها به سؤال طراحی</p><h2>تعریف مسئله</h2></div></header>
+      <div class="statement">جوانان علاقه‌مند به هنر و تجربه در تهران نیاز دارند <b>در یک نگاه</b> بدانند این هفته چه چیزی، کجا و تا کی باز است، چون امروز این اطلاعات در ده‌ها منبعِ ناهماهنگ پخش است و خیلی زود کهنه می‌شود.</div>
+      <div class="grid3">
+        <div class="card "><h4>چطور می‌توانیم…</h4><p>…پراکندگی ده‌ها منبع را به یک فهرست هفتگی تبدیل کنیم که هر خبرش منبع دارد؟</p></div>
+        <div class="card "><h4>چطور می‌توانیم…</h4><p>…وضعیت واقعی (الان باز، امروز تعطیل، روز آخر) را بدون این‌که کاربر حساب کند نشان دهیم؟</p></div>
+        <div class="card "><h4>چطور می‌توانیم…</h4><p>…وقتی داده نداریم (مثل تب دیزاین) صادق باشیم و باز هم راه بعدی را نشان دهیم؟</p></div>
+      </div>
+      <div class="principles"><div><b>۱</b><span>بگو چه می‌دانی و چه نمی‌دانی</span></div><div><b>۲</b><span>ساختار با خط، نه جعبه</span></div><div><b>۳</b><span>یک رنگ تأکید</span></div><div><b>۴</b><span>اول فارسی</span></div><div><b>۵</b><span>سبک و سریع</span></div></div></section><section class="board "><header class="bh"><div class="bn">۱۱</div><div><p class="kick">۱۲ ایده روی ماتریس ارزش و هزینه</p><h2>ایده‌پردازی و اولویت‌بندی</h2></div></header>
+      <div class="grid2">
+        <div class="matrix"><span class="ax ay">ارزش برای کاربر ↑</span><span class="ax ax2">هزینه‌ی ساخت ←</span><i class="idea in" style="right:41%;bottom:74%">۱</i><i class="idea in" style="right:8%;bottom:80%">۲</i><i class="idea in" style="right:8%;bottom:86%">۳</i><i class="idea in" style="right:74%;bottom:41%">۴</i><i class="idea in" style="right:41%;bottom:80%">۵</i><i class="idea in" style="right:41%;bottom:53%">۶</i><i class="idea in" style="right:8%;bottom:41%">۷</i><i class="idea in" style="right:8%;bottom:47%">۸</i><i class="idea out" style="right:74%;bottom:20%">۹</i><i class="idea out" style="right:74%;bottom:8%">۱۰</i><i class="idea out" style="right:74%;bottom:14%">۱۱</i><i class="idea out" style="right:41%;bottom:20%">۱۲</i></div>
+        <ol class="ideas"><li class="in"><b>۱</b>وضعیت زنده‌ی «الان باز»</li><li class="in"><b>۲</b>تب‌های حوزه</li><li class="in"><b>۳</b>منبع زیر هر رویداد</li><li class="in"><b>۴</b>نقشه و مسیر گالری‌گردی</li><li class="in"><b>۵</b>مسابقه‌ها با شمارش مهلت</li><li class="in"><b>۶</b>یادآور و «برای شما»</li><li class="in"><b>۷</b>حالت شب</li><li class="in"><b>۸</b>تقویم جشنواره‌ها</li><li class="out"><b>۹</b>ثبت رویداد توسط کاربر</li><li class="out"><b>۱۰</b>بلیت‌فروشی</li><li class="out"><b>۱۱</b>حساب کاربری</li><li class="out"><b>۱۲</b>نظر و امتیاز</li></ol>
+      </div>
+      <p class="note">آبی: انتخاب‌شده. خاکستری: کنار گذاشته شد. بلیت‌فروشی، حساب کاربری و ثبت رویداد حذف شدند، چون اپ در قدم اول اطلاع‌رسان است و هر کدام اعتماد و سرعت را پایین می‌آورد.</p></section><section class="board "><header class="bh"><div class="bn">۱۲</div><div><p class="kick">پنج تب، حداکثر دو سطح عمق</p><h2>معماری اطلاعات</h2></div></header>
+      <div class="tree"><div class="root">پاگرد</div><div class="branches"><div class="br"><div class="node">این هفته</div><div class=leaf>پنج حوزه + تجربه</div><div class=leaf>الان باز · رو به پایان · در جریان</div><div class=leaf>جست‌وجو و فیلتر</div><div class=leaf>جزئیات رویداد</div></div><div class="br"><div class="node">مکان‌ها</div><div class=leaf>موزه‌ها</div><div class=leaf>گالری، سالن، فرهنگسرا</div><div class=leaf>نقشه و مسیرها</div><div class=leaf>صفحه‌ی مکان</div></div><div class="br"><div class="node">مسابقات</div><div class=leaf>ایران · بین‌الملل · رایگان</div><div class=leaf>جزئیات و مهلت</div></div><div class="br"><div class="node">اخبار</div><div class=leaf>آنچه گذشت</div><div class=leaf>تقویم جشنواره‌ها</div><div class=leaf>خبر</div></div><div class="br"><div class="node">برای شما</div><div class=leaf>یادآورها</div><div class=leaf>موضوع‌های من</div><div class=leaf>ذخیره‌ها</div><div class=leaf>خلاصه‌ی هفته</div></div></div></div>
+      <p class="note">ترتیب تب‌ها از استفاده‌ی هفتگی می‌آید: «این هفته» اول. در تب‌های حوزه، هنرهای تجسمی پیش‌فرض است چون بیشترین داده‌ی باز را دارد؛ دیزاین دوم است چون هویت پروژه است.</p></section><section class="board "><header class="bh"><div class="bn">۱۳</div><div><p class="kick">سه کار اصلی</p><h2>یوزرفلو</h2></div></header>
+      <h4 class="h4">۱. «امروز کجا بروم؟»</h4><div class="flow"><div class="st start">باز کردن اپ</div><div class="st ">این هفته · هنرهای تجسمی</div><div class="st ">فیلتر «الان باز»</div><div class="st q">الان چیزی باز است؟</div><div class="st ">جزئیات رویداد</div><div class="st ">باز کردن در نقشه</div><div class="st end">رفتن</div></div>
+      <h4 class="h4">۲. شرکت در یک مسابقه</h4><div class="flow"><div class="st start">تب مسابقات</div><div class="st ">فیلتر «رایگان»</div><div class="st ">جزئیات و مهلت</div><div class="st ">یادآوری کن</div><div class="st ">عدد روی تب «برای شما»</div><div class="st end">رفتن به صفحه‌ی رسمی</div></div>
+      <h4 class="h4">۳. دنبال رویداد دیزاین</h4><div class="flow"><div class="st start">تب دیزاین</div><div class="st q">رویدادی هست؟</div><div class="st ">حالت خالی صادقانه</div><div class="st ">در راه: هفته‌ی دیزاین</div><div class="st end">مسابقه‌های دیزاین باز</div></div></section><section class="board "><header class="bh"><div class="bn">۱۴</div><div><p class="kick">چیدمان، پیش از رنگ و تصویر</p><h2>وایرفریم</h2></div></header><div class="phones six"><div class="phone sm"><img src="shots/home-wf.jpg" alt=""><i class="island"></i></div><div class="phone sm"><img src="shots/event-wf.jpg" alt=""><i class="island"></i></div><div class="phone sm"><img src="shots/places-wf.jpg" alt=""><i class="island"></i></div><div class="phone sm"><img src="shots/calls-wf.jpg" alt=""><i class="island"></i></div><div class="phone sm"><img src="shots/news-wf.jpg" alt=""><i class="island"></i></div><div class="phone sm"><img src="shots/foryou-wf.jpg" alt=""><i class="island"></i></div></div>
+      <p class="note">۳۴ وایرفریم کم‌جزئیات در آبان کشیده شد. این‌ها نسخه‌ی بازبینی‌شده‌اند: از روی چیدمان نهایی اپ، بی‌رنگ و بی‌عکس، تا ساختار جدا از ظاهر سنجیده شود.</p></section><section class="board "><header class="bh"><div class="bn">۱۵</div><div><p class="kick">۴ ستون، حاشیه‌ی ۱۶، ریتم ۸</p><h2>گرید و لِی‌اوت</h2></div></header><div class="grid-row"><div class="phones three"><div class="phone sm"><img src="shots/home-grid.jpg" alt=""><i class="island"></i></div><div class="phone sm"><img src="shots/event-grid.jpg" alt=""><i class="island"></i></div><div class="phone sm"><img src="shots/calls-grid.jpg" alt=""><i class="island"></i></div></div>
+      <div class="specs">
+        <div><b>402 × 874</b><span>آیفون ۱۷، نقطه</span></div><div><b>۴</b><span>ستون</span></div>
+        <div><b>16</b><span>حاشیه و فاصله‌ی ستون</span></div><div><b>8</b><span>ریتم عمودی</span></div>
+        <div><b>44</b><span>کمینه‌ی ناحیه‌ی لمس</span></div><div><b>1px</b><span>خط بالای هر بخش</span></div>
+        <p class="note">همه‌ی صفحه‌ها روی همین گرید چک شدند. لبه‌ی متن‌ها، تصویرها و خط‌ها روی حاشیه‌ی ۱۶ می‌نشینند و فاصله‌ها از مقیاس ۲ تا ۴۸ می‌آیند.</p>
+      </div></div></section><section class="board "><header class="bh"><div class="bn">۱۶</div><div><p class="kick">چهار نام، یک ایده</p><h2>هویت بصری: نام و ایده</h2></div></header>
+      <div class="names"><div class="nm "><b>سَرَک</b><p>کوتاه و بازیگوش، اما بار «فضولی» داشت.</p></div><div class="nm "><b>دَرز</b><p>ایده‌ی «لای کار» خوب بود؛ تلفظ برای انگلیسی‌زبان سخت.</p></div><div class="nm "><b>گَرده</b><p>گرده‌ی گل و پخش شدن؛ معنا دور از تجربه‌ی رفتن.</p></div><div class="nm win"><b>پاگرد</b><p>سطح صاف میان دو رشته پله؛ جای مکث. «پا + گرد» هم یعنی پیاده گشتن.</p></div></div>
+      <div class="grid2 mid">
+        <div class="bigidea"><span>ایده</span><p>مکث میان دو رشته پله. پاگرد هر هفته نشان می‌دهد کجا بایستیم و ببینیم.</p></div>
+        <div class="values"><div><b>کوتاه و روشن</b><span>«امروز تعطیل»، نه «متأسفانه…»</span></div><div><b>صادق درباره‌ی داده</b><span>هر چه تأیید نشده، برچسب دارد</span></div><div><b>اول فارسی</b><span>تاریخ شمسی، ساعت تهران</span></div><div><b>دعوت، نه عذرخواهی</b><span>حالت خالی راه بعدی را نشان می‌دهد</span></div></div>
+      </div>
+      <p class="foot">«پرگار» هم بررسی شد و به‌خاطر یک استودیوی معماری تهرانی هم‌نام کنار رفت. دامنه‌ها و علامت تجاری هنوز باید بررسی شوند.</p></section><section class="board "><header class="bh"><div class="bn">۱۷</div><div><p class="kick">از پله‌ی خطی تا «نقطه‌ها پله‌اند»</p><h2>فرایند لوگو</h2></div></header>
+      <div class="logos">
+        <div class="lg rej"><div class="lgbox"><span class="v1">پاگرد<i></i></span></div><h4>نسخه‌ی ۱ · رد شد</h4><p class="tk2">بازسازی از روی توضیح نسخه‌ی اول؛ فایل اصلی نگه داشته نشده بود.</p><p>پله‌ی خطی کنار کلمه. در بازبینی «شلوغ» بود: دو ایده‌ی جدا کنار هم.</p></div>
+        <div class="lg"><div class="lgbox"><img src="assets/b-one-coral-dot.svg" alt=""></div><h4>گزینه‌ی ب · یک نقطه‌ی مرجانی</h4><p>ساده‌ترین؛ اما بدون ایده‌ی پله، فقط یک تأکید رنگی.</p></div>
+        <div class="lg"><div class="lgbox"><img src="assets/c-kashida-landing.svg" alt=""></div><h4>گزینه‌ی ج · کشیده‌ی پاگرد</h4><p>کشیده‌ی پیش از «ر» مثل سطح پاگرد. زیبا، ولی در اندازه‌ی کوچک گم می‌شد.</p></div>
+        <div class="lg win"><div class="lgbox"><img src="assets/a-stair-dots.svg" alt=""></div><h4>گزینه‌ی الف · انتخاب شد</h4><p>سه نقطه‌ی «پ» جدا کشیده شده و مثل سه پله رو به چپ بالا می‌روند. پله‌ی بالا مرجانی است: رسیده‌ای.</p></div>
+      </div>
+      <div class="grid2 mid">
+        <div class="construct"><img src="assets/pagard-mark.svg" alt=""><div><h4>ساخت نشانه</h4><p>سه نقطه‌ی هم‌اندازه با شعاع ۹ واحد و گام ثابت نزدیک ۲۰ واحد. حروف از Estedad ExtraBold با HarfBuzz چیده و با fontTools به منحنی تبدیل شده‌اند، پس لوگو به فونت نصب‌شده وابسته نیست.</p></div></div>
+        <div class="construct"><img src="assets/icon-512.png" alt="" class="icon"><div><h4>آیکن اپ</h4><p>فقط سه نقطه روی مربع آبی. در ۱۶ پیکسل هم خوانا می‌ماند و همان موتیفی است که در لودینگ و حالت‌های خالی تکرار می‌شود.</p></div></div>
+      </div></section><section class="board "><header class="bh"><div class="bn">۱۸</div><div><p class="kick">نسخه‌ها، فضای امن، استفاده‌ی نادرست</p><h2>سیستم لوگو</h2></div></header>
+      <div class="variants">
+        <div class="vb light"><img src="assets/pagard-logo-fa.svg" alt=""><span>فارسی · روشن</span></div>
+        <div class="vb blue"><img src="assets/pagard-logo-fa-light.svg" alt=""><span>فارسی · روی آبی</span></div>
+        <div class="vb dark"><img src="assets/pagard-logo-fa-light.svg" alt=""><span>فارسی · شب</span></div>
+        <div class="vb light"><img src="assets/pagard-logo-en.svg" alt=""><span>لاتین</span></div>
+        <div class="vb light"><img src="assets/pagard-mark.svg" alt="" class="mk"><span>نشانه</span></div>
+        <div class="vb light"><img src="assets/icon-512.png" alt="" class="ic"><span>آیکن</span></div>
+      </div>
+      <div class="grid2 mid">
+        <div class="clear"><div class="cs"><img src="assets/pagard-logo-fa.svg" alt=""></div><p>فضای امن دور لوگو دست‌کم دو برابر قطر یک نقطه (x). کمینه‌ی آیکن ۱۶ پیکسل (آزموده در اپ)؛ کمینه‌ی پیشنهادی لوگوی کامل ۸۰ پیکسل (هنوز در چاپ آزموده نشده).</p></div>
+        <div class="misuse"><div class="mu"><div class="mb" style="--t:scaleX(1.5)"><img src="assets/pagard-logo-fa.svg" alt=""></div><span>✕ کشیده نشود</span></div><div class="mu"><div class="mb" style="--t:rotate(-12deg)"><img src="assets/pagard-logo-fa.svg" alt=""></div><span>✕ کج نشود</span></div><div class="mu"><div class="mb" style="--o:.35"><img src="assets/pagard-logo-fa.svg" alt=""></div><span>✕ کم‌رنگ نشود</span></div><div class="mu"><div class="mb" style="background:#FF6A4D"><img src="assets/pagard-logo-fa.svg" alt=""></div><span>✕ روی مرجانی نه</span></div></div>
+      </div></section><section class="board "><header class="bh"><div class="bn">۱۹</div><div><p class="kick">یک تأکید، یک نشانه، چهار تُن</p><h2>رنگ</h2></div></header>
+      <div class="swatches"><div class="sw"><i style="background:#3452FF"></i><b>آبی پاگرد</b><span class="ltr">#3452FF</span><span>تأکید و عمل</span></div><div class="sw"><i style="background:#FF6A4D"></i><b>مرجانی</b><span class="ltr">#FF6A4D</span><span>فقط «الان باز»</span></div><div class="sw"><i style="background:#0B0B0F"></i><b>جوهر</b><span class="ltr">#0B0B0F</span><span>متن و خط</span></div><div class="sw"><i style="background:#FFFFFF"></i><b>کاغذ</b><span class="ltr">#FFFFFF</span><span>زمینه‌ی روز</span></div><div class="sw"><i style="background:#7088FF"></i><b>آبی شب</b><span class="ltr">#7088FF</span><span>تأکید در شب</span></div><div class="sw"><i style="background:#575A70"></i><b>خاکستری متن</b><span class="ltr">#575A70</span><span>متن ثانویه</span></div></div>
+      <div class="grid2 mid">
+        <div><h4 class="h4">چهار تُن برای دسته‌ها (روز)</h4><div class="tones"><span style="color:#3452FF;background:rgba(52,82,255,.1)">آبی</span><span style="color:#BD3A20;background:rgba(255,106,77,.14)">مرجانی</span><span style="color:#B84E00;background:rgba(255,149,0,.15)">کهربایی</span><span style="color:#0A7355;background:rgba(52,199,89,.14)">سبز</span></div>
+          <p class="note">دوازده نقش فعالیت برای کاشی تجربه‌ها، ولی فقط چهار رنگ ثابت؛ رنگ جدا برای هر دسته نداریم تا اپ رنگارنگ نشود.</p></div>
+        <div class="daynight"><div class="dn d"><b>روز</b><span>#FFFFFF · #0B0B0F · #3452FF</span></div><div class="dn n"><b>شب</b><span>#0B0B0F · #FFFFFF · #7088FF</span></div>
+          <p class="note">شب تمِ همان سیستم است، نه طراحی جدا. آبی در شب روشن‌تر شده تا روی زمینه‌ی تیره ۶٫۲ به ۱ کنتراست داشته باشد.</p></div>
+      </div></section><section class="board "><header class="bh"><div class="bn">۲۰</div><div><p class="kick">فقط Estedad، سه وزن</p><h2>تایپوگرافی</h2></div></header>
+      <div class="grid2">
+        <div class="typeface"><b>استعداد</b><span>ابپتثجچحخدذرزژسشصضطظعغفقکگلمنوهی</span><span>۰۱۲۳۴۵۶۷۸۹ · 0123456789</span>
+          <p class="note">رایگان (SIL OFL)، متغیر، طراحی‌شده برای صفحه و داخل خود اپ، پس به سرویس خارجی وابسته نیست. اعداد فارسی، فاصله‌گذاری حروف فارسی هرگز تغییر نمی‌کند.</p>
+          <div class="weights"><span style="font-weight:400">معمولی ۴۰۰</span><span style="font-weight:600">نیم‌ضخیم ۶۰۰</span><span style="font-weight:800">ضخیم ۸۰۰</span></div></div>
+        <div class="scale"><div><span class="tk">Title 1 · ۳۴/۸۰۰</span><p style="font-size:34px;font-weight:800">این هفته در هنرهای تجسمی</p></div><div><span class="tk">Title 2 · ۲۸/۸۰۰</span><p style="font-size:28px;font-weight:800">مکان‌ها</p></div><div><span class="tk">Title 3 · ۲۴/۸۰۰</span><p style="font-size:24px;font-weight:800">این هفته تمام می‌شود</p></div><div><span class="tk">Headline · ۱۷/۸۰۰</span><p style="font-size:17px;font-weight:800">تاریخ، خواب یک خرگوش است</p></div><div><span class="tk">Body · ۱۷/۴۰۰</span><p style="font-size:17px;font-weight:400">نمایشگاه انفرادی در گالری هما.</p></div><div><span class="tk">Callout · ۱۵/۴۰۰</span><p style="font-size:15px;font-weight:400">گالری دنا · تا سه‌شنبه ۱۰ آذر</p></div><div><span class="tk">Label · ۱۳/۶۰۰</span><p style="font-size:13px;font-weight:600">الان باز</p></div><div><span class="tk">Micro · ۱۱/۶۰۰</span><p style="font-size:11px;font-weight:600">۱۲ روز مانده</p></div></div>
+      </div></section><section class="board "><header class="bh"><div class="bn">۲۱</div><div><p class="kick">سه لایه: پایه، معنایی، کامپوننت</p><h2>دیزاین‌سیستم: توکن‌ها</h2></div></header>
+      <div class="layers">
+        <div class="ly"><b>۶۸</b><h4>پایه</h4><code>--blue-500: #3452FF<br>--space-16: 16px<br>--fs-lg: 17px</code><p>مقدار خام، با نام آنچه هست.</p></div>
+        <div class="arrow">←</div>
+        <div class="ly"><b>۷۰</b><h4>معنایی (روز و شب)</h4><code>--tint: blue-500 / blue-300<br>--label-2<br>--rule</code><p>نقش و هدف؛ تم فقط این لایه را عوض می‌کند.</p></div>
+        <div class="arrow">←</div>
+        <div class="ly"><b>۱۰۳</b><h4>کامپوننت</h4><code>--button-primary-bg: tint<br>--tab-indicator: tint<br>--row-thumb: 56px</code><p>هر تصمیم یک کامپوننت.</p></div>
+      </div>
+      <div class="grid3 mid">
+        <div><h4 class="h4">فاصله</h4><div class="spaces"><div><i style="width:4px"></i><span>۴</span></div><div><i style="width:8px"></i><span>۸</span></div><div><i style="width:12px"></i><span>۱۲</span></div><div><i style="width:16px"></i><span>۱۶</span></div><div><i style="width:24px"></i><span>۲۴</span></div><div><i style="width:32px"></i><span>۳۲</span></div><div><i style="width:48px"></i><span>۴۸</span></div></div></div>
+        <div><h4 class="h4">گوشه</h4><div class="radii"><div><i style="border-radius:4px"></i><span>xs ۴</span></div><div><i style="border-radius:8px"></i><span>sm ۸</span></div><div><i style="border-radius:10px"></i><span>ctrl ۱۰</span></div><div><i style="border-radius:14px"></i><span>card ۱۴</span></div></div></div>
+        <div><h4 class="h4">ممیزی مقادیر سخت‌کد</h4><p class="audit"><b>۱۰ ← ۰</b> رنگ هگز بیرون از توکن<br><b>۱۳۹ ← ۱۱۳</b> مقدار پیکسلی (باقی‌مانده‌ها ساختاری‌اند)</p></div>
+      </div></section><section class="board "><header class="bh"><div class="bn">۲۲</div><div><p class="kick">۲۱ کامپوننت، همه از اپ واقعی</p><h2>کامپوننت‌ها</h2></div></header><div class="comps"><figure><div class="cb"><img src="comps/app-header-light.png" alt=""></div><figcaption>سربرگ</figcaption></figure><figure><div class="cb"><img src="comps/tabs-light.png" alt=""></div><figcaption>تب‌ها</figcaption></figure><figure><div class="cb"><img src="comps/chips-light.png" alt=""></div><figcaption>چیپ فیلتر</figcaption></figure><figure><div class="cb"><img src="comps/section-head-light.png" alt=""></div><figcaption>سرتیتر بخش</figcaption></figure><figure><div class="cb"><img src="comps/row-light.png" alt=""></div><figcaption>ردیف رویداد</figcaption></figure><figure><div class="cb"><img src="comps/call-row-light.png" alt=""></div><figcaption>ردیف مسابقه</figcaption></figure><figure><div class="cb"><img src="comps/month-row-light.png" alt=""></div><figcaption>ردیف جشنواره</figcaption></figure><figure><div class="cb"><img src="comps/callout-light.png" alt=""></div><figcaption>کادر توضیح</figcaption></figure><figure><div class="cb"><img src="comps/buttons-light.png" alt=""></div><figcaption>دکمه‌ها</figcaption></figure><figure><div class="cb"><img src="comps/promo-light.png" alt=""></div><figcaption>ردیف معرفی</figcaption></figure><figure><div class="cb"><img src="comps/search-field-light.png" alt=""></div><figcaption>جست‌وجو</figcaption></figure><figure><div class="cb"><img src="comps/tab-bar-light.png" alt=""></div><figcaption>نوار تب</figcaption></figure></div></section><section class="board "><header class="bh"><div class="bn">۲۳</div><div><p class="kick">یک سیستم، دو تم</p><h2>کامپوننت‌ها در روز و شب</h2></div></header><div class="comps two"><figure><div class="cb pair"><img src="comps/feature-card-light.png" alt=""><img src="comps/feature-card-dark.png" alt=""></div><figcaption>کارت ویژه</figcaption></figure><figure><div class="cb pair"><img src="comps/news-card-light.png" alt=""><img src="comps/news-card-dark.png" alt=""></div><figcaption>کارت خبر</figcaption></figure><figure><div class="cb pair"><img src="comps/news-type-light.png" alt=""><img src="comps/news-type-dark.png" alt=""></div><figcaption>کاور تایپوگرافیک</figcaption></figure><figure><div class="cb pair"><img src="comps/sheet-light.png" alt=""><img src="comps/sheet-dark.png" alt=""></div><figcaption>برگه‌ی فیلتر</figcaption></figure><figure><div class="cb pair"><img src="comps/map-light.png" alt=""><img src="comps/map-dark.png" alt=""></div><figcaption>نقشه</figcaption></figure><figure><div class="cb pair"><img src="comps/exp-tile-light.png" alt=""><img src="comps/exp-tile-dark.png" alt=""></div><figcaption>کاشی تجربه</figcaption></figure></div>
+      <table class="spec"><thead><tr><th>دکمه</th><th>عادی</th><th>فشرده</th><th>غیرفعال</th><th>فوکوس</th></tr></thead><tbody>
+        <tr><td>اصلی</td><td>tint / on-tint</td><td>شفافیت ۶۰٪</td><td>شفافیت ۴۰٪</td><td>حلقه‌ی ۲ پیکسلی tint</td></tr>
+        <tr><td>کم‌رنگ</td><td>tint-soft / tint</td><td>شفافیت ۶۰٪</td><td>شفافیت ۴۰٪</td><td>حلقه‌ی ۲ پیکسلی tint</td></tr>
+        <tr><td>خطی</td><td>خط label</td><td>شفافیت ۶۰٪</td><td>شفافیت ۴۰٪</td><td>حلقه‌ی ۲ پیکسلی tint</td></tr>
+      </tbody></table></section><section class="board ui"><header class="bh"><div class="bn">۲۴</div><div><p class="kick">سوئیس مدرن: خط به‌جای جعبه</p><h2>رابط کاربری · روز</h2></div></header><div class="phones five"><div class="phone "><img src="shots/home-light.jpg" alt=""><i class="island"></i></div><div class="phone "><img src="shots/event-light.jpg" alt=""><i class="island"></i></div><div class="phone "><img src="shots/places-light.jpg" alt=""><i class="island"></i></div><div class="phone "><img src="shots/calls-light.jpg" alt=""><i class="island"></i></div><div class="phone "><img src="shots/foryou-light.jpg" alt=""><i class="island"></i></div></div></section><section class="board ui night"><header class="bh"><div class="bn">۲۵</div><div><p class="kick">همان سیستم، زمینه‌ی #0B0B0F</p><h2>رابط کاربری · شب</h2></div></header><div class="phones five"><div class="phone "><img src="shots/home-exp-dark.jpg" alt=""><i class="island"></i></div><div class="phone "><img src="shots/event-dark.jpg" alt=""><i class="island"></i></div><div class="phone "><img src="shots/map-dark.jpg" alt=""><i class="island"></i></div><div class="phone "><img src="shots/news-dark.jpg" alt=""><i class="island"></i></div><div class="phone "><img src="shots/festivals-dark.jpg" alt=""><i class="island"></i></div></div></section><section class="board ui"><header class="bh"><div class="bn">۲۶</div><div><p class="kick">دیزاین، جست‌وجو، فیلتر، انگلیسی</p><h2>حالت‌ها و جریان‌های دیگر</h2></div></header><div class="phones five"><div class="phone "><img src="shots/home-design-light.jpg" alt=""><i class="island"></i></div><div class="phone "><img src="shots/search-light.jpg" alt=""><i class="island"></i></div><div class="phone "><img src="shots/filters-light.jpg" alt=""><i class="island"></i></div><div class="phone "><img src="shots/home-en-light.jpg" alt=""><i class="island"></i></div><div class="phone "><img src="shots/place-dark.jpg" alt=""><i class="island"></i></div></div></section><section class="board "><header class="bh"><div class="bn">۲۷</div><div><p class="kick">همان طراحی، با رفتار بومی</p><h2>اپ iOS برای آیفون ۱۷</h2></div></header>
+      <div class="grid-row"><div class="phones two"><div class="phone "><img src="ios/ios-light.png" alt=""><i class="island"></i></div><div class="phone "><img src="ios/ios-dark.png" alt=""><i class="island"></i></div></div>
+      <ul class="feat">
+        <li><b>نوار وضعیت هم‌رنگ تم</b>وقتی کاربر در اپ شب را انتخاب می‌کند، صفحه به Swift پیام می‌دهد و ساعت و باتری سفید می‌شوند.</li>
+        <li><b>لرزش لمسی</b>تغییر تب، ذخیره و تغییر تم بازخورد لمسی سبک دارند.</li>
+        <li><b>کشیدن از لبه برای بازگشت</b>هر صفحه یک ورودی تاریخچه است، پس ژست آشنای iOS کار می‌کند.</li>
+        <li><b>بدون وصله‌ی رنگ</b>زمینه‌ی لانچ و اسکرول بیش از حد همان سفید و #0B0B0F صفحه است.</li>
+        <li><b>آفلاین</b>اپ، فونت، نقشه و داده داخل بسته‌ی اپ‌اند؛ بدون سرور.</li>
+      </ul></div></section><section class="board "><header class="bh"><div class="bn">۲۸</div><div><p class="kick">بازبینی ۹ آذر روی ۱۸ صفحه، روز و شب</p><h2>ارزیابی هیوریستیک</h2></div></header>
+      <table class="heur"><thead><tr><th>اصل نیلسن</th><th>مشکل</th><th>اصلاح</th><th>شدت</th></tr></thead><tbody>
+      <tr><td>ثبات و استاندارد</td><td>سالن‌های تئاتر «۸ نمایشگاه» نشان می‌دادند.</td><td>برچسب «رویداد» برای همه‌ی مکان‌ها.</td><td><span class="sev s2">متوسط</span></td></tr><tr><td>پیشگیری از خطا</td><td>عکس خراب، آیکن شکسته و متن جایگزین نشان می‌داد.</td><td>جایگزینی خودکار با کاشی آرام.</td><td><span class="sev s2">متوسط</span></td></tr><tr><td>زیبایی و مینیمال</td><td>خبرهای بی‌عکس جعبه‌ی خالی با آیکن داشتند.</td><td>کاور تایپوگرافیک: نوع خبر و تاریخ.</td><td><span class="sev s2">متوسط</span></td></tr><tr><td>دسترس‌پذیری</td><td>سوییچ خاموش ۱٫۱ به ۱ کنتراست داشت و دیده نمی‌شد.</td><td>مرز ۱ پیکسلی label-2 با ۶٫۸ به ۱.</td><td><span class="sev s3">زیاد</span></td></tr><tr><td>وضعیت سیستم</td><td>«هفته‌ی دیزاین ۱۴۰۵» بعد از گذشتن تاریخ هنوز «به‌زودی» بود.</td><td>از سایت رسمی چک و با تاریخ ۶ تا ۱۲ بهمن ثبت شد.</td><td><span class="sev s3">زیاد</span></td></tr><tr><td>کمک و حالت خالی</td><td>تب دیزاین فقط چند خبر قدیمی داشت.</td><td>جمله‌ی صادقانه + هفته‌ی دیزاین + مسابقه‌های دیزاین باز.</td><td><span class="sev s3">زیاد</span></td></tr><tr><td>خوانایی</td><td>«اردیبهشت» از کادر ماه بیرون می‌زد.</td><td>کادر ۶۴ پیکسل و اندازه‌ی کوچک‌تر برای ماه‌های بلند.</td><td><span class="sev s1">کم</span></td></tr><tr><td>مینیمال</td><td>بخش‌های خالی عدد «۰» داشتند.</td><td>عدد صفر حذف شد؛ جمله کافی است.</td><td><span class="sev s1">کم</span></td></tr><tr><td>تطابق با دنیای واقعی</td><td>جست‌وجوی بی‌نتیجه راه بعدی نداشت و نام برگزارکننده را نمی‌گشت.</td><td>توضیح و دو دکمه‌ی ادامه؛ برگزارکننده هم جست‌وجو می‌شود.</td><td><span class="sev s3">زیاد</span></td></tr><tr><td>زیبایی و خوانایی</td><td>«یادآوری فعال» داخل دکمه دو خط می‌شد.</td><td>برچسب کوتاه‌تر: «یادآور روشن».</td><td><span class="sev s1">کم</span></td></tr></tbody></table>
+      <p class="foot">بازبینی با اسکریپت خودکار (سرریز افقی، متن بریده، عکس خراب، اندازه‌ی لمس) و نگاه دستی به هر صفحه انجام شد. همه‌ی ۱۰ مورد اصلاح شد. این ارزیابی خبره است، نه تست با کاربر.</p></section><section class="board "><header class="bh"><div class="bn">۲۹</div><div><p class="kick">از ظاهر iOS به سوئیس مدرن</p><h2>بازطراحی: قبل و بعد</h2></div></header>
+      <div class="ba">
+        <div class="col"><span class="tag2 bad">قبل · ۱۱ آبان</span><div class="phones two"><div class="phone sm"><img src="assets/02-visual-art-feed.jpg" alt=""><i class="island"></i></div><div class="phone sm"><img src="assets/old-detail.jpg" alt=""><i class="island"></i></div></div></div>
+        <div class="why"><h4>چرا عوض شد</h4><p>نسخه‌ی اول گروه‌های خاکستری iOS، کارت‌های رنگی و کاورهای ساختگی داشت. کاورهای ساختگی با اصل «داده‌ی واقعی» نمی‌خواند و جعبه‌ها صفحه را شلوغ می‌کرد. در نسخه‌ی نهایی ساختار با یک خط ۱ پیکسلی بالای هر بخش و خط مو بین ردیف‌ها ساخته می‌شود، تصویر فقط واقعی است و آبی تنها رنگ عمل است.</p>
+          <p class="note">یک نسخه‌ی سوئیس خاکستری و مشکی هم امتحان شد و به‌خاطر «افسرده» بودن کنار رفت؛ نسخه‌ی نهایی سفید و گرم ماند.</p></div>
+        <div class="col"><span class="tag2 good">بعد · ۹ آذر</span><div class="phones two"><div class="phone sm"><img src="shots/home-light.jpg" alt=""><i class="island"></i></div><div class="phone sm"><img src="shots/event-light.jpg" alt=""><i class="island"></i></div></div></div>
+      </div></section><section class="board "><header class="bh"><div class="bn">۳۰</div><div><p class="kick">کنتراست محاسبه‌شده، نه حدسی</p><h2>دسترس‌پذیری</h2></div></header>
+      <div class="grid2">
+        <table class="cr"><tbody><tr><td><span class="chip" style="color:#0B0B0F;background:#FFFFFF">نمونه</span></td><td>متن اصلی روی زمینه · روز</td><td class="ltr">19.64:1</td><td>✓</td></tr><tr><td><span class="chip" style="color:#575A70;background:#FFFFFF">نمونه</span></td><td>متن ثانویه · روز</td><td class="ltr">6.77:1</td><td>✓</td></tr><tr><td><span class="chip" style="color:#3452FF;background:#FFFFFF">نمونه</span></td><td>آبی پاگرد روی سفید</td><td class="ltr">5.53:1</td><td>✓</td></tr><tr><td><span class="chip" style="color:#0B0B0F;background:#FF6A4D">نمونه</span></td><td>متن تیره روی مرجانی</td><td class="ltr">6.94:1</td><td>✓</td></tr><tr><td><span class="chip" style="color:#FFFFFF;background:#FF6A4D">نمونه</span></td><td>سفید روی مرجانی (ممنوع)</td><td class="ltr">2.83:1</td><td>✕</td></tr><tr><td><span class="chip" style="color:#0A7355;background:#e3f7e8">نمونه</span></td><td>سبز روی زمینه‌ی سبز · روز</td><td class="ltr">5.21:1</td><td>✓</td></tr><tr><td><span class="chip" style="color:#B84E00;background:#ffefd9">نمونه</span></td><td>کهربایی روی زمینه‌ی کهربایی · روز</td><td class="ltr">4.51:1</td><td>✓</td></tr><tr><td><span class="chip" style="color:#FFFFFF;background:#0B0B0F">نمونه</span></td><td>متن اصلی · شب</td><td class="ltr">19.64:1</td><td>✓</td></tr><tr><td><span class="chip" style="color:#96969e;background:#0B0B0F">نمونه</span></td><td>متن ثانویه · شب</td><td class="ltr">6.69:1</td><td>✓</td></tr><tr><td><span class="chip" style="color:#7088FF;background:#0B0B0F">نمونه</span></td><td>آبی شب روی زمینه</td><td class="ltr">6.23:1</td><td>✓</td></tr><tr><td><span class="chip" style="color:#575A70;background:#FFFFFF">نمونه</span></td><td>مرز سوییچ خاموش (جدید)</td><td class="ltr">6.77:1</td><td>✓</td></tr><tr><td><span class="chip" style="color:#F3F4F8;background:#FFFFFF">نمونه</span></td><td>زمینه‌ی سوییچ خاموش (قدیم)</td><td class="ltr">1.10:1</td><td>✕</td></tr></tbody></table>
+        <ul class="feat">
+          <li><b>ناحیه‌ی لمس ۴۴ پیکسل</b>نقطه‌های ۱۸ پیکسلی نقشه ناحیه‌ی لمس نامرئی ۴۲ پیکسلی دارند.</li>
+          <li><b>کاهش حرکت</b>لودینگ و انیمیشن‌ها با تنظیم «کاهش حرکت» ساده می‌شوند.</li>
+          <li><b>صفحه‌خوان</b>همه‌ی دکمه‌های آیکنی برچسب دارند؛ برگه‌ها role=dialog و Escape دارند.</li>
+          <li><b>رنگ تنها معنا نیست</b>«الان باز» هم نقطه‌ی مرجانی دارد هم متن.</li>
+          <li><b>آنچه مانده</b>آزمون با VoiceOver و Dynamic Type روی گوشی واقعی.</li>
+        </ul>
+      </div></section><section class="board "><header class="bh"><div class="bn">۳۱</div><div><p class="kick">سه نقطه مثل پله بالا می‌پرند</p><h2>حرکت و لودینگ</h2></div></header><div class="phones four"><div class="phone sm"><img src="assets/sp3.jpg" alt=""><i class="island"></i></div><div class="phone sm"><img src="assets/sp6.jpg" alt=""><i class="island"></i></div><div class="phone sm"><img src="assets/sp9.jpg" alt=""><i class="island"></i></div><div class="phone sm"><img src="assets/sp12.jpg" alt=""><i class="island"></i></div></div>
+      <p class="note">حدود ۳ ثانیه: نقطه‌ها بالا می‌پرند، نقطه‌ی مرجانی فرود می‌آید، کلمه ظاهر می‌شود و صفحه در نقطه‌ی مرجانی جمع می‌شود. فقط transform و opacity متحرک‌اند؛ یک ضربه رد می‌کند. سبک‌های clay، bauhaus، memphis و synthwave هم ساخته و کنار گذاشته شدند.</p></section><section class="board "><header class="bh"><div class="bn">۳۲</div><div><p class="kick">آنچه ساخته شد و آنچه مانده</p><h2>نتیجه و گام بعد</h2></div></header>
+      <div class="stats">
+        <div><b>۱۸</b><span>صفحه، روز و شب</span></div>
+        <div><b>۲۱</b><span>کامپوننت توکن‌دار</span></div>
+        <div><b>۲۴۱</b><span>توکن در سه لایه</span></div>
+        <div><b>۲۳</b><span>تست خودکار داده</span></div>
+        <div><b>۱۰</b><span>مشکل یافته و اصلاح‌شده</span></div>
+      </div>
+      <div class="grid2 mid">
+        <div><h4 class="h4">گام بعد</h4><ol class="qs">
+          <li>اجرای مصاحبه، پرسشنامه و تست کاربردپذیری طبق برنامه</li>
+          <li>پایلوت ۴ هفته‌ای با ۵۰ کاربر و سنجش بازگشت هفتگی</li>
+          <li>روال هفتگی تازه‌سازی داده، به‌ویژه تجربه‌ها</li>
+          <li>منبع دیزاین‌محور برای تب دیزاین (انجمن‌ها، دانشکده‌ها)</li>
+          <li>دامنه، علامت تجاری و TestFlight</li></ol></div>
+        <div class="bigidea"><span>آنچه یاد گرفتم</span><p>در محصول اطلاعاتی، کیفیت داده خودِ تجربه است. نوشتن «نمی‌دانیم» هم طراحی است: برچسب، منبع و حالت خالی همه جزئی از رابط‌اند.</p></div>
+      </div></section><section class="board end"><div class="thanks"><img src="assets/pagard-logo-fa.svg" alt=""><h2>ممنون که خواندید</h2>
+      <p>پاگرد · راهنمای هفتگی هنر، دیزاین و تجربه‌های تازه‌ی تهران</p>
+      <p class="foot">عکس رویدادها: گالری‌اینفو و تیوال، با اعتبار و لینک در اپ؛ مالکیت با هنرمندان و برگزارکنندگان است. نقشه: © مشارکت‌کنندگان OpenStreetMap. فونت: Estedad (SIL OFL).</p></div></section></body></html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Base</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+html,body{margin:0;overflow:hidden}
+.g{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;color:#8C99AE;flex:none}
+.g.dk{color:#5B6980}
+.p{border-radius:99px;background:#D2D7E0;flex:none}
+.pl{border-radius:99px;background:#E8EAEE;flex:none}
+.pd{border-radius:99px;background:#AEB7C6;flex:none}
+.bx{background:#D5DAE3;display:flex;align-items:center;justify-content:center;color:#8C99AE;flex:none;box-sizing:border-box}
+.ci{width:40px;height:40px;border-radius:50%;background:#EEF0F4;display:flex;align-items:center;justify-content:center;flex:none}
+.ol{border:1.5px solid #7F8CA3;border-radius:99px;flex:none;box-sizing:border-box}
+.cd{background:#F4F5F8;border-radius:22px;box-sizing:border-box}
+.sw{width:52px;height:32px;border-radius:99px;background:#E8EAEE;position:relative;flex:none}
+.sw i{position:absolute;top:4px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(60,72,96,.25)}
+.sw.on{background:#AEB7C6}
+.row{display:flex;gap:12px;align-items:center}
+.col{flex:1;display:flex;flex-direction:column;gap:8px;min-width:0}
+.scr{width:402px;height:874px;box-sizing:border-box;background:#fff;display:flex;flex-direction:column;overflow:hidden;position:relative}
+.body{flex:1;padding:0 20px;display:flex;flex-direction:column;gap:16px;overflow:hidden}
+.mir{transform:scaleX(-1)}
+[dir=ltr] .flip{transform:scaleX(-1)}
+</style>
+</helmet>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-img" viewBox="0 0 48 48"><rect x="6" y="6" width="36" height="36" rx="9"/><circle cx="31" cy="17" r="3.6"/><path d="M8 35l11-11 8 8 5-5 9 9"/></symbol>
+  <symbol id="i-user" viewBox="0 0 48 48"><path d="M24 8c-5 0-8 3.6-8 8 0 3.4 1.8 6.2 4.4 7.4L20 28h8l-.4-4.6C30.2 22.2 32 19.4 32 16c0-4.4-3-8-8-8z"/><rect x="12" y="30" width="24" height="12" rx="2"/></symbol>
+  <symbol id="i-search" viewBox="0 0 48 48"><circle cx="22" cy="22" r="12"/><path d="M31 31l10 10"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 48 48"><path d="M6 14h22M36 14h6M6 34h6M20 34h22"/><circle cx="32" cy="14" r="4"/><circle cx="16" cy="34" r="4"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 48 48"><rect x="6" y="10" width="36" height="32" rx="9"/><path d="M6 20h36M16 6v8M32 6v8"/><circle cx="31" cy="30" r="3" fill="currentColor"/></symbol>
+  <symbol id="i-bank" viewBox="0 0 48 48"><path d="M6 18L24 7l18 11M10 22v14M19 22v14M29 22v14M38 22v14M6 42h36"/></symbol>
+  <symbol id="i-horn" viewBox="0 0 48 48"><path d="M8 20v8a3 3 0 003 3h4l14 10V7L15 17h-4a3 3 0 00-3 3zM36 18a9 9 0 010 12"/></symbol>
+  <symbol id="i-news" viewBox="0 0 48 48"><rect x="7" y="8" width="28" height="32" rx="7"/><path d="M35 17h4a3 3 0 013 3v14a6 6 0 01-6 6H14M14 18h14M14 25h14M14 32h8"/></symbol>
+  <symbol id="i-star" viewBox="0 0 48 48"><path d="M24 6l5.2 11 12 1.6-8.8 8.3 2.2 11.9L24 32.3 13.4 38.8l2.2-11.9-8.8-8.3 12-1.6z"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 48 48"><path d="M30 10L16 24l14 14"/></symbol>
+  <symbol id="i-chevr" viewBox="0 0 48 48"><path d="M18 10l14 14-14 14"/></symbol>
+  <symbol id="i-down" viewBox="0 0 48 48"><path d="M10 18l14 14 14-14"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 48 48"><path d="M24 43s-13-12-13-23a13 13 0 0126 0c0 11-13 23-13 23z"/><circle cx="24" cy="20" r="4.5"/></symbol>
+  <symbol id="i-bookmark" viewBox="0 0 48 48"><path d="M12 6h24v36l-12-8-12 8z"/></symbol>
+  <symbol id="i-share" viewBox="0 0 48 48"><path d="M24 6v26M15 15l9-9 9 9M10 24v16h28V24"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 48 48"><path d="M12 32V22a12 12 0 0124 0v10l3 4H9zM20 40a4 4 0 008 0"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M24 13v11l8 5"/></symbol>
+  <symbol id="i-map" viewBox="0 0 48 48"><path d="M6 12l12-4 12 4 12-4v28l-12 4-12-4-12 4zM18 8v28M30 12v28"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 48 48"><path d="M22 6l4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/><path d="M38 30l1.5 4.5L44 36l-4.5 1.5L38 42l-1.5-4.5L32 36l4.5-1.5z"/></symbol>
+  <symbol id="i-close" viewBox="0 0 48 48"><path d="M12 12l24 24M36 12L12 36"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 48 48"><path d="M24 10v28M10 24h28"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 48 48"><path d="M10 24h28"/></symbol>
+  <symbol id="i-check" viewBox="0 0 48 48"><path d="M10 25l9 9 19-20"/></symbol>
+  <symbol id="i-info" viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M24 22v12M24 14.5v.5"/></symbol>
+  <symbol id="i-link" viewBox="0 0 48 48"><path d="M20 28a8 8 0 0011 0l6-6a8 8 0 00-11-11l-2 2M28 20a8 8 0 00-11 0l-6 6a8 8 0 0011 11l2-2"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 48 48"><rect x="16" y="16" width="26" height="26" rx="7"/><path d="M32 16V13a7 7 0 00-7-7H13a7 7 0 00-7 7v12a7 7 0 007 7h3"/></symbol>
+  <symbol id="i-logo" viewBox="0 0 48 48"><path d="M10 40V22a14 14 0 0128 0v18"/><path d="M10 40h28"/><circle cx="24" cy="23" r="4" fill="currentColor"/></symbol>
+  <symbol id="i-music" viewBox="0 0 48 48"><path d="M18 36V12l22-4v24"/><circle cx="12" cy="36" r="6"/><circle cx="34" cy="32" r="6"/></symbol>
+  <symbol id="i-mask" viewBox="0 0 48 48"><path d="M8 10h32v14a16 16 0 01-32 0z"/><circle cx="18" cy="21" r="2.2" fill="currentColor"/><circle cx="30" cy="21" r="2.2" fill="currentColor"/><path d="M18 30a8 8 0 0012 0"/></symbol>
+  <symbol id="i-brush" viewBox="0 0 48 48"><path d="M10 38L38 10M16 10h-6v6M32 38h6v-6M18 30l-4 4M26 22l-4 4M34 14l-4 4"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 48 48"><rect x="7" y="7" width="14" height="14" rx="4"/><rect x="27" y="7" width="14" height="14" rx="4"/><rect x="7" y="27" width="14" height="14" rx="4"/><rect x="27" y="27" width="14" height="14" rx="4"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M6 24h36M24 6c-7 6-7 30 0 36M24 6c7 6 7 30 0 36"/></symbol>
+</defs></svg>
+<div style="position:absolute;top:0;left:0;width:24px;height:24px"></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":24,"height":24}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Chips</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<dc-import name="H00_Base" hint-size="0,0"></dc-import>
+<div style="width:362px;height:36px;display:flex;gap:8px;overflow:hidden">
+  <sc-for list="{{chips}}" as="c" hint-placeholder-count="5"><div class="{{c.cls}}" style="width:{{c.w}}px;height:36px"></div></sc-for>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"count":{"editor":"int","default":5,"min":2,"max":6},"selected":{"editor":"int","default":0,"min":-1,"max":5},"$preview":{"width":362,"height":36}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const w = [96, 64, 72, 60, 84, 64];
+    const n = this.props.count ?? 5;
+    const s = this.props.selected ?? 0;
+    return { chips: w.slice(0, n).map((x, i) => ({ w: x, cls: i === s ? 'pd' : 'pl' })) };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+ "_comment": "Things we expect but cannot confirm. Never shown as events until a primary source confirms dates.",
+ "items": [
+  {
+   "name_fa": "هفته‌ی دیزاین تهران ۱۴۰۵",
+   "name_en": "Tehran Design Week 2026",
+   "domain": "design",
+   "status": "confirmed",
+   "claim": "Official site checked 2026-11-30: exhibition 6-9 Bahman 1405 at Iran Mall, city programme 6-12 Bahman.",
+   "check": "https://tehrandesignw.com/ and its Instagram account tehran_design_week",
+   "note_fa": "۶ تا ۱۲ بهمن · نمایشگاه در ایران‌مال",
+   "note_en": "26 Jan to 1 Feb · exhibition at Iran Mall",
+   "url": "https://tehrandesignw.com/"
+  },
+  {
+   "name_fa": "هفته گرافیک",
+   "name_en": "Graphic Week (Iran Graphic Designers Society)",
+   "domain": "design",
+   "status": "pattern_only",
+   "claim": "Past reports place it around Ordibehesht each year. No 1405 information found.",
+   "check": "Society's website and media pages",
+   "note_fa": "در سال‌های گذشته حدود اردیبهشت برگزار شده. برای ۱۴۰۵ خبری پیدا نشد.",
+   "note_en": "Held around late April or May in past years. No news yet for 2026.",
+   "show": false
+  },
+  {
+   "name_fa": "ماه هنر تهران",
+   "name_en": "Tehran Art Month",
+   "domain": "visual_art",
+   "status": "ended",
+   "claim": "A news item on Gallery Info announced it for 30 Mordad to 20 Shahrivar 1405.",
+   "check": "organizer",
+   "note_fa": "۳۰ مرداد تا ۲۰ شهریور ۱۴۰۵",
+   "note_en": "21 Aug to 11 Sep 2026"
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "_comment": "News and monthly recaps, written in our own words from the cited sources.",
+ "news": [
+  {
+   "id": "mehr-recap",
+   "date": "2026-10-22",
+   "kind": "recap",
+   "title_fa": "آنچه گذشت: مهر ۱۴۰۵ در گالری‌های تهران",
+   "title_en": "Missed it? Mehr 2026 in Tehran's galleries",
+   "lead_fa": "چند نمایشگاهی که در مهر برپا بود و حالا تمام شده، با تمرکز بر آن‌هایی که به کار طراح‌ها می‌آید.",
+   "lead_en": "Shows that ran in Mehr and have now closed, with a focus on the ones designers would care about.",
+   "body_fa": [
+    "«تک فریم»: نمایشگاه گروهی تصویرسازی در گالری لاله، ۳ تا ۲۸ مهر.",
+    "هفتمین نمایشگاه جواهر معاصر در گالری آریا، ۳ تا ۲۴ مهر.",
+    "«مبل‌ها به یاد می‌آورند»: نمایشگاه سپیده کاشانی منصور در گالری خط سفید، ۱۷ تا ۲۷ مهر.",
+    "«اثر ثانویه»: نمایشگاه گروهی کاریکاتور در آرتیبیشن، ۳ تا ۱۷ مهر.",
+    "«سالانه ۱۴۰۵»: نمایشگاه گروهی سالانه‌ی گالری ماه، ۲۷ شهریور تا ۲۸ مهر.",
+    "نمایشگاه بدون عنوان فریدون کسرائی در فضای تعاملی تلاس و نمایشگاه آثار زنده‌یاد جواد مجابی در گالری گویا، هر دو ۱۷ تا ۲۴ مهر."
+   ],
+   "body_en": [
+    "Single Frame: a group illustration show at Laleh Gallery, 25 Sep to 20 Oct.",
+    "The seventh contemporary jewellery exhibition at Aria Gallery, 25 Sep to 16 Oct.",
+    "The Sofas Remember: Sepideh Kashani Mansour at Khat-e Sefid Gallery, 9 to 19 Oct.",
+    "Secondary Effect: a group caricature show at Artibition, 25 Sep to 9 Oct.",
+    "Annual 1405: Mah Gallery's yearly group show, 18 Sep to 20 Oct.",
+    "An untitled show by Fereydoun Kasraei at Talas and a show of the late Javad Mojabi at Goya Gallery, both 9 to 16 Oct."
+   ],
+   "sources": [
+    {
+     "label": "ایمنا، گالری‌گردی ۱۷ مهر ۱۴۰۵",
+     "url": "https://www.imna.ir/news/1010751/"
+    }
+   ],
+   "image": "iranshahr-gallery",
+   "galleries": []
+  },
+  {
+   "id": "taraz",
+   "date": "2026-09-23",
+   "kind": "design",
+   "title_fa": "مدرسه‌ی ملی طراحی محصول «طراز» نخستین دوره‌اش را آغاز کرد",
+   "title_en": "Taraz, a national product design school, opens its first cohort",
+   "lead_fa": "برنامه‌ای برای شرکت‌های فناور پارک‌های علم و فناوری که محصولی در حال توسعه یا در بازار دارند.",
+   "lead_en": "A programme for tech-park companies with a product in development or on the market.",
+   "body_fa": [
+    "برگزارکننده: معاونت فناوری و نوآوری وزارت علوم با همکاری دانشگاه هنر اسلامی تبریز.",
+    "ثبت‌نام: ۷ تا ۱۷ مهر ۱۴۰۵.",
+    "قالب: آموزش حضوری و آنلاین، بوت‌کمپ، منتورینگ و مشاوره.",
+    "موضوع‌ها: طراحی و توسعه‌ی محصول، تجربه‌ی کاربری، کیفیت، هویت برند، تجاری‌سازی و صادرات.",
+    "جزئیات پذیرش در فراخوان رسمی اعلام می‌شود."
+   ],
+   "body_en": [
+    "Run by the Ministry of Science's technology and innovation office with the Islamic Art University of Tabriz.",
+    "Registration: 29 Sep to 9 Oct 2026.",
+    "Format: in-person and online training, bootcamps, mentoring and consulting.",
+    "Topics: product design and development, UX, quality, brand identity, commercialisation and export.",
+    "Admission details come with the official call."
+   ],
+   "sources": [
+    {
+     "label": "بازار کار",
+     "url": "https://bazarekar.ir/fa/news/181787/"
+    }
+   ],
+   "image": null,
+   "galleries": []
+  },
+  {
+   "id": "design-week-1405",
+   "date": "2026-11-30",
+   "kind": "design",
+   "title_fa": "هفته‌ی دیزاین تهران ۱۴۰۵: ۶ تا ۱۲ بهمن",
+   "title_en": "Tehran Design Week 2027 edition: 26 Jan to 1 Feb",
+   "lead_fa": "دوره‌ی سوم با شعار «تهران، در حال دیزاین» اعلام شد: بخش نمایشگاهی ۶ تا ۹ بهمن در ایران‌مال و بخش شهری ۶ تا ۱۲ بهمن در گالری‌ها، شوروم‌ها و کافه‌های شهر.",
+   "lead_en": "The third edition, \"Tehran, designing\", is announced: an exhibition 26 to 29 Jan at Iran Mall and a city programme 26 Jan to 1 Feb in galleries, showrooms and cafés.",
+   "body_fa": [
+    "بخش نمایشگاهی از ۶ تا ۹ بهمن ۱۴۰۵ در مرکز نمایشگاه و همایش بین‌المللی ایران‌مال برگزار می‌شود و بخش شهری از ۶ تا ۱۲ بهمن در دانشگاه‌ها، گالری‌ها، مال‌ها، شوروم‌ها و کافه‌های تهران.",
+    "هفت محور امسال: دیزاین و هوش مصنوعی، دیزاین و شهر، دیزاین اجتماعی، ساخت و صنایع خلاق، مواد آینده، دیزاین و کسب‌وکار، و فرهنگ دیزاین.",
+    "مسابقه‌ی هفته‌ی دیزاین در سه بخش برند، دیزاینر و کانسپت است؛ ثبت اثر در زمان بررسی ما (۹ آذر) هنوز «به‌زودی» بود. فراخوان کامل به صورت PDF در سایت رسمی است.",
+    "دوره‌ی ۱۴۰۴ از ۲۰ تا ۲۶ آبان برگزار شده بود. برگزارکننده فیپکو است."
+   ],
+   "body_en": [
+    "The exhibition runs 6 to 9 Bahman 1405 (26 to 29 Jan 2027) at the Iran Mall exhibition and convention centre; the city programme runs 6 to 12 Bahman in universities, galleries, malls, showrooms and cafés.",
+    "Seven themes: design and AI, design and the city, social design, making and creative industries, future materials, design and business, design culture.",
+    "The design competition has brand, designer and concept sections; entries were still \"coming soon\" when we checked on 30 Nov. The full call is a PDF on the official site.",
+    "The 2025 edition ran 20 to 26 Aban. The organiser is FIPCO."
+   ],
+   "sources": [
+    {
+     "label": "سایت هفته‌ی دیزاین تهران",
+     "url": "https://tehrandesignw.com/"
+    },
+    {
+     "label": "فراخوان ۱۴۰۵ (PDF)",
+     "url": "https://tehrandesignw.com/wp-content/uploads/2026/11/tdw-1405-call.pdf"
+    }
+   ],
+   "image": null,
+   "galleries": []
+  },
+  {
+   "id": "art-month-1405",
+   "date": "2026-08-22",
+   "kind": "visual_art",
+   "title_fa": "«ماه هنر تهران» در بیش از ۱۰۰ نقطه‌ی شهر",
+   "title_en": "Tehran Art Month across more than 100 venues",
+   "lead_fa": "رویداد یک‌ماهه‌ای که گالری‌ها، موزه‌ها و فضاهای فرهنگی را به هم وصل کرد، از ۳۰ مرداد تا ۲۰ شهریور ۱۴۰۵.",
+   "lead_en": "A month-long event linking galleries, museums and cultural spaces, 21 Aug to 11 Sep 2026.",
+   "body_fa": [
+    "افتتاحیه عصر جمعه ۳۰ مرداد در خانه‌ی هنرمندان ایران برگزار شد.",
+    "برنامه‌ها شامل نمایشگاه، اجرا و رویدادهای هنری در سراسر شهر بود.",
+    "انجمن صنفی گالری‌داران تهران در آن مشارکت داشت و اداره‌ی کل هنرهای تجسمی خبر آن را منتشر کرد."
+   ],
+   "body_en": [
+    "It opened on the evening of Friday 21 Aug at the Iranian Artists Forum.",
+    "The programme included exhibitions, performances and art events across the city.",
+    "The Tehran gallery owners' association took part, and the Directorate General of Visual Arts announced it."
+   ],
+   "sources": [
+    {
+     "label": "میز هنری",
+     "url": "https://mizehonari.ir/"
+    },
+    {
+     "label": "برنا نیوز",
+     "url": "https://borna.news/fa/news/2379170/"
+    }
+   ],
+   "image": "artists-house",
+   "galleries": [
+    "artists-house"
+   ]
+  },
+  {
+   "id": "art-fair-1404",
+   "date": "2025-12-08",
+   "kind": "archive",
+   "title_fa": "نخستین آرت‌فر تهران با مفهوم «کاغذ باز»",
+   "title_en": "Tehran's first art fair, built around paper",
+   "lead_fa": "انجمن گالری‌های تهران نخستین آرت‌فر شهر را با تمرکز بر آثار روی کاغذ برگزار کرد.",
+   "lead_en": "The Tehran Art Galleries Association held the city's first art fair, focused on works on paper.",
+   "body_fa": [
+    "۴۲ گالری در آن شرکت کردند، از جمله ثالث، سیحون، شیرین، عصر، هما، آتبین و آرتیبیشن.",
+    "انجمن صنفی طراحان گرافیک ایران و انجمن تصویرگران ایران هم غرفه داشتند.",
+    "این رویداد خودش را نخستین آرت‌فر کاغذمحور منطقه معرفی کرد."
+   ],
+   "body_en": [
+    "42 galleries took part, among them Saless, Seyhoun, Shirin, Asr, Homa, Atbin and Artibition.",
+    "The Iranian Graphic Designers Society and the Iranian Illustrators Society also had booths.",
+    "It presented itself as the region's first paper-focused art fair."
+   ],
+   "sources": [
+    {
+     "label": "Iran Art",
+     "url": "https://www.iranart.news/Section-news-2/74891-frame-from-every-booth-photos-from-the-tehran-art-fair"
+    }
+   ],
+   "image": null,
+   "galleries": [
+    "saless",
+    "seyhoun",
+    "shirin",
+    "asr",
+    "homa"
+   ]
+  },
+  {
+   "id": "stage-mehr-recap",
+   "date": "2026-10-22",
+   "kind": "recap",
+   "title_fa": "آنچه گذشت: موسیقی و تئاتر مهر ۱۴۰۵",
+   "title_en": "Missed it? Music and theatre in Mehr 2026",
+   "lead_fa": "جشنواره‌ی نمایش عروسکی، ارکستر سمفونیک و چند اجرای شاخص که در مهر روی صحنه رفتند.",
+   "lead_en": "The puppet theatre festival, the symphony orchestra and other notable stage nights of Mehr.",
+   "body_fa": [
+    "بیست‌ویکمین جشنواره‌ی بین‌المللی نمایش عروسکی تهران (مبارک)، از ۲۶ مهر تا پایان مهر، در تالارهای چهارسو، قشقایی، سایه و کارگاه نمایش تئاتر شهر.",
+    "ارکستر سمفونیک تهران با برنامه‌ی «به سبک ایتالیایی» به رهبری نصیر حیدریان، ۲۸ مهر در تالار وحدت: اثری از شوبرت و کنسرتو راپسودی خاچاطوریان با تکنوازی ویولنسل مجید اسماعیلی.",
+    "«شب اپرای آذربایجان»، ۱۸ مهر در برج میلاد.",
+    "ارکستر چکاوک به رهبری رضا شایسته، ۲۳ مهر، و سه‌نوازی حسام اینانلو، مازیار یونسی و روزبه فدوی، ۲۴ مهر، هر دو در تالار وحدت.",
+    "پرفورمنس «زنگ‌ها» با اجرای میلاد درخشانی و همایون نصیری در خانه‌ی هنر ناتمام، ۲۳ و ۲۴ مهر.",
+    "در تئاتر شهر، «کورش» به کارگردانی نادر برهانی‌مرند در تالار اصلی و «جزیره» به کارگردانی اکبر زنجان‌پور در تالار چهارسو اجرا شد."
+   ],
+   "body_en": [
+    "The 21st Tehran International Puppet Theatre Festival (Mobarak), from 18 Oct to the end of Mehr (22 Oct), in the City Theater's Chaharsou, Ghashghaei, Sayeh and Workshop halls.",
+    "The Tehran Symphony Orchestra's In the Italian Style under Nasir Heydarian, 20 Oct at Vahdat Hall: Schubert and Khachaturian's Concerto-Rhapsody with cellist Majid Esmaeili.",
+    "Azerbaijan Opera Night, 10 Oct at Milad Tower.",
+    "The Chakavak Orchestra under Reza Shayesteh on 15 Oct, and a trio of Hesam Inanlou, Maziar Younesi and Roozbeh Fadavi on 16 Oct, both at Vahdat Hall.",
+    "Bells, a performance by Milad Derakhshani and Homayoun Nasiri at Khaneh Honar-e Natamam, 15 and 16 Oct.",
+    "At the City Theater, Kourosh directed by Nader Borhani-Marand played the Main Hall, and The Island by Akbar Zanjanpour played Chaharsou Hall."
+   ],
+   "sources": [
+    {
+     "label": "خبرآنلاین، برنامه‌ی پاییزی تئاتر شهر",
+     "url": "https://www.khabaronline.ir/news/2281196/"
+    },
+    {
+     "label": "ایمنا، ارکستر سمفونیک تهران",
+     "url": "https://www.imna.ir/news/1011935/"
+    },
+    {
+     "label": "جوان آنلاین، شب اپرای آذربایجان",
+     "url": "https://www.javanonline.ir/fa/news/1382256/"
+    },
+    {
+     "label": "پورسون، کنسرت‌های هفته",
+     "url": "https://purson.ir/fa/content/1470490/"
+    }
+   ],
+   "image": "city-theater",
+   "galleries": [
+    "city-theater",
+    "vahdat-hall"
+   ]
+  },
+  {
+   "id": "city-theater-autumn",
+   "date": "2026-09-29",
+   "kind": "theater",
+   "title_fa": "برنامه‌ی پاییزی تئاتر شهر اعلام شد",
+   "title_en": "City Theater announces its autumn programme",
+   "lead_fa": "پانزده اجرا در پنج تالار برای مهر، آبان و آذر ۱۴۰۵.",
+   "lead_en": "Fifteen productions across five halls for Mehr, Aban and Azar 1405.",
+   "body_fa": [
+    "آبان: «مُخَیَّلات عُلیا» (حسین کیانی)، «خسروپرویز» (سهند خیرآبادی)، «بشنو/ تا یک بشمار/ زمین و چرخ» (زهرا صبری)، «تَن» (رضا بهکام) و «ساوانابای» (یاسر متاجی).",
+    "آذر: «هیچ‌کَس به ما سلامی نکرد» (قطب‌الدین صادقی)، «۳۹ پله»، «آژاکس؛ زنان تراخیس» و «شعبان بی‌مخ».",
+    "برنامه فقط ماه اجرا را اعلام کرده است؛ شب‌ها و ساعت‌ها را از تئاتر شهر بپرسید."
+   ],
+   "body_en": [
+    "Aban: Supreme Imaginings (Hossein Kiani), Khosrow Parviz (Sahand Kheirabadi), a triple bill by Zahra Sabri, Body (Reza Behkam) and Savanabay (Yaser Motaji).",
+    "Azar: No One Greeted Us (Qotbeddin Sadeghi), The 39 Steps, Ajax and The Women of Trachis, and Shaban Bi-Mokh.",
+    "The programme gives months only; check nights and times with the City Theater."
+   ],
+   "sources": [
+    {
+     "label": "خبرآنلاین",
+     "url": "https://www.khabaronline.ir/news/2281196/"
+    }
+   ],
+   "image": "sample-stage",
+   "galleries": [
+    "city-theater"
+   ]
+  },
+  {
+   "id": "baraayand-argo",
+   "date": "2026-10-23",
+   "kind": "design",
+   "title_fa": "«برآیند، دعوت سوم»: معماری دانشجویی در کارخانه‌ی آرگو",
+   "title_en": "Barayand, Third Invitation: student architecture at the Argo Factory",
+   "lead_fa": "نمایش آثار دانشجویان کانون معماران معاصر همراه با مجموعه‌ای از نشست‌های تخصصی معماری، ۲۹ مهر تا ۱ آبان.",
+   "lead_en": "Work by students of the Kanoon-e Memaran-e Moaser with a run of architecture talks, 21 to 23 Oct.",
+   "body_fa": [
+    "محل: کارخانه‌ی آرگو.",
+    "برنامه شامل نمایش آثار و نشست‌های تخصصی معماری بود.",
+    "این رویداد تمام شده است؛ اگر دوره‌ی بعدی اعلام شود، در پاگرد می‌آید."
+   ],
+   "body_en": [
+    "Venue: the Argo Factory.",
+    "The programme combined a show of student work with architecture talks.",
+    "It has closed; the next edition will be listed once announced."
+   ],
+   "sources": [
+    {
+     "label": "خبرگزاری مهر",
+     "url": "https://www.mehrnews.com/news/6980438/"
+    }
+   ],
+   "image": null,
+   "galleries": []
+  }
+ ]
+}

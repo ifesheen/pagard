@@ -1,0 +1,115 @@
+{
+  "_comment": "Hand-extracted from an English weekly roundup. Shows that had already closed by 24 Oct 2026 (Jaleh Gallery, Bahar Akhavan, closed 23 Oct) are left out. Iranshahr and Shirin entries from the same article are folded into the records from the first source as corroboration. The untitled Saless Gallery entry was merged into the matching record from the first source.",
+  "source_url": "https://www.tehrantimes.com/news/531146/Tehran Times",
+  "source_published": "2026-10-17",
+  "context_year": 1405,
+  "events": [
+    {
+      "type": "exhibition",
+      "venue_name_en": "Ech Gallery",
+      "venue_address": "10 Mirza Taraj, opposite Dowlat St., Shariati Ave.",
+      "date_end_iso": "2026-10-30",
+      "disciplines": [
+        "painting"
+      ],
+      "participants": [
+        "سحر فرح"
+      ],
+      "notes": "Painting show by Sahar Farah. Start date, hours and Persian names not stated in the source. Persian title, venue name and dates from darz.art (listing of 24 Mehr - 22 Aban shows); end date agrees.",
+      "title_en": "Xabnameh",
+      "title_fa": "خوابنامه",
+      "venue_name_fa": "گالری اِچ",
+      "date_start": "24 مهر",
+      "corroborations": 1,
+      "about_fa": "نمایشگاه انفرادی نقاشی سحر فرح.",
+      "about_en": "A solo painting show by Sahar Farah."
+    },
+    {
+      "type": "exhibition",
+      "venue_name_en": "Bostan Gallery",
+      "venue_address": "No. 71, 22th Alley, Larestan St. off Motahhari Ave.",
+      "date_end_iso": "2026-10-27",
+      "disciplines": [
+        "painting"
+      ],
+      "participants": [
+        "ملینا بهرامی"
+      ],
+      "notes": "Painting show by Melina Bahrami. Start date, hours and Persian names not stated in the source. Persian title, venue and dates from darz.art (listing of 24 Mehr - 22 Aban shows); end date agrees.",
+      "title_en": "Absence",
+      "title_fa": "غیاب / گسست",
+      "venue_name_fa": "گالری بستان",
+      "date_start": "24 مهر",
+      "corroborations": 1,
+      "about_fa": "نمایشگاه انفرادی نقاشی ملینا بهرامی.",
+      "about_en": "A solo painting show by Melina Bahrami."
+    },
+    {
+      "type": "exhibition",
+      "venue_name_en": "Afrand Gallery",
+      "venue_address": "48 Jalal Hosseini St., Jahan Ara St., off Jalal Ale-Ahmad Highway",
+      "date_end_iso": "2026-10-30",
+      "disciplines": [
+        "painting"
+      ],
+      "participants": [
+        "Negar Nasiri"
+      ],
+      "notes": "Painting show by Negar Nasiri. Start date, hours and Persian names not stated in the source.",
+      "title_en": "Unrelated",
+      "venue_name_fa": "گالری افرند",
+      "about_fa": "نمایشگاه انفرادی نقاشی نگار نصیری.",
+      "about_en": "A solo painting show by Negar Nasiri."
+    },
+    {
+      "type": "exhibition",
+      "venue_name_en": "Asr Gallery",
+      "venue_address": "18 Delaviz St. off North Mirzaye Shirazi St.",
+      "date_end_iso": "2026-10-26",
+      "disciplines": [
+        "painting"
+      ],
+      "participants": [
+        "Habibeh Louri"
+      ],
+      "notes": "Painting show by Habibeh Louri. Start date, hours and Persian names not stated in the source.",
+      "title_en": "The Memory of Imagination",
+      "venue_name_fa": "گالری عصر",
+      "about_fa": "نمایشگاه انفرادی نقاشی حبیبه لوری.",
+      "about_en": "A solo painting show by Habibeh Louri."
+    },
+    {
+      "type": "exhibition",
+      "venue_name_en": "Dena Gallery",
+      "venue_address": "4 Sussan Alley off Qarani St.",
+      "date_end_iso": "2026-10-30",
+      "disciplines": [
+        "painting"
+      ],
+      "participants": [
+        "Vahik Hartounian"
+      ],
+      "notes": "Painting show by Vahik Hartounian. Start date, hours and Persian names not stated in the source. No title given in the source."
+    },
+    {
+      "type": "exhibition",
+      "venue_name_en": "Inja Gallery",
+      "venue_address": "4 Pedram Alley, Neauphle-le-Chateau St.",
+      "date_end_iso": "2026-10-30",
+      "disciplines": [
+        "painting"
+      ],
+      "participants": [
+        "پویا کوثری"
+      ],
+      "notes": "Painting show by Pouya Kosari. Start date, hours and Persian names not stated in the source. Persian title, venue and dates from darz.art (listing of 24 Mehr - 22 Aban shows); end date agrees.",
+      "title_en": "Oblivion",
+      "title_fa": "محاق",
+      "venue_name_fa": "تالار این‌جا",
+      "date_start": "24 مهر",
+      "corroborations": 1,
+      "about_fa": "نمایشگاه انفرادی نقاشی پویا کوثری که هم‌زمان در گالری بازدید هم برپاست.",
+      "about_en": "A solo painting show by Pouya Kosari, running at the same time at Bazdid Gallery."
+    }
+  ]
+}

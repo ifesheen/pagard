@@ -1,0 +1,33 @@
+{
+  "v": 4,
+  "createdOnFiles": { "v": 1, "at": "2026-11-03T14:00:00Z" },
+  "lists": "css",
+  "title": "برندکیت پاگرد",
+  "order": [
+    "cover", "contents",
+    "intro", "problem", "audience", "values", "idea",
+    "logo", "construction", "clearspace", "variants", "misuse",
+    "color-primary", "color-system", "contrast", "tones",
+    "type-face", "type-scale", "type-rules",
+    "ui-principles", "components", "icons", "imagery",
+    "motion-splash", "motion-tokens",
+    "app-icon", "app-screens", "dark-mode", "voice", "social",
+    "deliverables", "closing"
+  ],
+  "sections": {
+    "s0": { "description": "جلد و فهرست راهنما.", "start": "cover" },
+    "s1": { "description": "پاگرد برای که و برای چیست، و ایده‌ای که نامش را ساخته.", "start": "intro" },
+    "s2": { "description": "نشانه، ساختارش و قواعد استفاده از آن.", "start": "logo" },
+    "s3": { "description": "رنگ‌های برند، رنگ‌های رابط و دسترس‌پذیری.", "start": "color-primary" },
+    "s4": { "description": "فونت استعداد و قواعد حروف‌نگاری فارسی.", "start": "type-face" },
+    "s5": { "description": "اصول رابط، اجزا، آیکن و تصویر.", "start": "ui-principles" },
+    "s6": { "description": "لودینگ و قواعد حرکت.", "start": "motion-splash" },
+    "s7": { "description": "برند روی گوشی، حالت تاریک، لحن و رسانه‌های اجتماعی.", "start": "app-icon" },
+    "s8": { "description": "فایل‌های تحویلی و تصمیم‌های باز.", "start": "deliverables" }
+  },
+  "faces": {
+    "estedad": { "family": "Estedad", "src": "/_blob/ad79348ad47288431bb4ce19a294bc60" },
+    "estedad-latin": { "family": "Estedad Latin", "src": "/_blob/d33fc3b06e1f62aeb9a39d5b513a218c" }
+  },
+  "designSystems": []
+}

@@ -1,0 +1,170 @@
+{
+  "_comment": "City Theater autumn 1405 programme as announced on 7 Mehr 1405. The programme gives months only, so these are month-precision records.",
+  "source_url": "https://www.khabaronline.ir/news/2281196/",
+  "source_published": "7 مهر 1405",
+  "context_year": 1405,
+  "events": [
+    {
+      "title_fa": "مُخَیَّلات عُلیا",
+      "type": "other",
+      "venue_name_fa": "تئاتر شهر، تالار اصلی",
+      "venue_name_en": "City Theater, Main Hall",
+      "venue_address": "Valiasr Crossroads, Daneshjoo Park, Tehran",
+      "date_month": "آبان",
+      "disciplines": [
+        "drama"
+      ],
+      "participants": [
+        "حسین کیانی"
+      ],
+      "source_tier": 3,
+      "about_fa": "نمایشی به کارگردانی حسین کیانی در تالار اصلی تئاتر شهر که در آبان و آذر اجرا می‌شود.",
+      "about_en": "Directed by Hossein Kiani in the City Theater's Main Hall, running through Aban and Azar.",
+      "notes": "Month only in the published autumn programme; exact nights and times not announced."
+    },
+    {
+      "title_fa": "خسروپرویز",
+      "type": "other",
+      "venue_name_fa": "تئاتر شهر، تالار چهارسو",
+      "venue_name_en": "City Theater, Chaharsou Hall",
+      "venue_address": "Valiasr Crossroads, Daneshjoo Park, Tehran",
+      "date_month": "آبان",
+      "disciplines": [
+        "drama"
+      ],
+      "participants": [
+        "سهند خیرآبادی"
+      ],
+      "source_tier": 3,
+      "about_fa": "نمایشی به کارگردانی سهند خیرآبادی در تالار چهارسو.",
+      "about_en": "Directed by Sahand Kheirabadi in Chaharsou Hall.",
+      "notes": "Month only in the published autumn programme; exact nights and times not announced."
+    },
+    {
+      "title_fa": "بشنو/ تا یک بشمار/ زمین و چرخ",
+      "type": "other",
+      "venue_name_fa": "تئاتر شهر، تالار قشقایی",
+      "venue_name_en": "City Theater, Ghashghaei Hall",
+      "venue_address": "Valiasr Crossroads, Daneshjoo Park, Tehran",
+      "date_month": "آبان",
+      "disciplines": [
+        "drama"
+      ],
+      "participants": [
+        "زهرا صبری"
+      ],
+      "source_tier": 3,
+      "about_fa": "مجموعه‌ای از سه نمایش به کارگردانی زهرا صبری در تالار قشقایی.",
+      "about_en": "A set of three short plays directed by Zahra Sabri in Ghashghaei Hall.",
+      "notes": "Month only in the published autumn programme; exact nights and times not announced."
+    },
+    {
+      "title_fa": "تَن",
+      "type": "other",
+      "venue_name_fa": "تئاتر شهر، تالار سایه",
+      "venue_name_en": "City Theater, Sayeh Hall",
+      "venue_address": "Valiasr Crossroads, Daneshjoo Park, Tehran",
+      "date_month": "آبان",
+      "disciplines": [
+        "drama"
+      ],
+      "participants": [
+        "رضا بهکام"
+      ],
+      "source_tier": 3,
+      "about_fa": "نمایشی به کارگردانی رضا بهکام در تالار سایه.",
+      "about_en": "Directed by Reza Behkam in Sayeh Hall.",
+      "notes": "Month only in the published autumn programme; exact nights and times not announced."
+    },
+    {
+      "title_fa": "ساوانابای",
+      "type": "other",
+      "venue_name_fa": "تئاتر شهر، کارگاه نمایش",
+      "venue_name_en": "City Theater, Performance Workshop",
+      "venue_address": "Valiasr Crossroads, Daneshjoo Park, Tehran",
+      "date_month": "آبان",
+      "disciplines": [
+        "drama"
+      ],
+      "participants": [
+        "یاسر متاجی"
+      ],
+      "source_tier": 3,
+      "about_fa": "نمایشی به کارگردانی یاسر متاجی در کارگاه نمایش.",
+      "about_en": "Directed by Yaser Motaji in the Performance Workshop.",
+      "notes": "Month only in the published autumn programme; exact nights and times not announced."
+    },
+    {
+      "title_fa": "هیچ‌کَس به ما سلامی نکرد",
+      "type": "other",
+      "venue_name_fa": "تئاتر شهر، تالار چهارسو",
+      "venue_name_en": "City Theater, Chaharsou Hall",
+      "venue_address": "Valiasr Crossroads, Daneshjoo Park, Tehran",
+      "date_month": "آذر",
+      "disciplines": [
+        "drama"
+      ],
+      "participants": [
+        "قطب‌الدین صادقی"
+      ],
+      "source_tier": 3,
+      "about_fa": "نمایشی به کارگردانی قطب‌الدین صادقی که در آذر در تالار چهارسو اجرا می‌شود.",
+      "about_en": "Directed by Qotbeddin Sadeghi, in Chaharsou Hall in Azar.",
+      "notes": "Month only in the published autumn programme; exact nights and times not announced."
+    },
+    {
+      "title_fa": "۳۹ پله",
+      "type": "other",
+      "venue_name_fa": "تئاتر شهر، تالار قشقایی",
+      "venue_name_en": "City Theater, Ghashghaei Hall",
+      "venue_address": "Valiasr Crossroads, Daneshjoo Park, Tehran",
+      "date_month": "آذر",
+      "disciplines": [
+        "drama"
+      ],
+      "participants": [
+        "Boorzhin Abdolrazaghi"
+      ],
+      "source_tier": 3,
+      "about_fa": "نمایشی که در آذر در تالار قشقایی اجرا می‌شود.",
+      "about_en": "Directed by Boorzhin Abdolrazaghi, in Ghashghaei Hall in Azar.",
+      "notes": "Month only in the published autumn programme; exact nights and times not announced."
+    },
+    {
+      "title_fa": "آژاکس؛ زنان تراخیس",
+      "type": "other",
+      "venue_name_fa": "تئاتر شهر، تالار سایه",
+      "venue_name_en": "City Theater, Sayeh Hall",
+      "venue_address": "Valiasr Crossroads, Daneshjoo Park, Tehran",
+      "date_month": "آذر",
+      "disciplines": [
+        "drama"
+      ],
+      "participants": [
+        "Nima Goudarzi"
+      ],
+      "source_tier": 3,
+      "about_fa": "نمایشی که در آذر در تالار سایه اجرا می‌شود.",
+      "about_en": "Directed by Nima Goudarzi, in Sayeh Hall in Azar.",
+      "notes": "Month only in the published autumn programme; exact nights and times not announced."
+    },
+    {
+      "title_fa": "شعبان بی‌مخ",
+      "type": "other",
+      "venue_name_fa": "تئاتر شهر، کارگاه نمایش",
+      "venue_name_en": "City Theater, Performance Workshop",
+      "venue_address": "Valiasr Crossroads, Daneshjoo Park, Tehran",
+      "date_month": "آذر",
+      "disciplines": [
+        "drama"
+      ],
+      "participants": [
+        "Mohammadreza Azadfar"
+      ],
+      "source_tier": 3,
+      "about_fa": "نمایشی که در آذر در کارگاه نمایش اجرا می‌شود.",
+      "about_en": "Directed by Mohammadreza Azadfar, in the Performance Workshop in Azar.",
+      "notes": "Month only in the published autumn programme; exact nights and times not announced."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "_comment": "Past edition, kept as a test case for conflict handling. The official site gives Persian dates and English dates that differ by one day.",
+  "source_url": "https://tehrandesignw.com/en/",
+  "source_published": null,
+  "context_year": 1404,
+  "events": [
+    {
+      "title_fa": "هفته دیزاین تهران ۱۴۰۴",
+      "title_en": "Tehran Design Week 2025",
+      "type": "festival",
+      "venue_name_en": "Tehran International Permanent Fairground, Hall 5 (exhibition) and various city locations (urban section)",
+      "date_start": "20 آبان",
+      "date_end": "26 آبان",
+      "disciplines": [
+        "furniture_design",
+        "product_design",
+        "fashion",
+        "architecture"
+      ],
+      "price": "free",
+      "source_tier": 2,
+      "notes": "Exhibition section 20-23 Aban in Hall 5; urban section 20-26 Aban. The English pages say November 10 to 13 and November 10 to 16, 2025, which is one day earlier than 20 Aban 1404 (11 November 2025). Persian dates are used here. Public programs are free according to the site. Organizer: FIPCO with the furniture manufacturers' union. No 1405 edition is announced on the official site.",
+      "conflict": true,
+      "about_fa": "دوره‌ی ۱۴۰۴ هفته‌ی دیزاین تهران در دو بخش برگزار شد: بخش نمایشگاهی در سالن ۵ نمایشگاه بین‌المللی تهران (۲۰ تا ۲۳ آبان) و بخش شهری در نقاط مختلف شهر (۲۰ تا ۲۶ آبان). بیش از ۶۰ نشست تخصصی، رقابت «بهترین محصول» و برای نخستین بار بخش فشن داشت.",
+      "about_en": "The 2025 edition ran in two parts: an exhibition in Hall 5 of the Tehran International Fairground (11 to 14 Nov) and a city programme across Tehran (11 to 17 Nov), with more than 60 talks, a Best Product competition and, for the first time, a fashion section."
+    }
+  ]
+}

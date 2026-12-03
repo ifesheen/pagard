@@ -1,0 +1,35 @@
+{
+  "_comment": "Hand-extracted from a 99-row roundup published 17 Mehr 1405. By 2 Aban 1405 only four rows were still running, and two of those were already in the other files, so only the two new ones are kept. This shows how quickly a listing goes stale: about 4 percent of its rows were still live a week and a half later.",
+  "source_url": "https://www.imna.ir/news/1010751/%DA%AF%D8%A7%D9%84%D8%B1%DB%8C-%DA%AF%D8%B1%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%B3%D9%88%D9%85%DB%8C%D9%86-%D8%AC%D9%85%D8%B9%D9%87-%D9%85%D9%87%D8%B1%D9%85%D8%A7%D9%87-%DB%B1%DB%B4%DB%B0%DB%B5",
+  "source_published": "17 مهر 1405",
+  "context_year": 1405,
+  "events": [
+    {
+      "title_fa": "می‌خواهند جاودانه باشند",
+      "type": "exhibition",
+      "venue_name_en": "Aran",
+      "date_start": "17 مهر",
+      "date_end": "5 آبان",
+      "participants": [
+        "Sara Tavana"
+      ],
+      "notes": "Discipline, address and Persian venue name not stated. The page lists one general 16:00-20:00 window for all galleries, which is not used as this venue's hours.",
+      "venue_name_fa": "گالری آران",
+      "about_fa": "نمایشگاه انفرادی سارا توانا.",
+      "about_en": "A solo show by Sara Tavana."
+    },
+    {
+      "title_fa": "کاغذ تا منظره",
+      "type": "exhibition",
+      "venue_name_en": "Dust",
+      "date_start": "27 شهریور",
+      "date_end": "26 آبان",
+      "participants": [
+        "Fatemeh Motallebi"
+      ],
+      "notes": "Discipline, address and Persian venue name not stated. The title suggests works on paper; unconfirmed. General 16:00-20:00 window ignored.",
+      "about_fa": "نمایشگاه انفرادی فاطمه مطلبی.",
+      "about_en": "A solo show by Fatemeh Motallebi."
+    }
+  ]
+}

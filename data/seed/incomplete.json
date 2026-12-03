@@ -1,0 +1,46 @@
+[
+  {
+    "record": {
+      "type": "exhibition",
+      "title_fa": null,
+      "title_en": null,
+      "starts_at": null,
+      "ends_at": "2026-10-30T20:29:00+00:00",
+      "opening_at": null,
+      "daily_hours": null,
+      "closed_weekdays": [],
+      "venue_name": "Dena Gallery",
+      "venue_name_fa": null,
+      "venue_name_en": "Dena Gallery",
+      "venue_address": "4 Sussan Alley off Qarani St.",
+      "disciplines": [
+        "painting"
+      ],
+      "domain": "visual_art",
+      "participants": [
+        "Vahik Hartounian"
+      ],
+      "organizer": null,
+      "price": "unknown",
+      "source_url": "https://www.tehrantimes.com/news/531146/Tehran Times",
+      "also_sources": [],
+      "source_tier": 3,
+      "status": "ended",
+      "date_precision": "day",
+      "start_time": null,
+      "about_fa": null,
+      "about_en": null,
+      "notes": "Painting show by Vahik Hartounian. Start date, hours and Persian names not stated in the source. No title given in the source."
+    },
+    "problems": [
+      "no title",
+      "venue has no Persian name yet"
+    ],
+    "confidence": 0.4,
+    "review": "needs_review",
+    "dedupe_key": "|dena gallery|2026-10-30",
+    "duplicate_of": null,
+    "source_published": "2026-10-17",
+    "corroborations": 0
+  }
+]

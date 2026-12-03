@@ -1,0 +1,213 @@
+{
+  "_comment": "Hand-extracted from one weekly gallery roundup (published 30 Mehr 1405). Same shape the LLM extractor returns. Venue names marked name_en are transliterations pending a Persian spelling. Not yet checked against the venues' own pages. Addresses are kept in the English wording returned by the fetch step, not the original Persian text, so they must be re-captured from the source or the venue before publishing.",
+  "source_url": "https://www.asriran.com/fa/news/1200708/%DA%AF%D8%A7%D9%84%D8%B1%DB%8C-%D9%87%D8%A7%DB%8C-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A2%D8%AE%D8%B1-%D9%87%D9%81%D8%AA%D9%87",
+  "source_published": "30 مهر 1405",
+  "context_year": 1405,
+  "events": [
+    {
+      "title_fa": "به رنگ نیل",
+      "type": "exhibition",
+      "venue_name_fa": "گالری خورشید",
+      "venue_name_en": "Khorshid Gallery",
+      "venue_address": "Africa Blvd, Tour Alley, No. 70, 1st floor, Unit 1",
+      "date_start": "1 آبان",
+      "date_end": "4 آبان",
+      "opening_date": "1 آبان",
+      "hours": "16:00-19:00",
+      "disciplines": [
+        "painting"
+      ],
+      "notes": "Solo show, 15 works. Source also mentions a closing event on 5 Aban. Artist name comes from a syndicated copy of the same news text, so it is not counted as independent confirmation.",
+      "participants": [
+        "نیلوفر طاهری"
+      ],
+      "about_fa": "نمایشگاه انفرادی نقاشی نیلوفر طاهری با ۱۵ اثر. کارها میان واقع‌گرایی و انتزاع حرکت می‌کنند و به رنگ، بافت و پیوند نقاشی، طراحی و طراحی لباس می‌پردازند. کیوریتور نمایشگاه آیناز زارعی است.",
+      "about_en": "A solo painting show by Niloufar Taheri with 15 works moving between realism and abstraction, about colour, texture and the link between painting, drawing and clothing design. Curated by Aynaz Zarei."
+    },
+    {
+      "title_fa": "به نام ایران، به خط عشق",
+      "type": "exhibition",
+      "venue_name_en": "Golestan Cultural Center",
+      "venue_address": "Narmak, Helal Ahmar Square, Golestan St.",
+      "date_end": "5 آبان",
+      "hours": "09:00-17:00",
+      "disciplines": [
+        "calligraphy"
+      ],
+      "notes": "Group show. Start date not stated in source. Organizer per a syndicated copy of the same text: Iranian Calligraphers Association, Tehran branch.",
+      "venue_name_fa": "فرهنگسرای گلستان",
+      "about_fa": "نمایشگاه گروهی خوشنویسی از انجمن خوشنویسان ایران، شعبه‌ی تهران.",
+      "about_en": "A group calligraphy show by the Iranian Calligraphers Association, Tehran branch."
+    },
+    {
+      "title_fa": "معبد انجیر",
+      "type": "exhibition",
+      "venue_name_en": "2+ Gallery (Dehvanak)",
+      "venue_address": "Vanak, Seoul St., No. 40",
+      "date_end": "15 آبان",
+      "hours": "11:00-19:00",
+      "closed_days": [
+        "شنبه",
+        "یکشنبه"
+      ],
+      "disciplines": [
+        "painting",
+        "sculpture"
+      ],
+      "participants": [
+        "محمد پیریایی"
+      ],
+      "corroborations": 1,
+      "notes": "Solo show. Venue, title and artist also appear on a second independent site. Start date not stated. A second news roundup (IMNA, 17 Mehr) lists the same title and artist at a venue it spells 'Modar Movazi' with end date 15 Aban, while this source says '2+ (Dehvanak)'. Same space or a naming mismatch: check the venue page.",
+      "conflict": true,
+      "date_start": "17 مهر",
+      "about_fa": "نمایشگاه انفرادی محمد پیریایی با آثار نقاشی و حجم. یک منبع محل را «۲+ (ده‌ونک)» و منبع دیگر «گالری مدار موازی» نوشته است.",
+      "about_en": "A solo show of paintings and sculpture by Mohammad Piriaei. One source names the venue 2+ (Dehvanak), another Modar Movazi Gallery."
+    },
+    {
+      "title_fa": "مانا",
+      "type": "exhibition",
+      "venue_name_en": "ITCube Gallery",
+      "venue_address": "Movahed Danesh St. (Aghdasiyeh), Avapalet Complex",
+      "date_end": "15 آبان",
+      "hours": "13:00-21:00",
+      "closed_days": [
+        "شنبه"
+      ],
+      "disciplines": [
+        "sculpture"
+      ],
+      "notes": "Solo show. Start date not stated. Artist, venue and dates agree with darz.art (listing of 24 Mehr - 22 Aban shows).",
+      "venue_name_fa": "گالری ایت‌کیوب",
+      "participants": [
+        "علیرضا بشیرراد"
+      ],
+      "date_start": "24 مهر",
+      "corroborations": 1,
+      "about_fa": "نمایشگاه انفرادی حجم از علیرضا بشیرراد.",
+      "about_en": "A solo sculpture show by Alireza Bashirrad."
+    },
+    {
+      "title_fa": "خلق از عدم",
+      "type": "exhibition",
+      "venue_name_en": "Shirin Gallery",
+      "venue_address": "Karimkhan Zand Ave., Sanaei St., 13th Alley, No. 5",
+      "date_end": "5 آبان",
+      "hours": "11:00-19:00",
+      "closed_days": [
+        "پنجشنبه"
+      ],
+      "disciplines": [
+        "painting"
+      ],
+      "notes": "Solo show. Start date not stated. Venue, address and end date (27 Oct 2026) agree with a Tehran Times roundup of 17 Oct 2026, which names the artist.",
+      "participants": [
+        "Mostafa Akbari"
+      ],
+      "corroborations": 1,
+      "venue_name_fa": "گالری شیرین",
+      "about_fa": "نمایشگاه انفرادی نقاشی مصطفی اکبری.",
+      "about_en": "A solo painting show by Mostafa Akbari."
+    },
+    {
+      "title_fa": "صورت‌فلکیِ خورده‌ها",
+      "type": "exhibition",
+      "venue_name_en": "Gallery ٱ",
+      "venue_address": "Sanaei St., Shahin (Khodri) St., No. 18, 1st floor",
+      "date_end": "5 آبان",
+      "hours": "12:00-20:00",
+      "closed_days": [
+        "شنبه",
+        "یکشنبه"
+      ],
+      "disciplines": [
+        "sculpture"
+      ],
+      "notes": "Solo show. Start date not stated.",
+      "about_fa": "نمایشگاه انفرادی حجم.",
+      "about_en": "A solo sculpture show."
+    },
+    {
+      "title_fa": "پمپی: نسخه‌ی تهران",
+      "type": "exhibition",
+      "venue_name_en": "Homa Gallery",
+      "venue_address": "Karimkhan Zand Ave., Sanaei St., 4th West Alley, No. 8, Unit 1",
+      "date_end": "12 آبان",
+      "hours": "11:00-19:00",
+      "disciplines": [
+        "sculpture"
+      ],
+      "notes": "Solo show. Open daily. Start date not stated. Artist and dates agree with darz.art (listing of 24 Mehr - 22 Aban shows).",
+      "venue_name_fa": "گالری هما",
+      "participants": [
+        "محمد شریفی"
+      ],
+      "date_start": "1 آبان",
+      "corroborations": 1,
+      "about_fa": "نمایشگاه انفرادی حجم از محمد شریفی.",
+      "about_en": "A solo sculpture show by Mohammad Sharifi."
+    },
+    {
+      "title_fa": "حجم کم، فضای مشترک",
+      "type": "exhibition",
+      "venue_name_en": "Etemad 1 Gallery",
+      "venue_address": "Haft-Tir Square, South Mofatteh, Shirudi Dead End, No. 25",
+      "date_end": "5 آبان",
+      "hours": "12:00-20:00",
+      "closed_days": [
+        "دوشنبه"
+      ],
+      "disciplines": [
+        "sculpture"
+      ],
+      "notes": "Solo show. Start date not stated. Title, venue and end date agree with the IMNA roundup of 17 Mehr, which names the artist.",
+      "participants": [
+        "Mohammadhossein Emad"
+      ],
+      "corroborations": 1,
+      "venue_name_fa": "گالری اعتماد",
+      "date_start": "10 مهر",
+      "about_fa": "نمایشگاه انفرادی حجم.",
+      "about_en": "A solo sculpture show by Mohammadhossein Emad."
+    },
+    {
+      "title_fa": "زندگی، همچنان",
+      "type": "exhibition",
+      "venue_name_en": "Saless Gallery",
+      "venue_address": "Karimkhan Zand Ave., between Iranshahr and Mahshahr, No. 148",
+      "date_end": "5 آبان",
+      "hours": "10:00-21:00",
+      "disciplines": [
+        "painting"
+      ],
+      "notes": "Solo show. Open daily. Start date not stated. A Tehran Times roundup (17 Oct 2026) lists a show by Ahmad Moqaddasi at Saless Gallery, 148 Karim Khan Ave., ending 27 Oct: same address number and end date, so treated as the same event.",
+      "participants": [
+        "Ahmad Moqaddasi"
+      ],
+      "corroborations": 1,
+      "venue_name_fa": "گالری ثالث",
+      "about_fa": "نمایشگاه انفرادی نقاشی احمد مقدسی.",
+      "about_en": "A solo painting show by Ahmad Moqaddasi."
+    },
+    {
+      "title_fa": "پس از برف",
+      "type": "exhibition",
+      "venue_name_en": "Iranshahr Gallery",
+      "venue_address": "Villa St., 6th Alley, No. 15",
+      "date_end": "5 آبان",
+      "hours": "09:00-21:00",
+      "disciplines": [
+        "painting"
+      ],
+      "notes": "Solo show. Open daily. Start date not stated. Title and end date (27 Oct 2026) agree with a Tehran Times roundup, but the two give DIFFERENT addresses (Villa St. here, 69 Sepand St. there). Check the gallery before publishing.",
+      "participants": [
+        "Mani Mehrzad"
+      ],
+      "corroborations": 1,
+      "conflict": true,
+      "venue_name_fa": "گالری ایرانشهر",
+      "about_fa": "نمایشگاه انفرادی نقاشی مانی مهرزاد.",
+      "about_en": "A solo painting show by Mani Mehrzad."
+    }
+  ]
+}

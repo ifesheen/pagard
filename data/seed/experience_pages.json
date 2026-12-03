@@ -1,0 +1,43 @@
+{
+  "_comment": "Organisers whose programmes are announced on Instagram, which cannot be read without logging in. Listed by the handle the project owner gave; the app links to the page and states nothing about it.",
+  "pages": [
+    {
+      "handle": "ekeepa_art",
+      "url": "https://www.instagram.com/ekeepa_art/",
+      "platform": "instagram",
+      "given_by": "found on the #تجربه_جدید hashtag",
+      "checked": true,
+      "note": "weekly programme post, 31 Oct 2026",
+      "title_fa": "اکیپا آرت | مرجع رزرو تجربیات هنری",
+      "phone": "02182801650",
+      "booking_url": "https://l.ekpa.ir/instaart",
+      "bio_source": "Instagram bio, read 1 Nov 2026"
+    },
+    {
+      "handle": "majarano_studio",
+      "url": "https://www.instagram.com/majarano_studio/",
+      "platform": "instagram",
+      "given_by": "project owner",
+      "checked": true,
+      "note": "workshops of 7-8 Aban (sushi, perfume, Mexican mask) already took place; next week's post not out yet"
+    },
+    {
+      "handle": "ravaartstudio",
+      "url": "https://www.instagram.com/ravaartstudio/",
+      "platform": "instagram",
+      "given_by": "found on the #ورکشاپ_هنری hashtag",
+      "checked": true,
+      "note": "Thursday workshops post, 1 Nov 2026; details by direct message",
+      "title_fa": "استودیوی هنری راوا | Ravaartstudio"
+    },
+    {
+      "handle": "nabat_studio_",
+      "url": "https://www.instagram.com/nabat_studio_/",
+      "platform": "instagram",
+      "given_by": "found on the #ورکشاپ hashtag",
+      "checked": true,
+      "title_fa": "نبات | Nabat، ورکشاپ‌های خلاقیت‌محور",
+      "note": "poster of upcoming workshops with dates, times and prices, 1 Nov 2026"
+    }
+  ]
+}

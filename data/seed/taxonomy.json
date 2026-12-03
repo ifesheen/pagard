@@ -1,0 +1,327 @@
+{
+  "_comment": "Seed for the domain and discipline tables. Tab order in the app follows domains[].sort_order, so design always comes first.",
+  "domains": [
+    {
+      "slug": "experience",
+      "name_fa": "تجربه جدید",
+      "name_en": "New experiences",
+      "sort_order": 5,
+      "featured": false
+    },
+    {
+      "slug": "design",
+      "name_fa": "دیزاین",
+      "name_en": "Design",
+      "sort_order": 2,
+      "featured": false
+    },
+    {
+      "slug": "visual_art",
+      "name_fa": "هنرهای تجسمی",
+      "name_en": "Visual art",
+      "sort_order": 1,
+      "featured": true
+    },
+    {
+      "slug": "music",
+      "name_fa": "موسیقی",
+      "name_en": "Music",
+      "sort_order": 3,
+      "featured": false
+    },
+    {
+      "slug": "theater",
+      "name_fa": "تئاتر",
+      "name_en": "Theatre",
+      "sort_order": 4,
+      "featured": false
+    }
+  ],
+  "disciplines": [
+    {
+      "domain": "design",
+      "slug": "graphic_design",
+      "name_fa": "دیزاین گرافیک",
+      "name_en": "Graphic design",
+      "active": true
+    },
+    {
+      "domain": "design",
+      "slug": "typography",
+      "name_fa": "تایپوگرافی و خوشنویسی معاصر",
+      "name_en": "Typography",
+      "active": true
+    },
+    {
+      "domain": "design",
+      "slug": "illustration",
+      "name_fa": "تصویرسازی",
+      "name_en": "Illustration",
+      "active": true
+    },
+    {
+      "domain": "design",
+      "slug": "motion",
+      "name_fa": "موشن و انیمیشن",
+      "name_en": "Motion",
+      "active": true
+    },
+    {
+      "domain": "design",
+      "slug": "product_design",
+      "name_fa": "دیزاین صنعتی و محصول",
+      "name_en": "Industrial and product design",
+      "active": true
+    },
+    {
+      "domain": "design",
+      "slug": "furniture_design",
+      "name_fa": "دیزاین مبلمان",
+      "name_en": "Furniture design",
+      "active": true
+    },
+    {
+      "domain": "design",
+      "slug": "lighting_design",
+      "name_fa": "دیزاین نور",
+      "name_en": "Lighting design",
+      "active": true
+    },
+    {
+      "domain": "design",
+      "slug": "interior_design",
+      "name_fa": "معماری داخلی",
+      "name_en": "Interior design",
+      "active": true
+    },
+    {
+      "domain": "design",
+      "slug": "architecture",
+      "name_fa": "معماری",
+      "name_en": "Architecture",
+      "active": true
+    },
+    {
+      "domain": "design",
+      "slug": "urban_landscape",
+      "name_fa": "طراحی شهری و منظر",
+      "name_en": "Urban and landscape design",
+      "active": true
+    },
+    {
+      "domain": "design",
+      "slug": "fashion",
+      "name_fa": "دیزاین مد و لباس",
+      "name_en": "Fashion design",
+      "active": true
+    },
+    {
+      "domain": "design",
+      "slug": "textile",
+      "name_fa": "دیزاین پارچه و منسوجات",
+      "name_en": "Textile design",
+      "active": true
+    },
+    {
+      "domain": "design",
+      "slug": "jewelry",
+      "name_fa": "دیزاین جواهر",
+      "name_en": "Jewellery design",
+      "active": true
+    },
+    {
+      "domain": "design",
+      "slug": "ceramics_craft",
+      "name_fa": "سرامیک و صنایع‌دستی معاصر",
+      "name_en": "Ceramics and craft",
+      "active": true
+    },
+    {
+      "domain": "design",
+      "slug": "ux_digital",
+      "name_fa": "دیزاین دیجیتال و تجربه‌ی کاربری",
+      "name_en": "Digital and UX design",
+      "active": true
+    },
+    {
+      "domain": "design",
+      "slug": "game_design",
+      "name_fa": "دیزاین بازی",
+      "name_en": "Game design",
+      "active": true
+    },
+    {
+      "domain": "design",
+      "slug": "exhibition_design",
+      "name_fa": "دیزاین نمایشگاه و صحنه",
+      "name_en": "Exhibition and set design",
+      "active": true
+    },
+    {
+      "domain": "visual_art",
+      "slug": "painting",
+      "name_fa": "نقاشی",
+      "name_en": "Painting",
+      "active": true
+    },
+    {
+      "domain": "visual_art",
+      "slug": "sculpture",
+      "name_fa": "حجم و مجسمه",
+      "name_en": "Sculpture",
+      "active": true
+    },
+    {
+      "domain": "visual_art",
+      "slug": "calligraphy",
+      "name_fa": "خوشنویسی و نقاشی‌خط",
+      "name_en": "Calligraphy",
+      "active": true
+    },
+    {
+      "domain": "visual_art",
+      "slug": "drawing",
+      "name_fa": "طراحی دستی",
+      "name_en": "Drawing",
+      "active": true
+    },
+    {
+      "domain": "visual_art",
+      "slug": "printmaking",
+      "name_fa": "چاپ دستی",
+      "name_en": "Printmaking",
+      "active": true
+    },
+    {
+      "domain": "visual_art",
+      "slug": "installation",
+      "name_fa": "چیدمان و ویدیوآرت",
+      "name_en": "Installation and video",
+      "active": true
+    },
+    {
+      "domain": "visual_art",
+      "slug": "photography",
+      "name_fa": "عکاسی",
+      "name_en": "Photography",
+      "active": true
+    },
+    {
+      "domain": "music",
+      "slug": "persian_classical",
+      "name_fa": "موسیقی ایرانی",
+      "name_en": "Persian classical",
+      "active": true
+    },
+    {
+      "domain": "music",
+      "slug": "orchestral",
+      "name_fa": "ارکسترال و کلاسیک",
+      "name_en": "Orchestral and classical",
+      "active": true
+    },
+    {
+      "domain": "music",
+      "slug": "contemporary_music",
+      "name_fa": "موسیقی معاصر و تجربی",
+      "name_en": "Contemporary and experimental",
+      "active": true
+    },
+    {
+      "domain": "music",
+      "slug": "pop",
+      "name_fa": "پاپ و راک",
+      "name_en": "Pop and rock",
+      "active": true
+    },
+    {
+      "domain": "theater",
+      "slug": "drama",
+      "name_fa": "نمایش",
+      "name_en": "Drama",
+      "active": true
+    },
+    {
+      "domain": "theater",
+      "slug": "puppetry",
+      "name_fa": "نمایش عروسکی",
+      "name_en": "Puppetry",
+      "active": true
+    },
+    {
+      "domain": "theater",
+      "slug": "staged_reading",
+      "name_fa": "نمایشنامه‌خوانی",
+      "name_en": "Staged reading",
+      "active": true
+    },
+    {
+      "domain": "theater",
+      "slug": "dance_performance",
+      "name_fa": "پرفورمنس و حرکت",
+      "name_en": "Performance and movement",
+      "active": true
+    },
+    {
+      "domain": "experience",
+      "slug": "pottery",
+      "name_fa": "سفال و سرامیک",
+      "name_en": "Pottery and ceramics",
+      "active": true
+    },
+    {
+      "domain": "experience",
+      "slug": "cooking",
+      "name_fa": "آشپزی و شیرینی",
+      "name_en": "Cooking and baking",
+      "active": true
+    },
+    {
+      "domain": "experience",
+      "slug": "art_workshop",
+      "name_fa": "نقاشی و کارگاه هنری",
+      "name_en": "Painting and art workshops",
+      "active": true
+    },
+    {
+      "domain": "experience",
+      "slug": "craft_workshop",
+      "name_fa": "صنایع‌دستی و ساخت",
+      "name_en": "Craft and making",
+      "active": true
+    },
+    {
+      "domain": "experience",
+      "slug": "games_play",
+      "name_fa": "بازی و سرگرمی",
+      "name_en": "Games and play",
+      "active": true
+    },
+    {
+      "domain": "experience",
+      "slug": "city_outing",
+      "name_fa": "گردش و طبیعت",
+      "name_en": "City and outdoors",
+      "active": true
+    },
+    {
+      "domain": "experience",
+      "slug": "performing_class",
+      "name_fa": "کلاس بازیگری و موسیقی",
+      "name_en": "Acting and music classes",
+      "active": true
+    },
+    {
+      "domain": "experience",
+      "slug": "talk_course",
+      "name_fa": "دوره و گفتگو",
+      "name_en": "Courses and talks",
+      "active": true
+    }
+  ],
+  "design_tab_rules": {
+    "primary": "events whose domain is design, live or upcoming, soonest first",
+    "when_empty": "show the watchlist (expected but unconfirmed design events) with a clear label, open calls once they exist, and a prompt to submit a design event; never fill the tab with non-design events",
+    "adjacent_shelf": "illustration, jewelry, caricature and craft shows are shown in a separate labelled shelf under the design tab when they are live"
+  }
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>موشن و موکاپ پاگرد</title>
+<style>
+@font-face{font-family:Estedad;src:url("../case-study/img/estedad-arabic-wght-normal.woff2") format("woff2");font-weight:100 900;unicode-range:U+0600-06FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+:root{--ink:#0B0B0F;--mute:#575A70;--sep:#E4E5EC;--tint:#3452FF;--bg:#FFFFFF}
+@media (prefers-color-scheme:dark){:root{--ink:#FFFFFF;--mute:#A4A5B3;--sep:#2A2C3A;--tint:#7088FF;--bg:#0B0B0F}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Estedad,system-ui,sans-serif;line-height:1.8;padding-block:32px;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+main{max-width:1000px;margin:0 auto}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.4;font-weight:800}
+p.lead{color:var(--mute);margin:8px 0 28px}
+section{border-top:2px solid var(--ink);padding-top:14px;margin-top:40px}
+h2{font-size:24px;font-weight:800;margin-bottom:14px}
+video{width:100%;border-radius:14px;background:#000;display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.grid img{width:100%;border-radius:12px;display:block;border:1px solid var(--sep)}
+figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+a{color:var(--tint)}
+.links{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px}
+</style>
+</head>
+<body>
+<main>
+<h1>موشن و موکاپ پاگرد</h1>
+<p class="lead">دو ویدیو و سه موکاپ از اپ پاگرد. تصاویر صفحه‌ها از خود اپ گرفته شده‌اند.</p>
+<div class="links"><a href="../">اپلیکیشن</a><a href="../case-study/">کیس‌استادی تعاملی</a></div>
+
+<section>
+<h2>معرفی اپ (۲۰ ثانیه، افقی)</h2>
+<video controls playsinline preload="metadata" src="pagard-promo.mp4"></video>
+</section>
+
+<section>
+<h2>معرفی کامل (۳۱ ثانیه، عمودی)</h2>
+<video controls playsinline preload="metadata" src="pagard-intro.mp4" style="max-width:360px;margin:0 auto"></video>
+</section>
+
+<section>
+<h2>موکاپ‌ها</h2>
+<div class="grid">
+<figure><img src="mockups/1-hero.png" alt="دو گوشی کنار عنوان پاگرد"><figcaption>معرفی</figcaption></figure>
+<figure><img src="mockups/2-day-night.png" alt="صفحه‌ی رویداد در حالت شب و روز"><figcaption>روز و شب</figcaption></figure>
+<figure><img src="mockups/3-screens.png" alt="پنج صفحه‌ی اپ کنار هم"><figcaption>پنج صفحه</figcaption></figure>
+</div>
+</section>
+</main>
+</body>
+</html>

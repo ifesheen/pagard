@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Hero</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<dc-import name="H00_Base" hint-size="0,0"></dc-import>
+<div style="width:362px;display:flex;flex-direction:column;gap:12px">
+  <div class="bx" style="height:{{h}}px;border-radius:22px"><svg class="g" style="width:56px;height:56px"><use href="{{icon}}"/></svg></div>
+  <div style="display:flex;gap:8px;align-items:center"><div class="pl" style="width:56px;height:20px"></div><div class="pl" style="width:84px;height:10px"></div></div>
+  <div class="p" style="width:220px;height:16px"></div>
+  <div class="pl" style="width:140px;height:10px"></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"h":{"editor":"int","default":164,"min":96,"max":260},"tile":{"editor":"boolean","default":false},"$preview":{"width":362,"height":260}}'>
+class Component extends DCLogic {
+  renderVals() { return { h: this.props.h ?? 164, icon: this.props.tile ? '#i-spark' : '#i-img' }; }
+}
+</script>
+</body>
+</html>

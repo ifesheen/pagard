@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>B07 فیلتر بدون نتیجه</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<dc-import name="H00_Base" hint-size="0,0"></dc-import>
+<div class="scr">
+  <dc-import name="H02_AppBar" variant="home" hint-size="402px,102px"></dc-import>
+  <div class="body" style="padding-top:16px">
+    <div style="display:flex;flex-direction:column;gap:10px"><div class="p" style="width:260px;height:28px"></div><div class="pl" style="width:130px;height:12px"></div></div>
+    <dc-import name="H03_Chips" count="5" selected="0" hint-size="362px,36px"></dc-import>
+    <div style="margin-top:72px;display:flex;flex-direction:column;align-items:center;gap:16px">
+      <div style="width:96px;height:96px;border-radius:50%;background:#EEF0F4;display:flex;align-items:center;justify-content:center"><svg class="g" style="width:44px;height:44px"><use href="#i-filter"/></svg></div>
+      <div class="p" style="width:180px;height:16px"></div>
+      <div class="pl" style="width:240px;height:10px"></div>
+      <div class="ol" style="width:140px;height:44px;margin-top:8px"></div>
+    </div>
+  </div>
+  <dc-import name="H01_TabBar" active="0" hint-size="402px,83px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":402,"height":874}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

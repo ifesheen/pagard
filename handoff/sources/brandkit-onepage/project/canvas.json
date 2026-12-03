@@ -1,0 +1,16 @@
+{
+  "v": 3,
+  "createdOnFiles": { "v": 1, "at": "2026-11-07T09:00:00Z" },
+  "title": "Pagard Brand Kit",
+  "launch": { "view": "canvas" },
+  "pages": [],
+  "boards": {
+    "Main.dc.html": { "x": 0, "y": 0, "w": 2400, "h": 1600, "title": "برندکیت یک‌صفحه‌ای · فارسی" },
+    "English.dc.html": { "x": 2520, "y": 0, "w": 2400, "h": 1600, "title": "One-page Brand Kit · English" }
+  },
+  "order": ["Main.dc.html", "English.dc.html"],
+  "notes": {
+    "title": { "x": 0, "y": -300, "text": "Pagard · پاگرد — Brand Kit", "kind": "title1", "maxW": 4920 }
+  },
+  "designSystems": []
+}

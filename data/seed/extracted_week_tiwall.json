@@ -1,0 +1,2810 @@
+{
+ "_comment": "Tiwall show pages, read by agent/scrape_tiwall.py.",
+ "source_url": "https://www.tiwall.com/",
+ "source_published": "9 آبان 1405",
+ "context_year": 1405,
+ "events": [
+  {
+   "title_fa": "نفرین ابدی",
+   "type": "other",
+   "venue_name_fa": "خانه رویداد جریان - سالن ۱",
+   "venue_address": "میدان ولیعصر، بلوار کشاورز، بعد از خیابان فلسطین، خیابان کبکانیان، نبش کوچه مرتضی زاده، پلاک ۱۰ و ۱۲",
+   "date_start_iso": "2026-11-29",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "سجاد طاهری"
+   ],
+   "source_url": "https://www.tiwall.com/p/eternal.curse",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "استاد لولو",
+   "type": "other",
+   "venue_name_fa": "بوتیک هنر ایران - سالن ۷",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از سفارت ایتالیا، نبش کوچه یاسمن، شماره ۷۴، بوتیک هنر ایران",
+   "date_start_iso": "2026-11-23",
+   "date_end_iso": "2026-12-18",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "حمیدرضا فراهانی"
+   ],
+   "source_url": "https://www.tiwall.com/p/ostad.lolo3",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "جنگ شاد سگ‌های نگهبان با حضور رومی",
+   "type": "other",
+   "venue_name_fa": "سرای محله بهرود",
+   "venue_address": "سعادت آباد، محله بهرود، جنب میدان بوعلی، سرای محله بهرود",
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/paw.patrol43",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "هری پاتر",
+   "type": "other",
+   "venue_name_fa": "بلک باکس ایران مال",
+   "venue_address": "اتوبان همت غرب، اتوبان شهید خرازی، ایران‌مال، طبقه G3",
+   "date_start_iso": "2026-09-09",
+   "date_end_iso": "2026-12-01",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "شایان بهمنی"
+   ],
+   "source_url": "https://www.tiwall.com/p/harrypotter3",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "خانواده لیان شامپو ۲",
+   "type": "other",
+   "venue_name_fa": "سالن ابراهیم مرادی - انزلی",
+   "venue_address": "انزلی، میدان مالا، خیابان معلم، اداره فرهنگ و ارشاد اسلامی، سالن زنده یاد ابراهیم مرادی",
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-11",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مجتبی دهقان"
+   ],
+   "source_url": "https://www.tiwall.com/p/lianshampo4",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "من، او، آن",
+   "type": "other",
+   "venue_name_fa": "عمارت هما  - سالن شیشه‌ای",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از تقاطع رازی، بن بست زیبا",
+   "date_start_iso": "2026-11-30",
+   "date_end_iso": "2026-12-21",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مهتاب مرادی"
+   ],
+   "source_url": "https://www.tiwall.com/p/man19",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "ویکُنتِ شقه شده",
+   "type": "other",
+   "venue_name_fa": "عمارت نوفل‌لوشاتو",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، نبش تقاطع رازی، پلاک ۱۸، عمارت نوفل‌لوشاتو",
+   "date_start_iso": "2026-07-26",
+   "date_end_iso": "2026-12-07",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "شهروز دل افکار"
+   ],
+   "source_url": "https://www.tiwall.com/p/viscount2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "دمِ در",
+   "type": "other",
+   "venue_name_fa": "مجموعه تئاتر لبخند - سالن دو",
+   "venue_address": "خیابان طالقانی، بین خیابان نادری و وصال شیرازی، پلاک ۴۱۷",
+   "date_start_iso": "2026-11-22",
+   "date_end_iso": "2026-12-08",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "ایمان صدیق"
+   ],
+   "source_url": "https://www.tiwall.com/p/damedar",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "همزاد",
+   "type": "other",
+   "venue_name_fa": "بوتیک هنر ایران - سالن ۶",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از سفارت ایتالیا، نبش کوچه یاسمن، شماره ۷۴، بوتیک هنر ایران",
+   "date_start_iso": "2026-11-22",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "علی نجیمی"
+   ],
+   "source_url": "https://www.tiwall.com/p/hamzad5",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "سبُکی",
+   "type": "other",
+   "venue_name_fa": "عمارت هما - سالن ۱",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از تقاطع رازی، بن بست زیبا",
+   "date_start_iso": "2026-10-19",
+   "date_end_iso": "2026-12-07",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "داریوش علیزاده"
+   ],
+   "source_url": "https://www.tiwall.com/p/saboki5",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "پرفورمنس دویست و پنجاه و هفت | ۲۵۷",
+   "type": "other",
+   "venue_name_fa": "بلک باکس ایران مال",
+   "venue_address": "اتوبان همت غرب، اتوبان شهید خرازی، ایران‌مال، طبقه G3",
+   "date_start_iso": "2026-09-09",
+   "date_end_iso": "2026-12-21",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "حسین فردوسی"
+   ],
+   "source_url": "https://www.tiwall.com/p/twohundredfiftyseven2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "چایخونه غمبر",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه آن - نجف آباد",
+   "venue_address": "نجف آباد، امام خمینی غربی، بین باستانی و ریاضی، نرسیده به کلینیک خانواده جنب کلینیک مهسا، مجموعه تئاتر آن",
+   "date_start_iso": "2026-11-25",
+   "date_end_iso": "2026-12-05",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "رامین خرمک"
+   ],
+   "source_url": "https://www.tiwall.com/p/chaykhaneh",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "آخرین لایه‌های لاستیکی",
+   "type": "other",
+   "venue_name_fa": "بوتیک هنر ایران - سالن ۶",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از سفارت ایتالیا، نبش کوچه یاسمن، شماره ۷۴، بوتیک هنر ایران",
+   "date_start_iso": "2026-11-19",
+   "date_end_iso": "2026-12-05",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مبینا جلال، پویا کمیزی"
+   ],
+   "source_url": "https://www.tiwall.com/p/rubber.layer",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "اگر بمیری",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه طهران - سالن مده‌آ",
+   "venue_address": "خیابان انقلاب، خیابان وصال شیرازی، بالاتر از طالقانی، کوچه فرهنگی (بهنام سابق)، پلاک ۳",
+   "date_start_iso": "2026-11-30",
+   "date_end_iso": "2026-12-16",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "سید علی جدا"
+   ],
+   "source_url": "https://www.tiwall.com/p/agarbemiri4",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "فرهاد",
+   "type": "other",
+   "venue_name_fa": "عمارت نوفل‌لوشاتو",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، نبش تقاطع رازی، پلاک ۱۸، عمارت نوفل‌لوشاتو",
+   "date_start_iso": "2026-11-16",
+   "date_end_iso": "2026-12-02",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "آرزو ارمغانی"
+   ],
+   "source_url": "https://www.tiwall.com/p/farhad5",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "آخرین فنجان",
+   "type": "other",
+   "venue_name_fa": "خانه نمایش مهرگان - سالن ۳",
+   "venue_address": "خیابان انقلاب، خیابان دانشگاه، خیابان وحید نظری، پلاک ۶۰",
+   "date_start_iso": "2026-11-26",
+   "date_end_iso": "2026-12-13",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "سحر رستمی"
+   ],
+   "source_url": "https://www.tiwall.com/p/haftomin.gonah",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "دیوانه خانه زری بوره",
+   "type": "other",
+   "venue_name_fa": "کارگاه تئاتر همایون غنی‌زاده",
+   "venue_address": "محله ایرانشهر، ضلع شرقی خانه هنرمندان، خیابان عاصم ترابی، پلاک ۳، کارگاه تئاتر",
+   "date_start_iso": "2026-05-28",
+   "date_end_iso": "2026-12-25",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "همایون غنی زاده"
+   ],
+   "source_url": "https://www.tiwall.com/p/madhouse",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "رفته بودیم فرود را نبینیم، برگردیم",
+   "type": "other",
+   "venue_name_fa": "سالن اجتماعات باشگاه کارمندی نفت - گچساران",
+   "venue_address": "گچساران، رو به روی جاده سلامت، سالن باشگاه فرهنگی نفت گچساران",
+   "date_start_iso": "2026-11-25",
+   "date_end_iso": "2026-12-01",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مهرداد علی پور"
+   ],
+   "source_url": "https://www.tiwall.com/p/foroud2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "مه",
+   "type": "other",
+   "venue_name_fa": "تئاتر هامون - سالن ۱",
+   "venue_address": "خیابان فلسطین، پایین تر از خیابان انقلاب، پلاک ۲۹۲/۱",
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "سهند خیرآبادی"
+   ],
+   "source_url": "https://www.tiwall.com/p/meh2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "سگ آقای فرازمند",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه هیلاج - کارگاه نمایش",
+   "venue_address": "کریمخان، خیابان ایرانشهر، کوچه سمندریان (مهاجر)، پلاک ۲۲",
+   "date_start_iso": "2026-11-15",
+   "date_end_iso": "2026-12-01",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "امیرمحمد امینی"
+   ],
+   "source_url": "https://www.tiwall.com/p/sag6",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "چکامه چهل هزار چلچله",
+   "type": "other",
+   "venue_name_fa": "اداره فرهنگ و ارشاد اسلامی - سیرجان",
+   "venue_address": "سیرجان، بلوار نماز، خیابان ارشادنو، سالن آمفى تئاتر غدیر، اداره فرهنگ و ارشاد اسلامی",
+   "date_start_iso": "2026-11-14",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مازیار رفعتی"
+   ],
+   "source_url": "https://www.tiwall.com/p/chelchele",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "افسانه‌های تبای",
+   "type": "other",
+   "venue_name_fa": "خانه نمایش مهرگان - سالن ۱",
+   "venue_address": "خیابان انقلاب، خیابان دانشگاه، خیابان وحید نظری، پلاک ۶۰",
+   "date_start_iso": "2026-11-22",
+   "date_end_iso": "2026-12-21",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "میکاییل شهرستانی"
+   ],
+   "source_url": "https://www.tiwall.com/p/thebes",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "بذار یه کم دیگه بخوابم",
+   "type": "other",
+   "venue_name_fa": "کاخ هنر",
+   "venue_address": "ضلع شرقی چهارراه ولیعصر (تئاترشهر)، خیابان رازی، نبش کوچه زندوکیل، پلاک ۵۰ (خیابان حافظ، خیابان نوفل‌لوشاتو، خیابان رازی، نبش کوچه زندوکیل، پلاک ۵۰)",
+   "date_start_iso": "2026-12-02",
+   "date_end_iso": "2027-01-01",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "رضا تیشکو حیدری"
+   ],
+   "source_url": "https://www.tiwall.com/p/bekhabam",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "آنومی",
+   "type": "other",
+   "venue_name_fa": "تالار اندیشه اداره فرهنگ و ارشاد اسلامی - گلپایگان",
+   "venue_address": "گلپایگان، بلوار سلمان فارسی، کوچه ۸، پارک هفده تن",
+   "date_start_iso": "2026-11-19",
+   "date_end_iso": "2026-12-11",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مهدی صبوحی"
+   ],
+   "source_url": "https://www.tiwall.com/p/anomie",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "پلی لیستِ ابی",
+   "type": "other",
+   "venue_name_fa": "عمارت هما  - سالن شیشه‌ای",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از تقاطع رازی، بن بست زیبا",
+   "date_start_iso": "2026-10-05",
+   "date_end_iso": "2026-12-15",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "ابراهیم امینی"
+   ],
+   "source_url": "https://www.tiwall.com/p/playlist",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "اولئانا",
+   "type": "other",
+   "venue_name_fa": "تالار مولوی - سالن کوچک",
+   "venue_address": "خیابان انقلاب، ابتدای خیابان شانزده آذر، شماره شانزده، جنب کلینیک دانشگاه تهران، مرکز تئاتر مولوی",
+   "date_start_iso": "2026-12-01",
+   "date_end_iso": "2026-12-01",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مریم یوسفی"
+   ],
+   "source_url": "https://www.tiwall.com/p/oleanna10",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "ببر زخمی",
+   "type": "other",
+   "venue_name_fa": "سالن شهید ضرغام",
+   "venue_address": "ضلع غربی استادیوم آزادی، بعد از هتل المپیک، ورودی آخر، جنب ساختمان اصلی، فدراسیون کشتی، سال همایش ضرغام",
+   "date_start_iso": "2026-12-07",
+   "date_end_iso": "2027-01-07",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مسعود ترابی"
+   ],
+   "source_url": "https://www.tiwall.com/p/babr2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "اقامت موقت",
+   "type": "other",
+   "venue_name_fa": "سالن خورشید",
+   "venue_address": "بلوار کریمخان زند، خیابان میرزای شیرازی، خیابان نژادکی، پلاک ۴۰، واحد ۲",
+   "date_start_iso": "2026-11-19",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "سامیا خلیل نژاد، امیرمحمد مهران گهر"
+   ],
+   "source_url": "https://www.tiwall.com/p/eghamatmovaghat",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "کمدی اَیاز شیش آبجی",
+   "type": "other",
+   "venue_name_fa": "خانه رویداد جریان - سالن ۱",
+   "venue_address": "میدان ولیعصر، بلوار کشاورز، بعد از خیابان فلسطین، خیابان کبکانیان، نبش کوچه مرتضی زاده، پلاک ۱۰ و ۱۲",
+   "date_start_iso": "2026-10-28",
+   "date_end_iso": "2026-12-16",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "محمد مهدی قائم پناه"
+   ],
+   "source_url": "https://www.tiwall.com/p/shishabji3",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "سلطان مار",
+   "type": "other",
+   "venue_name_fa": "تالار حافظ",
+   "venue_address": "خیابان حافظ، خیابان استاد شهریار، روبروی تالار وحدت، سالن حافظ",
+   "date_start_iso": "2026-10-25",
+   "date_end_iso": "2026-11-30",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "امیر سفیری"
+   ],
+   "source_url": "https://www.tiwall.com/p/solatan.mar7",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "موشهای بلفاست | دور سوم اجراها",
+   "type": "other",
+   "venue_name_fa": "عمارت هما  - سالن ۲",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از تقاطع رازی، بن بست زیبا",
+   "date_start_iso": "2026-06-08",
+   "date_end_iso": "2026-12-09",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "فریور خراباتی"
+   ],
+   "source_url": "https://www.tiwall.com/p/belfast5",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "موزیکال امیرکبیر",
+   "type": "other",
+   "venue_name_fa": "تالار وحدت",
+   "venue_address": "خیابان حافظ، خیابان استاد شهریار، تالار وحدت",
+   "date_start_iso": "2026-12-03",
+   "date_end_iso": "2026-12-20",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "بهزاد عبدی"
+   ],
+   "source_url": "https://www.tiwall.com/p/amirkabir7",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "کروکودیل",
+   "type": "other",
+   "venue_name_fa": "اداره فرهنگ و ارشاد دلیجان- سالن بلک باکس",
+   "venue_address": "دلیجان، بلوار امام خمینی، بلوار مطهری، اداره فرهنگ و ارشاد اسلامی دلیجان",
+   "date_start_iso": "2026-11-15",
+   "date_end_iso": "2026-12-21",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "کتایون هاشمی"
+   ],
+   "source_url": "https://www.tiwall.com/p/korokodil9",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "نیمه پنهان",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه هیلاج - کارگاه نمایش",
+   "venue_address": "کریمخان، خیابان ایرانشهر، کوچه سمندریان (مهاجر)، پلاک ۲۲",
+   "date_start_iso": "2026-12-01",
+   "date_end_iso": "2026-12-03",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "عرشیا غفاری"
+   ],
+   "source_url": "https://www.tiwall.com/p/nime.penhan",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "تراژدی مونیک",
+   "type": "other",
+   "venue_name_fa": "بوتیک هنر ایران - سالن ۴",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از سفارت ایتالیا، نبش کوچه یاسمن، شماره ۷۴، بوتیک هنر ایران",
+   "date_start_iso": "2026-11-25",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "امیرحسین جعفری"
+   ],
+   "source_url": "https://www.tiwall.com/p/monick.tragedy2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "اسب نورد",
+   "type": "other",
+   "venue_name_fa": "خانه تئاتر و موسیقی مستقل تهران - سالن ۲",
+   "venue_address": "تخت طاووس (خیابان مطهری)، تقاطع شریعتی، پلاک ۲، خانه تئاتر و موسیقی مستقل تهران",
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "هستی حسینی"
+   ],
+   "source_url": "https://www.tiwall.com/p/asb14",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "تو در تو",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه سیمرغ - بنیاد بیدل دهلوی",
+   "venue_address": "میدان هفت‌تیر، خیابان مفتح جنوبى، روبروى ورزشگاه شیرودى، خیابان ممیز (اردلان سابق)، پلاک ۲۵، بنیاد بیدل دهلوی، تماشاخانه سیمرغ",
+   "date_start_iso": "2026-12-09",
+   "date_end_iso": "2026-12-11",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "احسان موذن"
+   ],
+   "source_url": "https://www.tiwall.com/p/toodartoo2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "دیوانه‌های محترم",
+   "type": "other",
+   "venue_name_fa": "بوتیک هنر ایران - سالن ۷",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از سفارت ایتالیا، نبش کوچه یاسمن، شماره ۷۴، بوتیک هنر ایران",
+   "date_start_iso": "2026-12-13",
+   "date_end_iso": "2026-12-29",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "محمد مصطفی آریایی دوست"
+   ],
+   "source_url": "https://www.tiwall.com/p/divaneh",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "سندروم موی سفید",
+   "type": "other",
+   "venue_name_fa": "تئاتر هامون - سالن ۲",
+   "venue_address": "خیابان فلسطین، پایین تر از خیابان انقلاب، پلاک ۲۹۲/۱",
+   "date_start_iso": "2026-12-03",
+   "date_end_iso": "2027-01-01",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مهرداد کورش‌نیا"
+   ],
+   "source_url": "https://www.tiwall.com/p/sandrom3",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "عمارت چخوف (فراموشخانه‌ای که طغیان کرد)",
+   "type": "other",
+   "venue_name_fa": "عمارت هما  - سالن ۲",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از تقاطع رازی، بن بست زیبا",
+   "date_start_iso": "2025-12-22",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "اشکان پیر دل زنده"
+   ],
+   "source_url": "https://www.tiwall.com/p/emarat.chekhof",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "بیـ/نا بینا",
+   "type": "other",
+   "venue_name_fa": "عمارت هما  - سالن شیشه‌ای",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از تقاطع رازی، بن بست زیبا",
+   "date_start_iso": "2026-10-05",
+   "date_end_iso": "2026-12-02",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "سوران احمدی"
+   ],
+   "source_url": "https://www.tiwall.com/p/bina",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "ب‌شور",
+   "type": "other",
+   "venue_name_fa": "مجموعه تئاتر لبخند - سالن چهار",
+   "venue_address": "خیابان طالقانی، بین خیابان نادری و وصال شیرازی، پلاک ۴۱۷",
+   "date_start_iso": "2026-12-06",
+   "date_end_iso": "2026-12-21",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "حمیدرضا یدالهی"
+   ],
+   "source_url": "https://www.tiwall.com/p/beshor",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "یک روز زیبا سراغ من بیا",
+   "type": "other",
+   "venue_name_fa": "تالار مولوی - سالن اصلی",
+   "venue_address": "خیابان انقلاب، ابتدای خیابان شانزده آذر، شماره شانزده، جنب کلینیک دانشگاه تهران، مرکز تئاتر مولوی",
+   "date_start_iso": "2026-12-01",
+   "date_end_iso": "2026-12-02",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "هانیه باجلوند"
+   ],
+   "source_url": "https://www.tiwall.com/p/yekruzeziba2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "برش",
+   "type": "other",
+   "venue_name_fa": "تالار مولوی - سالن اصلی",
+   "venue_address": "خیابان انقلاب، ابتدای خیابان شانزده آذر، شماره شانزده، جنب کلینیک دانشگاه تهران، مرکز تئاتر مولوی",
+   "date_start_iso": "2026-11-30",
+   "date_end_iso": "2026-11-30",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مهدی کیهان نژاد"
+   ],
+   "source_url": "https://www.tiwall.com/p/finalcut4",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "داستان خرس‌های پاندا",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه طهران - سالن مده‌آ",
+   "venue_address": "خیابان انقلاب، خیابان وصال شیرازی، بالاتر از طالقانی، کوچه فرهنگی (بهنام سابق)، پلاک ۳",
+   "date_start_iso": "2026-10-29",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مریم امینی"
+   ],
+   "source_url": "https://www.tiwall.com/p/pandas.story8",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "بشنو",
+   "type": "other",
+   "venue_name_fa": "تئاترشهر - سالن قشقایی",
+   "venue_address": "تقاطع خیابان انقلاب و ولی‌عصر (عج)، مجموعه فرهنگی و هنری تئاترشهر",
+   "date_start_iso": "2026-11-25",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "زهرا خیالی صبری"
+   ],
+   "source_url": "https://www.tiwall.com/p/hear.me",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so.",
+   "also_sources": [
+    "https://www.khabaronline.ir/news/2281196/"
+   ],
+   "corroborations": 1
+  },
+  {
+   "title_fa": "کاپل تراپی",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه هیلاج",
+   "venue_address": "کریمخان، خیابان ایرانشهر، کوچه سمندریان (مهاجر)، پلاک ۲۲",
+   "date_start_iso": "2026-12-02",
+   "date_end_iso": "2027-01-01",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "میلاد رخش بهار"
+   ],
+   "source_url": "https://www.tiwall.com/p/couple.therapy2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "نقش بر آب",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه سنگلج",
+   "venue_address": "پایین تر از میدان حسن آباد، ضلع جنوبی پارک شهر، خیابان بهشت، تماشاخانه سنگلج",
+   "date_start_iso": "2026-11-15",
+   "date_end_iso": "2026-12-18",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "شهرام مسعودی"
+   ],
+   "source_url": "https://www.tiwall.com/p/naghsh.ab",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "شام با خون آشام",
+   "type": "other",
+   "venue_name_fa": "خانه نمایش مهرگان - سالن ۳",
+   "venue_address": "خیابان انقلاب، خیابان دانشگاه، خیابان وحید نظری، پلاک ۶۰",
+   "date_start_iso": "2026-11-24",
+   "date_end_iso": "2026-12-16",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "علیسام صادقی"
+   ],
+   "source_url": "https://www.tiwall.com/p/dinner.party5",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "بعد از امشب...",
+   "type": "other",
+   "venue_name_fa": "بلک باکس ایران مال",
+   "venue_address": "اتوبان همت غرب، اتوبان شهید خرازی، ایران‌مال، طبقه G3",
+   "date_start_iso": "2026-12-06",
+   "date_end_iso": "2027-01-05",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "شکوفه عزیزی"
+   ],
+   "source_url": "https://www.tiwall.com/p/emshab8",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "قرار ملاقات",
+   "type": "other",
+   "venue_name_fa": "مجتمع فرهنگی هنری قلم نسیم شهر",
+   "venue_address": "نسیم شهر (شهرک بهارستان)، میدان هفت تیر،‌ ابتدای بلوار امام خمینی، روبروی بوستان استاد شهریار",
+   "date_start_iso": "2026-11-21",
+   "date_end_iso": "2026-12-21",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "احسان هاشمی"
+   ],
+   "source_url": "https://www.tiwall.com/p/molaghat7",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "ابرها",
+   "type": "other",
+   "venue_name_fa": "خانه نمایش دا - سالن شماره ۱",
+   "venue_address": "خیابان انقلاب، خیابان خارک، بن بست اول، پلاک ۵",
+   "date_start_iso": "2026-11-12",
+   "date_end_iso": "2027-01-19",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "شهاب الدین حسین پور"
+   ],
+   "source_url": "https://www.tiwall.com/p/clouds2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "رویداد تک گویی معاصر -  «سیندرلا» «لطفا سوال نفرمایید» | «پنیک اتک»، «اوردوز یک فرشته»",
+   "type": "other",
+   "venue_name_fa": "خانه تئاتر و موسیقی مستقل تهران - سالن ۲",
+   "venue_address": "تخت طاووس (خیابان مطهری)، تقاطع شریعتی، پلاک ۲، خانه تئاتر و موسیقی مستقل تهران",
+   "date_start_iso": "2026-11-14",
+   "date_end_iso": "2026-12-05",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "صالح صارمی"
+   ],
+   "source_url": "https://www.tiwall.com/p/takgouyi7",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "مرگ ایوان ایلیچ",
+   "type": "other",
+   "venue_name_fa": "عمارت هما  - سالن ۲",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از تقاطع رازی، بن بست زیبا",
+   "date_start_iso": "2026-10-26",
+   "date_end_iso": "2026-12-03",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مانی یونسی"
+   ],
+   "source_url": "https://www.tiwall.com/p/ivanilyich",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "اتاق معلق",
+   "type": "other",
+   "venue_name_fa": "خانه نمایش مهرگان - سالن ۲",
+   "venue_address": "خیابان انقلاب، خیابان دانشگاه، خیابان وحید نظری، پلاک ۶۰",
+   "date_start_iso": "2026-11-30",
+   "date_end_iso": "2026-12-21",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "احمد چراغی فرد"
+   ],
+   "source_url": "https://www.tiwall.com/p/otagh20",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "نیرنگ‌بازها",
+   "type": "other",
+   "venue_name_fa": "ایرانشهر - سالن استاد سمندریان",
+   "venue_address": "خیابان طالقانی، خیابان شهید موسوی شمالی، جنب خانه هنرمندان، تماشاخانه ایران‌شهر",
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-12-11",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "احسان ملکی، ناصر حبیبیان"
+   ],
+   "source_url": "https://www.tiwall.com/p/neirangbaz2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "کنسک",
+   "type": "other",
+   "venue_name_fa": "مجتمع فرهنگی هنری اسرار - پلاتو امیرشاهی - سبزوار",
+   "venue_address": "سبزوار، میدان لاله، مجتمع فرهنگی هنری اسرار",
+   "date_start_iso": "2026-11-25",
+   "date_end_iso": "2026-12-16",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "حامد مجیدی"
+   ],
+   "source_url": "https://www.tiwall.com/p/kanesk",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "شکلات تلخ",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه روزنه آبی - صومعه سرا",
+   "venue_address": "صومعه‌سرا، عربان صیقلان، بعد از کوچه ساجدی، آموزشگاه هنرهای نمایشی روزنه آبی",
+   "date_start_iso": "2026-11-26",
+   "date_end_iso": "2026-12-18",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مهدی مهربان"
+   ],
+   "source_url": "https://www.tiwall.com/p/chocolate2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "هم دست",
+   "type": "other",
+   "venue_name_fa": "عمارت نوفل‌لوشاتو",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، نبش تقاطع رازی، پلاک ۱۸، عمارت نوفل‌لوشاتو",
+   "date_start_iso": "2026-11-15",
+   "date_end_iso": "2026-12-20",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "شهناز نوروزی"
+   ],
+   "source_url": "https://www.tiwall.com/p/helpmates2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "تن لش",
+   "type": "other",
+   "venue_name_fa": "خانه نمایش دا - سالن شماره ۱",
+   "venue_address": "خیابان انقلاب، خیابان خارک، بن بست اول، پلاک ۵",
+   "date_start_iso": "2026-11-22",
+   "date_end_iso": "2026-12-21",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "احمد بیگی"
+   ],
+   "source_url": "https://www.tiwall.com/p/tanelash",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "اپرای مولوی",
+   "type": "other",
+   "venue_name_fa": "تالار فردوسی",
+   "venue_address": "خیابان حافظ، خیابان استاد شهریار، روبروی تالار وحدت، تالار فردوسی",
+   "date_start_iso": "2026-12-01",
+   "date_end_iso": "2026-12-21",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "بهروز غریب پور"
+   ],
+   "source_url": "https://www.tiwall.com/p/opera.molavi11",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "وزارت آب",
+   "type": "other",
+   "venue_name_fa": "ایرانشهر - سالن استاد سمندریان",
+   "venue_address": "خیابان طالقانی، خیابان شهید موسوی شمالی، جنب خانه هنرمندان، تماشاخانه ایران‌شهر",
+   "date_start_iso": "2026-11-10",
+   "date_end_iso": "2026-12-16",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مهرداد مصطفوی"
+   ],
+   "source_url": "https://www.tiwall.com/p/vezarat.ab",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "بانو آئویی",
+   "type": "other",
+   "venue_name_fa": "تئاتر هامون - سالن ۱",
+   "venue_address": "خیابان فلسطین، پایین تر از خیابان انقلاب، پلاک ۲۹۲/۱",
+   "date_start_iso": "2026-11-22",
+   "date_end_iso": "2026-12-22",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "علی شریفی"
+   ],
+   "source_url": "https://www.tiwall.com/p/banooaoie5",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "شعبون جعفری",
+   "type": "other",
+   "venue_name_fa": "تئاترشهر - کارگاه نمایش",
+   "venue_address": "تقاطع خیابان انقلاب و ولی‌عصر (عج)، مجموعه فرهنگی و هنری تئاترشهر",
+   "date_start_iso": "2026-11-26",
+   "date_end_iso": "2026-12-21",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "محمد رضا آزادفرد"
+   ],
+   "source_url": "https://www.tiwall.com/p/shabounjafari",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "تن و دیگر تکه پاره‌های عشق",
+   "type": "other",
+   "venue_name_fa": "تئاترشهر - سالن سایه",
+   "venue_address": "تقاطع خیابان انقلاب و ولی‌عصر (عج)، مجموعه فرهنگی و هنری تئاترشهر",
+   "date_start_iso": "2026-10-28",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "رضا بهکام"
+   ],
+   "source_url": "https://www.tiwall.com/p/eshgh5",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so.",
+   "also_sources": [
+    "https://www.khabaronline.ir/news/2281196/"
+   ],
+   "corroborations": 1
+  },
+  {
+   "title_fa": "بادروبه‌های باروت",
+   "type": "other",
+   "venue_name_fa": "مجموعه تئاتر لبخند - سالن سه",
+   "venue_address": "خیابان طالقانی، بین خیابان نادری و وصال شیرازی، پلاک ۴۱۷",
+   "date_start_iso": "2026-11-24",
+   "date_end_iso": "2026-12-24",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "حمیدرضا آذرنگ"
+   ],
+   "source_url": "https://www.tiwall.com/p/baroot",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "هلسینکی، دبی، نطنز و احتمالاً سالزبورگ",
+   "type": "other",
+   "venue_name_fa": "تئاتر هامون - سالن ۲",
+   "venue_address": "خیابان فلسطین، پایین تر از خیابان انقلاب، پلاک ۲۹۲/۱",
+   "date_start_iso": "2026-11-29",
+   "date_end_iso": "2026-12-18",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "علی معتضدی"
+   ],
+   "source_url": "https://www.tiwall.com/p/helsinki",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "ویران تَن",
+   "type": "other",
+   "venue_name_fa": "عمارت هما  - سالن شیشه‌ای",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از تقاطع رازی، بن بست زیبا",
+   "date_start_iso": "2026-10-19",
+   "date_end_iso": "2026-12-03",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "علیرضا اخوان"
+   ],
+   "source_url": "https://www.tiwall.com/p/viran.tan3",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "ده بیست دقیقه کم",
+   "type": "other",
+   "venue_name_fa": "خانه هنرمندان - سالن استاد انتظامی",
+   "venue_address": "خیابان آیت اله طالقانی، خیابان شهید موسوی شمالی (فرصت سابق)، باغ هنر، خانه‌ی هنرمندان ایران، تماشاخانه استاد عزت‌اله انتظامی",
+   "date_start_iso": "2026-11-10",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "امیر کربلایی زاده، حامد رحیمی نصر"
+   ],
+   "source_url": "https://www.tiwall.com/p/daghigheh",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "مکرالارض",
+   "type": "other",
+   "venue_name_fa": "مجموعه تئاتر لبخند - سالن دو",
+   "venue_address": "خیابان طالقانی، بین خیابان نادری و وصال شیرازی، پلاک ۴۱۷",
+   "date_start_iso": "2026-11-22",
+   "date_end_iso": "2026-12-08",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مصطفی لطیفی خواه"
+   ],
+   "source_url": "https://www.tiwall.com/p/makrolarz2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "آلزایمر",
+   "type": "other",
+   "venue_name_fa": "بوتیک هنر ایران - سالن ۷",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از سفارت ایتالیا، نبش کوچه یاسمن، شماره ۷۴، بوتیک هنر ایران",
+   "date_start_iso": "2026-12-06",
+   "date_end_iso": "2026-12-16",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "وحید نفر"
+   ],
+   "source_url": "https://www.tiwall.com/p/alzaymer5",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "منو یادت میاد؟",
+   "type": "other",
+   "venue_name_fa": "مجموعه تئاتر لبخند - سالن دو",
+   "venue_address": "خیابان طالقانی، بین خیابان نادری و وصال شیرازی، پلاک ۴۱۷",
+   "date_start_iso": "2026-07-10",
+   "date_end_iso": "2026-12-03",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "احمد مرادی پور"
+   ],
+   "source_url": "https://www.tiwall.com/p/yaad",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "بدانوس",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه هیلاج",
+   "venue_address": "کریمخان، خیابان ایرانشهر، کوچه سمندریان (مهاجر)، پلاک ۲۲",
+   "date_start_iso": "2026-11-14",
+   "date_end_iso": "2026-12-05",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "هومان سلیمانی فرد"
+   ],
+   "source_url": "https://www.tiwall.com/p/bedanos",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "ذلیل مرده",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه هیلاج",
+   "venue_address": "کریمخان، خیابان ایرانشهر، کوچه سمندریان (مهاجر)، پلاک ۲۲",
+   "date_start_iso": "2026-11-15",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "اردلان آشناگر"
+   ],
+   "source_url": "https://www.tiwall.com/p/zalilmorde",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "بیگ بنگ",
+   "type": "other",
+   "venue_name_fa": "مجموعه تئاتر لبخند - سالن سه",
+   "venue_address": "خیابان طالقانی، بین خیابان نادری و وصال شیرازی، پلاک ۴۱۷",
+   "date_start_iso": "2026-12-05",
+   "date_end_iso": "2026-12-20",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "برژانگ"
+   ],
+   "source_url": "https://www.tiwall.com/p/bigbang2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "درستکارترین قاتل دنیا",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه طهران - سالن آنتیگونه",
+   "venue_address": "خیابان انقلاب، خیابان وصال شیرازی، بالاتر از طالقانی، کوچه فرهنگی (بهنام سابق)، پلاک ۳",
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-12-21",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "میترا خواجه ئیان"
+   ],
+   "source_url": "https://www.tiwall.com/p/dorostkartaringhatel6",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "قطع رابطه در خانه",
+   "type": "other",
+   "venue_name_fa": "مجموعه تئاتر لبخند - سالن سه",
+   "venue_address": "خیابان طالقانی، بین خیابان نادری و وصال شیرازی، پلاک ۴۱۷",
+   "date_start_iso": "2026-11-29",
+   "date_end_iso": "2026-12-21",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مازیار سیدی، محسن صادقی اصفهانی"
+   ],
+   "source_url": "https://www.tiwall.com/p/rabeteh5",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "سه قطره خون",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه صحنه آبی",
+   "venue_address": "خیابان ولیعصر بالاتر از چهارراه طالقانی، بعد از کوچه ریاض، پلاک ۱۵۹۵",
+   "date_start_iso": "2026-11-29",
+   "date_end_iso": "2026-12-03",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "عرفان نیساری"
+   ],
+   "source_url": "https://www.tiwall.com/p/seghatre.khoon",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "استخر بی ماهی",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه سیمرغ - بنیاد بیدل دهلوی",
+   "venue_address": "میدان هفت‌تیر، خیابان مفتح جنوبى، روبروى ورزشگاه شیرودى، خیابان ممیز (اردلان سابق)، پلاک ۲۵، بنیاد بیدل دهلوی، تماشاخانه سیمرغ",
+   "date_start_iso": "2026-11-25",
+   "date_end_iso": "2026-12-08",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "حمید عبدالحسینی"
+   ],
+   "source_url": "https://www.tiwall.com/p/mahi8",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "جشن تولد",
+   "type": "other",
+   "venue_name_fa": "تالار مولوی - سالن کوچک",
+   "venue_address": "خیابان انقلاب، ابتدای خیابان شانزده آذر، شماره شانزده، جنب کلینیک دانشگاه تهران، مرکز تئاتر مولوی",
+   "date_start_iso": "2026-12-03",
+   "date_end_iso": "2026-12-03",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "امیرعباس سوری"
+   ],
+   "source_url": "https://www.tiwall.com/p/jashnetavalod14",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "قلب نارنگی | تهران",
+   "type": "other",
+   "venue_name_fa": "عمارت هما - سالن ۱",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از تقاطع رازی، بن بست زیبا",
+   "date_start_iso": "2026-10-20",
+   "date_end_iso": "2026-12-05",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "داریوش علیزاده"
+   ],
+   "source_url": "https://www.tiwall.com/p/ghalbenarengi14",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "جشن تولد",
+   "type": "other",
+   "venue_name_fa": "تالار مولوی - سالن کوچک",
+   "venue_address": "خیابان انقلاب، ابتدای خیابان شانزده آذر، شماره شانزده، جنب کلینیک دانشگاه تهران، مرکز تئاتر مولوی",
+   "date_start_iso": "2026-11-30",
+   "date_end_iso": "2026-11-30",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "نیکی ابراهیم شاه"
+   ],
+   "source_url": "https://www.tiwall.com/p/jashnetavalod15",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "مغازه خودکشی | دور سوم",
+   "type": "other",
+   "venue_name_fa": "عمارت هما - سالن ۱",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از تقاطع رازی، بن بست زیبا",
+   "date_start_iso": "2026-11-16",
+   "date_end_iso": "2026-12-16",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "حسین نصیری"
+   ],
+   "source_url": "https://www.tiwall.com/p/suicidestore17",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "مرصع کاری قبای ماهوت",
+   "type": "other",
+   "venue_name_fa": "اداره فرهنگ گچساران - پلاتو شهید مندنی‌زاده",
+   "venue_address": "گچساران، مجتمع اداره فرهنگ و ارشاد اسلامی پلاتو شهید مندنی‌زاده",
+   "date_start_iso": "2026-11-26",
+   "date_end_iso": "2026-11-30",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "سید مرتضی یزدانخواه، محمد پورفریحی"
+   ],
+   "source_url": "https://www.tiwall.com/p/mahot",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "رقص گرگ روی برف سرخ",
+   "type": "other",
+   "venue_name_fa": "خانه تئاتر - تماشاخانه جوانمرد",
+   "venue_address": "خیابان نجات‌الهی، خیابان سمیه، پلاک ۲۶۰",
+   "date_start_iso": "2026-11-22",
+   "date_end_iso": "2026-12-21",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "پری سیما چگینی"
+   ],
+   "source_url": "https://www.tiwall.com/p/redsnow3",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "منظومه‌ی پیامبر بدی‌ها",
+   "type": "other",
+   "venue_name_fa": "مجموعه تئاتر لبخند - سالن یک",
+   "venue_address": "خیابان طالقانی، بین خیابان نادری و وصال شیرازی، پلاک ۴۱۷",
+   "date_start_iso": "2026-09-30",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "محمد مساوات"
+   ],
+   "source_url": "https://www.tiwall.com/p/payambar.badihaa",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "بیا برای هم یک اسم انتخاب کنیم",
+   "type": "other",
+   "venue_name_fa": "عمارت هما  - سالن شیشه‌ای",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از تقاطع رازی، بن بست زیبا",
+   "date_start_iso": "2025-08-27",
+   "date_end_iso": "2026-12-06",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "خسرو نقیبی"
+   ],
+   "source_url": "https://www.tiwall.com/p/biyabarayeham",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "آخرین اعتراف",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه همای سعادت",
+   "venue_address": "میدان ولیعصر، بلوار کشاورز، خیابان کبکانیان، نبش مرتضی زاده، پلاک۱۲، طبقه دوم، تماشاخانه همای سعادت",
+   "date_start_iso": "2026-11-25",
+   "date_end_iso": "2026-12-18",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "سعید دولتی"
+   ],
+   "source_url": "https://www.tiwall.com/p/eteraf7",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "اَژدَهاک",
+   "type": "other",
+   "venue_name_fa": "خانه تئاتر و موسیقی مستقل تهران - پلتفرم هنرهای اجرایی پستو",
+   "venue_address": "تهران، تخت طاووس (خیابان مطهری)، تقاطع شریعتی، پلاک ۲",
+   "date_start_iso": "2026-11-26",
+   "date_end_iso": "2026-12-19",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "آرش اشاداد"
+   ],
+   "source_url": "https://www.tiwall.com/p/azhdehak22",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "درس",
+   "type": "other",
+   "venue_name_fa": "خانه نمایش مهرگان - سالن ۲",
+   "venue_address": "خیابان انقلاب، خیابان دانشگاه، خیابان وحید نظری، پلاک ۶۰",
+   "date_start_iso": "2026-11-08",
+   "date_end_iso": "2026-11-30",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "علی نجیمی"
+   ],
+   "source_url": "https://www.tiwall.com/p/dars7",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "دژاوو",
+   "type": "other",
+   "venue_name_fa": "خانه نمایش دا - سالن شماره ۱",
+   "venue_address": "خیابان انقلاب، خیابان خارک، بن بست اول، پلاک ۵",
+   "date_start_iso": "2026-11-30",
+   "date_end_iso": "2026-12-13",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "روشنک رضایی مهر"
+   ],
+   "source_url": "https://www.tiwall.com/p/dejavu6",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "لبخندم رفت",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه هیلاج - کارگاه نمایش",
+   "venue_address": "کریمخان، خیابان ایرانشهر، کوچه سمندریان (مهاجر)، پلاک ۲۲",
+   "date_start_iso": "2026-10-29",
+   "date_end_iso": "2026-12-02",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مجتبی ترکمان"
+   ],
+   "source_url": "https://www.tiwall.com/p/labkhand3",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "نقش زن",
+   "type": "other",
+   "venue_name_fa": "بوتیک هنر ایران - سالن ۷",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از سفارت ایتالیا، نبش کوچه یاسمن، شماره ۷۴، بوتیک هنر ایران",
+   "date_start_iso": "2026-11-18",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مهتاب باجلان"
+   ],
+   "source_url": "https://www.tiwall.com/p/zan6",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "دشمن خدا l تهران - دور پنجم",
+   "type": "other",
+   "venue_name_fa": "عمارت هما - سالن ۱",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از تقاطع رازی، بن بست زیبا",
+   "date_start_iso": "2026-05-27",
+   "date_end_iso": "2026-12-11",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مجید عراقی، عمادالدین رجبلو"
+   ],
+   "source_url": "https://www.tiwall.com/p/doshman13",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "همه چیز مثل قبل",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه هیلاج - کارگاه نمایش",
+   "venue_address": "کریمخان، خیابان ایرانشهر، کوچه سمندریان (مهاجر)، پلاک ۲۲",
+   "date_start_iso": "2026-11-30",
+   "date_end_iso": "2026-12-29",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "ایلیا امامی"
+   ],
+   "source_url": "https://www.tiwall.com/p/before",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "قرمز؛ داخلی/خارجی",
+   "type": "other",
+   "venue_name_fa": "ایرانشهر - سالن استاد سمندریان",
+   "venue_address": "خیابان طالقانی، خیابان شهید موسوی شمالی، جنب خانه هنرمندان، تماشاخانه ایران‌شهر",
+   "date_start_iso": "2026-12-20",
+   "date_end_iso": "2026-12-31",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "کاملیا غزلی"
+   ],
+   "source_url": "https://www.tiwall.com/p/red10",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "جشن تولد",
+   "type": "other",
+   "venue_name_fa": "تالار مولوی - سالن کوچک",
+   "venue_address": "خیابان انقلاب، ابتدای خیابان شانزده آذر، شماره شانزده، جنب کلینیک دانشگاه تهران، مرکز تئاتر مولوی",
+   "date_start_iso": "2026-12-02",
+   "date_end_iso": "2026-12-02",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "عارف ساجد، عاطفه صفائی"
+   ],
+   "source_url": "https://www.tiwall.com/p/jashnetavalod16",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "رفتار با نان",
+   "type": "other",
+   "venue_name_fa": "مجموعه تئاتر لبخند - سالن چهار",
+   "venue_address": "خیابان طالقانی، بین خیابان نادری و وصال شیرازی، پلاک ۴۱۷",
+   "date_start_iso": "2026-12-09",
+   "date_end_iso": "2027-01-01",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "علی حسین زاده"
+   ],
+   "source_url": "https://www.tiwall.com/p/nan2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "هر کسی یا روز میمیرد یا شب، من شبانه‌روز",
+   "type": "other",
+   "venue_name_fa": "بوتیک هنر ایران - سالن ۶",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از سفارت ایتالیا، نبش کوچه یاسمن، شماره ۷۴، بوتیک هنر ایران",
+   "date_start_iso": "2026-12-17",
+   "date_end_iso": "2026-12-31",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "امیر بشیره نژاد"
+   ],
+   "source_url": "https://www.tiwall.com/p/shabaneroz4",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "خسرو پرویز",
+   "type": "other",
+   "venue_name_fa": "تئاترشهر - سالن چهارسو",
+   "venue_address": "تقاطع خیابان انقلاب و ولی‌عصر (عج)، مجموعه فرهنگی و هنری تئاترشهر",
+   "date_start_iso": "2026-10-28",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "سهند خیرآبادی"
+   ],
+   "source_url": "https://www.tiwall.com/p/khosro.parviz",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so.",
+   "also_sources": [
+    "https://www.khabaronline.ir/news/2281196/"
+   ],
+   "corroborations": 1
+  },
+  {
+   "title_fa": "مون‌واک",
+   "type": "other",
+   "venue_name_fa": "تئاتر هامون - سالن ۱",
+   "venue_address": "خیابان فلسطین، پایین تر از خیابان انقلاب، پلاک ۲۹۲/۱",
+   "date_start_iso": "2026-08-30",
+   "date_end_iso": "2026-12-21",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "سجاد داغستانی"
+   ],
+   "source_url": "https://www.tiwall.com/p/moonwalk",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "رویای پرشکوه خالی",
+   "type": "other",
+   "venue_name_fa": "کاخ هنر",
+   "venue_address": "ضلع شرقی چهارراه ولیعصر (تئاترشهر)، خیابان رازی، نبش کوچه زندوکیل، پلاک ۵۰ (خیابان حافظ، خیابان نوفل‌لوشاتو، خیابان رازی، نبش کوچه زندوکیل، پلاک ۵۰)",
+   "date_start_iso": "2026-12-01",
+   "date_end_iso": "2026-12-31",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "حامد ادوای"
+   ],
+   "source_url": "https://www.tiwall.com/p/royaye.porshokooh",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "«وَ»",
+   "type": "other",
+   "venue_name_fa": "خانه نمایش مهرگان - سالن ۳",
+   "venue_address": "خیابان انقلاب، خیابان دانشگاه، خیابان وحید نظری، پلاک ۶۰",
+   "date_start_iso": "2026-11-29",
+   "date_end_iso": "2026-12-14",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "طاها احمدی"
+   ],
+   "source_url": "https://www.tiwall.com/p/va",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "من، بیه‌دو، پاییز",
+   "type": "other",
+   "venue_name_fa": "خانه تئاتر - تماشاخانه جوانمرد",
+   "venue_address": "خیابان نجات‌الهی، خیابان سمیه، پلاک ۲۶۰",
+   "date_start_iso": "2026-11-18",
+   "date_end_iso": "2026-12-11",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "زهره یحیایی"
+   ],
+   "source_url": "https://www.tiwall.com/p/paeiz8",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "اختتام عشق",
+   "type": "other",
+   "venue_name_fa": "خانه تئاتر و موسیقی مستقل تهران - سالن اصلی",
+   "venue_address": "تخت طاووس (خیابان مطهری)، تقاطع شریعتی، پلاک ۲، خانه تئاتر و موسیقی مستقل تهران",
+   "date_start_iso": "2026-10-21",
+   "date_end_iso": "2026-12-20",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/eshgh6",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "تاریکی در حصار جمجمه",
+   "type": "other",
+   "venue_name_fa": "فرهنگسرای مهر - تماشاخانه هفت رنگ - شاهرود",
+   "venue_address": "شاهرود، خیابان کمربندی، جنب فرمانداری، فرهنگسرای مهر، تماشاخانه هفت رنگ",
+   "date_start_iso": "2026-11-26",
+   "date_end_iso": "2026-12-11",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "علی عباسی"
+   ],
+   "source_url": "https://www.tiwall.com/p/tariki9",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "دیگر مرا صدا نزن مادر",
+   "type": "other",
+   "venue_name_fa": "سالن شماره ۱ انجمن نمایش - تالار مرکزی قم",
+   "venue_address": "انتهای بلوار امام موسی صدر (خاک فرج) میدان نواب صفوی، تالار فرهنگ و هنر استان قم",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-01",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مراد اسکندری"
+   ],
+   "source_url": "https://www.tiwall.com/p/mother26",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "روی زمین",
+   "type": "other",
+   "venue_name_fa": "تالار حافظ",
+   "venue_address": "خیابان حافظ، خیابان استاد شهریار، روبروی تالار وحدت، سالن حافظ",
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2027-01-06",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "محمد محب‌الهی"
+   ],
+   "source_url": "https://www.tiwall.com/p/rouyezamin3",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "رویداد هورباکس (تئاتر نسل نو)",
+   "type": "other",
+   "venue_name_fa": "کاخ هنر",
+   "venue_address": "ضلع شرقی چهارراه ولیعصر (تئاترشهر)، خیابان رازی، نبش کوچه زندوکیل، پلاک ۵۰ (خیابان حافظ، خیابان نوفل‌لوشاتو، خیابان رازی، نبش کوچه زندوکیل، پلاک ۵۰)",
+   "date_start_iso": "2025-06-06",
+   "date_end_iso": "2027-03-20",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/hoorbox",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "چلاق آینیشمان",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه طهران - سالن مده‌آ",
+   "venue_address": "خیابان انقلاب، خیابان وصال شیرازی، بالاتر از طالقانی، کوچه فرهنگی (بهنام سابق)، پلاک ۳",
+   "date_start_iso": "2026-11-18",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "سید حمیدرضا حسینی"
+   ],
+   "source_url": "https://www.tiwall.com/p/cholagheainishman11",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "اندوه ٱردی بهشت",
+   "type": "other",
+   "venue_name_fa": "مجموعه تئاتر لبخند - سالن چهار",
+   "venue_address": "خیابان طالقانی، بین خیابان نادری و وصال شیرازی، پلاک ۴۱۷",
+   "date_start_iso": "2026-11-26",
+   "date_end_iso": "2026-12-06",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "حسین حیدری پور"
+   ],
+   "source_url": "https://www.tiwall.com/p/andooh",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "فرشته زمینی",
+   "type": "other",
+   "venue_name_fa": "بوتیک هنر ایران - سالن ۶",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از سفارت ایتالیا، نبش کوچه یاسمن، شماره ۷۴، بوتیک هنر ایران",
+   "date_start_iso": "2026-11-18",
+   "date_end_iso": "2026-12-01",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "تینا رضایی زاده"
+   ],
+   "source_url": "https://www.tiwall.com/p/fereshteh9",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "محیطِ نیست",
+   "type": "other",
+   "venue_name_fa": "تالار مولوی - سالن اصلی",
+   "venue_address": "خیابان انقلاب، ابتدای خیابان شانزده آذر، شماره شانزده، جنب کلینیک دانشگاه تهران، مرکز تئاتر مولوی",
+   "date_start_iso": "2026-12-03",
+   "date_end_iso": "2026-12-03",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "سیدعلی مساوات"
+   ],
+   "source_url": "https://www.tiwall.com/p/mohitenist",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "آتش سیاوش کمان آرش",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه طهران - سالن مده‌آ",
+   "venue_address": "خیابان انقلاب، خیابان وصال شیرازی، بالاتر از طالقانی، کوچه فرهنگی (بهنام سابق)، پلاک ۳",
+   "date_start_iso": "2026-12-14",
+   "date_end_iso": "2027-01-15",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "روزبه روحی پور"
+   ],
+   "source_url": "https://www.tiwall.com/p/atash6",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "خبری از او نیست",
+   "type": "other",
+   "venue_name_fa": "خانه تئاتر - تماشاخانه جوانمرد",
+   "venue_address": "خیابان نجات‌الهی، خیابان سمیه، پلاک ۲۶۰",
+   "date_start_iso": "2026-11-22",
+   "date_end_iso": "2026-12-02",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "جواد مولانیا"
+   ],
+   "source_url": "https://www.tiwall.com/p/khabari.nist5",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "داستان زندگی من",
+   "type": "other",
+   "venue_name_fa": "مجموعه تئاتر لبخند - سالن چهار",
+   "venue_address": "خیابان طالقانی، بین خیابان نادری و وصال شیرازی، پلاک ۴۱۷",
+   "date_start_iso": "2026-11-10",
+   "date_end_iso": "2026-12-11",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "سعید هنرآموز"
+   ],
+   "source_url": "https://www.tiwall.com/p/zendegiyeman5",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "مهمان اشتباهی",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه طهران - سالن مده‌آ",
+   "venue_address": "خیابان انقلاب، خیابان وصال شیرازی، بالاتر از طالقانی، کوچه فرهنگی (بهنام سابق)، پلاک ۳",
+   "date_start_iso": "2026-12-06",
+   "date_end_iso": "2026-12-21",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "پروانه اکبری"
+   ],
+   "source_url": "https://www.tiwall.com/p/mehman6",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "جای خالی گودو",
+   "type": "other",
+   "venue_name_fa": "تهران",
+   "venue_address": "تهران",
+   "date_start_iso": "2026-11-30",
+   "date_end_iso": "2026-11-30",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مژده بیگدلی"
+   ],
+   "source_url": "https://www.tiwall.com/p/godo4",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "پیش از برکه",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه طهران - سالن مده‌آ",
+   "venue_address": "خیابان انقلاب، خیابان وصال شیرازی، بالاتر از طالقانی، کوچه فرهنگی (بهنام سابق)، پلاک ۳",
+   "date_start_iso": "2026-12-18",
+   "date_end_iso": "2026-12-30",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "علیرضا اکبری"
+   ],
+   "source_url": "https://www.tiwall.com/p/berkeh",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "کابوس های سرمه‌ای اسبی که آزار گرفته است",
+   "type": "other",
+   "venue_name_fa": "بوتیک هنر ایران - سالن ۶",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از سفارت ایتالیا، نبش کوچه یاسمن، شماره ۷۴، بوتیک هنر ایران",
+   "date_start_iso": "2026-12-06",
+   "date_end_iso": "2026-12-18",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "علی حاجیلو"
+   ],
+   "source_url": "https://www.tiwall.com/p/kabous6",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "رسوا | Rosva",
+   "type": "other",
+   "venue_name_fa": "دانشگاه صنعتی شریف - سالن آمفی تئاتر مرکزی",
+   "venue_address": "تهران، خیابان آزادی، بعد از یادگار امام، آمفی تئاتر دانشگاه صنعتی شریف تهران",
+   "date_start_iso": "2026-11-30",
+   "date_end_iso": "2026-11-30",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "رها صیادی"
+   ],
+   "source_url": "https://www.tiwall.com/p/rosva",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "گاف",
+   "type": "other",
+   "venue_name_fa": "تهران",
+   "venue_address": "تهران",
+   "date_start_iso": "2026-12-07",
+   "date_end_iso": "2027-01-06",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/gaf2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "جنگ قاطی پاتی شو",
+   "type": "other",
+   "venue_name_fa": "تهران",
+   "venue_address": "تهران",
+   "date_start_iso": "2026-11-22",
+   "date_end_iso": "2027-01-06",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "معین اسکندری"
+   ],
+   "source_url": "https://www.tiwall.com/p/qatipati.show",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "شام آخر پیش از مرگ",
+   "type": "other",
+   "venue_name_fa": "مجموعه تئاتر لبخند - سالن دو",
+   "venue_address": "خیابان طالقانی، بین خیابان نادری و وصال شیرازی، پلاک ۴۱۷",
+   "date_start_iso": "2026-12-10",
+   "date_end_iso": "2027-01-30",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "پانیذ مسکین نژاد"
+   ],
+   "source_url": "https://www.tiwall.com/p/shamakhar7",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "آفلیون",
+   "type": "other",
+   "venue_name_fa": "دانشگاه صنعتی شریف - سالن آمفی تئاتر مرکزی",
+   "venue_address": "تهران، خیابان آزادی، بعد از یادگار امام، آمفی تئاتر دانشگاه صنعتی شریف تهران",
+   "date_start_iso": "2026-11-30",
+   "date_end_iso": "2026-11-30",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "محمدحسین رضوی"
+   ],
+   "source_url": "https://www.tiwall.com/p/aflion",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "تووو",
+   "type": "other",
+   "venue_name_fa": "عمارت هما  - سالن ۲",
+   "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، بعد از تقاطع رازی، بن بست زیبا",
+   "date_start_iso": "2026-12-14",
+   "date_end_iso": "2027-01-06",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "محمدمتین اوجانی"
+   ],
+   "source_url": "https://www.tiwall.com/p/too",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "اتاق ۲۰۹",
+   "type": "other",
+   "venue_name_fa": "تهران",
+   "venue_address": "تهران",
+   "date_start_iso": "2026-12-18",
+   "date_end_iso": "2026-12-25",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "سعید مرادی"
+   ],
+   "source_url": "https://www.tiwall.com/p/otagh19",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "زیر درخت آلبالو",
+   "type": "other",
+   "venue_name_fa": "خانه نمایش مهرگان - سالن ۲",
+   "venue_address": "خیابان انقلاب، خیابان دانشگاه، خیابان وحید نظری، پلاک ۶۰",
+   "date_start_iso": "2026-12-05",
+   "date_end_iso": "2026-12-20",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "نیاز اسماعیل‌پور"
+   ],
+   "source_url": "https://www.tiwall.com/p/derakht.albaloo",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "خودکشی به سبک اروگوئه‌ای",
+   "type": "other",
+   "venue_name_fa": "دانشگاه صنعتی شریف - سالن آمفی تئاتر مرکزی",
+   "venue_address": "تهران، خیابان آزادی، بعد از یادگار امام، آمفی تئاتر دانشگاه صنعتی شریف تهران",
+   "date_start_iso": "2026-12-01",
+   "date_end_iso": "2026-12-01",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "مائده جمشیدیان"
+   ],
+   "source_url": "https://www.tiwall.com/p/suicide4",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "فرشته",
+   "type": "other",
+   "venue_name_fa": "تماشاخانه سیمرغ - بنیاد بیدل دهلوی",
+   "venue_address": "میدان هفت‌تیر، خیابان مفتح جنوبى، روبروى ورزشگاه شیرودى، خیابان ممیز (اردلان سابق)، پلاک ۲۵، بنیاد بیدل دهلوی، تماشاخانه سیمرغ",
+   "date_start_iso": "2026-12-09",
+   "date_end_iso": "2026-12-27",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "امیرعرشیا باقری"
+   ],
+   "source_url": "https://www.tiwall.com/p/fereshteh8",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "لوس الدوله",
+   "type": "other",
+   "venue_name_fa": "سرای محله رضوان (یاخچی آباد)",
+   "venue_address": "تهران، خیابان شهید رجایی، میدان بهشت، خیابان طباطبایی، رو به روی میدان جعفری، آمفی تئاتر سرای محله یاخچی آباد",
+   "date_start_iso": "2026-11-25",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "فرشاد فتحی"
+   ],
+   "source_url": "https://www.tiwall.com/p/los.aldole",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "درخت میشم، میوه میدم برات، انجیر",
+   "type": "other",
+   "venue_name_fa": "خانه هنر تمام ناتمام",
+   "venue_address": "خیابان هفت تیر، خیابان عضدی جنوبی (آبان جنوبی)، خیابان جعفر شهری (سپند)، پلاک ۷۲",
+   "date_start_iso": "2026-11-09",
+   "date_end_iso": "2026-12-18",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "کیوان محمدی"
+   ],
+   "source_url": "https://www.tiwall.com/p/derakhtmisham2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "اشباح",
+   "type": "other",
+   "venue_name_fa": "کاخ هنر - پلتفرم",
+   "venue_address": "ضلع شرقی چهارراه ولیعصر (تئاترشهر)، خیابان رازی، نبش کوچه زندوکیل، پلاک ۵۰ (خیابان حافظ، خیابان نوفل‌لوشاتو، خیابان رازی، نبش کوچه زندوکیل، پلاک ۵۰)",
+   "date_start_iso": "2026-12-06",
+   "date_end_iso": "2026-12-21",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "سعید احمدی"
+   ],
+   "source_url": "https://www.tiwall.com/p/ashbah6",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "مده‌آ",
+   "type": "other",
+   "venue_name_fa": "خانه نمایش مهرگان - سالن ۱",
+   "venue_address": "خیابان انقلاب، خیابان دانشگاه، خیابان وحید نظری، پلاک ۶۰",
+   "date_start_iso": "2026-12-03",
+   "date_end_iso": "2026-12-21",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "حمیدرضا نعیمی"
+   ],
+   "source_url": "https://www.tiwall.com/p/medea36",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "جشن تولد",
+   "type": "other",
+   "venue_name_fa": "تالار مولوی - سالن اصلی",
+   "venue_address": "خیابان انقلاب، ابتدای خیابان شانزده آذر، شماره شانزده، جنب کلینیک دانشگاه تهران، مرکز تئاتر مولوی",
+   "date_start_iso": "2026-11-29",
+   "date_end_iso": "2026-11-29",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "امین پاک فطرت، متین ذبیحی"
+   ],
+   "source_url": "https://www.tiwall.com/p/jashnetavalod13",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "اولئانا",
+   "type": "other",
+   "venue_name_fa": "تالار مولوی - سالن کوچک",
+   "venue_address": "خیابان انقلاب، ابتدای خیابان شانزده آذر، شماره شانزده، جنب کلینیک دانشگاه تهران، مرکز تئاتر مولوی",
+   "date_start_iso": "2026-11-29",
+   "date_end_iso": "2026-11-29",
+   "disciplines": [
+    "drama"
+   ],
+   "domain_hint": "theater",
+   "participants": [
+    "هلیا شیخیان"
+   ],
+   "source_url": "https://www.tiwall.com/p/oleanna11",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "کیان بابان‌زاده",
+   "type": "other",
+   "venue_name_fa": "بلک باکس ایران مال",
+   "venue_address": "اتوبان همت غرب، اتوبان شهید خرازی، ایران‌مال، طبقه G3",
+   "date_start_iso": "2026-12-03",
+   "date_end_iso": "2026-12-03",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/kianbabazadeh",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "حسن زیرک_پرفورمنس ارکسترا",
+   "type": "other",
+   "venue_name_fa": "کنسرت هال رزمال",
+   "venue_address": "تهران، اتوبان خرازی (انتهای اتوبان همت غرب)، مجموعه تجاری اداری تفریحی رزمال، کنسرت هال رزمال",
+   "date_start_iso": "2026-12-11",
+   "date_end_iso": "2026-12-18",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/hasanzirak",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "سه‌نوازی حسام اینانلو | مازیار یونسی | روزبه فدوی",
+   "type": "other",
+   "venue_name_fa": "تالار رودکی",
+   "venue_address": "خیابان حافظ ، خیابان استاد شهریار، تالار رودکی",
+   "date_start_iso": "2026-12-05",
+   "date_end_iso": "2026-12-06",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/trioconcert",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "آرین نائینی",
+   "type": "other",
+   "venue_name_fa": "مجموعه E-ACT - سالن اکت",
+   "venue_address": "فرمانیه غربی (لواسانی)، بین خیابان گل و مهدی زاده، مجموعه E-ACT",
+   "date_start_iso": "2026-11-30",
+   "date_end_iso": "2026-11-30",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/aryannaeini4",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "نیایش برای صلح",
+   "type": "other",
+   "venue_name_fa": "تالار رودکی",
+   "venue_address": "خیابان حافظ ، خیابان استاد شهریار، تالار رودکی",
+   "date_start_iso": "2026-12-08",
+   "date_end_iso": "2026-12-09",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/ordibeheshtchoir",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "کوچ",
+   "type": "other",
+   "venue_name_fa": "فرهنگسرای ارسباران",
+   "venue_address": "شریعتی، بالاتر از پل سیدخندان، خیابان جلفا، فرهنگسرای ارسباران(هنر)",
+   "date_start_iso": "2026-12-03",
+   "date_end_iso": "2026-12-03",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/kooch",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "رسیتال پیانو نگین رمضانی",
+   "type": "other",
+   "venue_name_fa": "آموزشگاه نماد - سالن زاگرس",
+   "venue_address": "خ انقلاب، خ دانشگاه، نبش ژاندارمری، پلاک ۱۵۴۰، ساختمان صبا، طبقه اول",
+   "date_start_iso": "2026-12-11",
+   "date_end_iso": "2026-12-11",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/recitalpiano",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "کنسرت هنرجویی آموزشگاه موسیقی هوژین",
+   "type": "other",
+   "venue_name_fa": "فرهنگسرای اندیشه",
+   "venue_address": "خیابان شریعتی، نرسیده به پل سیدخندان، پارک اندیشه، فرهنگ سرای اندیشه",
+   "date_start_iso": "2026-12-18",
+   "date_end_iso": "2026-12-18",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/hozhin",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "طاهر کیان",
+   "type": "other",
+   "venue_name_fa": "بلک باکس ایران مال",
+   "venue_address": "اتوبان همت غرب، اتوبان شهید خرازی، ایران‌مال، طبقه G3",
+   "date_start_iso": "2026-12-02",
+   "date_end_iso": "2026-12-02",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/taherkian2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "دمیت",
+   "type": "other",
+   "venue_name_fa": "بلک باکس ایران مال",
+   "venue_address": "اتوبان همت غرب، اتوبان شهید خرازی، ایران‌مال، طبقه G3",
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/demit",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "پرفورمنس آن دوست",
+   "type": "other",
+   "venue_name_fa": "تهران",
+   "venue_address": "تهران",
+   "date_start_iso": "2026-12-03",
+   "date_end_iso": "2026-12-03",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/andoost",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "ستارگان گیتار ایران",
+   "type": "other",
+   "venue_name_fa": "بلک باکس ایران مال",
+   "venue_address": "اتوبان همت غرب، اتوبان شهید خرازی، ایران‌مال، طبقه G3",
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/setareganeguitar",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "آنسامبل هنری آرارات",
+   "type": "other",
+   "venue_name_fa": "تالار رودکی",
+   "venue_address": "خیابان حافظ ، خیابان استاد شهریار، تالار رودکی",
+   "date_start_iso": "2026-12-03",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/ararat",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "هشتمین فستیوال پیانو",
+   "type": "other",
+   "venue_name_fa": "فرهنگسرای نیاوران - سالن خلیج فارس",
+   "venue_address": "خیابان پاسداران، بعد از سه راه اقدسیه، روبروی پارک نیاوران، خیابان فرهنگسرا",
+   "date_start_iso": "2026-12-03",
+   "date_end_iso": "2026-12-03",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/pianofestival",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "با ما و پنهان.. (ارکستر موسیقی ملی ایران)",
+   "type": "other",
+   "venue_name_fa": "تالار وحدت",
+   "venue_address": "خیابان حافظ، خیابان استاد شهریار، تالار وحدت",
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/bama",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "اشوان",
+   "type": "other",
+   "venue_name_fa": "سالن رویال هتل اسپیناس",
+   "venue_address": "سعادت آباد، میدان بهرود، خیابان عابدی، خیابان ۳۳، هتل اسپیناس پالاس",
+   "date_start_iso": "2026-12-13",
+   "date_end_iso": "2026-12-13",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/ashvan59",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "سیاوش پالاهنگ",
+   "type": "other",
+   "venue_name_fa": "سالن شهید ضرغام",
+   "venue_address": "ضلع غربی استادیوم آزادی، بعد از هتل المپیک، ورودی آخر، جنب ساختمان اصلی، فدراسیون کشتی، سال همایش ضرغام",
+   "date_start_iso": "2026-12-11",
+   "date_end_iso": "2026-12-11",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/spa1",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "رضا صادقی",
+   "type": "other",
+   "venue_name_fa": "سالن میلاد نمایشگاه بین المللی",
+   "venue_address": "بزرگراه چمران شمال، خیابان سئول، درب جنوب غربی نمایشگاه بین المللی تهران",
+   "date_start_iso": "2026-12-03",
+   "date_end_iso": "2026-12-03",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/r.sdg217",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "محمد علیزاده",
+   "type": "other",
+   "venue_name_fa": "آرش مال - منطقه آزاد انزلی",
+   "venue_address": "جاده رشت، انزلی، جاده زیبا کنار، منطقه آزاد انزلی، فاز تجارت و گردشگری",
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-05",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/m.aliz114",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "گروه نوشه (ویژه بانوان)",
+   "type": "other",
+   "venue_name_fa": "تالار وحدت",
+   "venue_address": "خیابان حافظ، خیابان استاد شهریار، تالار وحدت",
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-04",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/nushe18",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "حمید عسکری",
+   "type": "other",
+   "venue_name_fa": "سالن میلاد نمایشگاه بین المللی",
+   "venue_address": "بزرگراه چمران شمال، خیابان سئول، درب جنوب غربی نمایشگاه بین المللی تهران",
+   "date_start_iso": "2026-11-30",
+   "date_end_iso": "2026-11-30",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/h.ask68",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "حسین پارسا",
+   "type": "other",
+   "venue_name_fa": "سالن میلاد نمایشگاه بین المللی",
+   "venue_address": "بزرگراه چمران شمال، خیابان سئول، درب جنوب غربی نمایشگاه بین المللی تهران",
+   "date_start_iso": "2026-12-19",
+   "date_end_iso": "2026-12-19",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/prasa1",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "مجید رضوی",
+   "type": "other",
+   "venue_name_fa": "سالن میلاد نمایشگاه بین المللی",
+   "venue_address": "بزرگراه چمران شمال، خیابان سئول، درب جنوب غربی نمایشگاه بین المللی تهران",
+   "date_start_iso": "2026-12-18",
+   "date_end_iso": "2026-12-18",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/mr2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "نوستالژی چشم آذر",
+   "type": "other",
+   "venue_name_fa": "سالن میلاد نمایشگاه بین المللی",
+   "venue_address": "بزرگراه چمران شمال، خیابان سئول، درب جنوب غربی نمایشگاه بین المللی تهران",
+   "date_start_iso": "2026-12-11",
+   "date_end_iso": "2026-12-11",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/n.c18",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "مسعود صادقلو",
+   "type": "other",
+   "venue_name_fa": "سالن میلاد نمایشگاه بین المللی",
+   "venue_address": "بزرگراه چمران شمال، خیابان سئول، درب جنوب غربی نمایشگاه بین المللی تهران",
+   "date_start_iso": "2026-12-08",
+   "date_end_iso": "2026-12-08",
+   "disciplines": [],
+   "domain_hint": "music",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/m.sl214",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+  }
+ ]
+}

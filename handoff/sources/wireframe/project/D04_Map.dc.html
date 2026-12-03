@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>D04 نقشه</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<dc-import name="H00_Base" hint-size="0,0"></dc-import>
+<div class="scr">
+  <dc-import name="H02_AppBar" variant="detail" actionCount="0" hint-size="402px,102px"></dc-import>
+  <div class="body" style="padding-top:8px;gap:14px">
+    <div class="p" style="width:120px;height:24px"></div>
+    <div style="position:relative;height:430px;border-radius:22px;background:#E4E7ED;overflow:hidden">
+      <svg width="362" height="430" style="position:absolute;inset:0" aria-hidden="true"><path d="M0 90L120 120L210 70L362 130M40 430L110 280L250 330L362 250M180 0L200 160L150 300L190 430" fill="none" stroke="#D2D7E0" stroke-width="10" stroke-linecap="round"/></svg>
+      <svg class="g dk" style="position:absolute;top:110px;right:90px;width:34px;height:34px"><use href="#i-pin"/></svg>
+      <svg class="g dk" style="position:absolute;top:210px;right:200px;width:34px;height:34px"><use href="#i-pin"/></svg>
+      <svg class="g" style="position:absolute;top:300px;right:120px;width:34px;height:34px"><use href="#i-pin"/></svg>
+      <svg class="g" style="position:absolute;top:160px;right:270px;width:34px;height:34px"><use href="#i-pin"/></svg>
+      <svg class="g" style="position:absolute;top:340px;right:250px;width:34px;height:34px"><use href="#i-pin"/></svg>
+      <div style="position:absolute;top:14px;left:14px;display:flex;flex-direction:column;gap:8px"><div class="ci" style="background:#fff"><svg class="g" style="width:20px;height:20px"><use href="#i-plus"/></svg></div><div class="ci" style="background:#fff"><svg class="g" style="width:20px;height:20px"><use href="#i-minus"/></svg></div><div class="ci" style="background:#fff"><svg class="g" style="width:20px;height:20px"><use href="#i-pin"/></svg></div></div>
+      <div class="pl" style="position:absolute;bottom:10px;right:12px;width:110px;height:8px"></div>
+    </div>
+    <div style="display:flex;gap:16px"><div style="display:flex;gap:6px;align-items:center"><div class="pd" style="width:12px;height:12px"></div><div class="pl" style="width:52px;height:8px"></div></div><div style="display:flex;gap:6px;align-items:center"><div class="pd" style="width:12px;height:12px"></div><div class="pl" style="width:52px;height:8px"></div></div><div style="display:flex;gap:6px;align-items:center"><div class="pd" style="width:12px;height:12px"></div><div class="pl" style="width:52px;height:8px"></div></div></div>
+    <div class="pl" style="width:100%;height:9px"></div>
+  </div>
+  <dc-import name="H01_TabBar" active="1" hint-size="402px,83px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":402,"height":874}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+{
+ "places": [
+  {
+   "id": "spinas",
+   "name_fa": "هتل اسپیناس پالاس",
+   "name_en": "Espinas Palace Hotel",
+   "kind": "hall",
+   "area_fa": "تهران",
+   "area_en": "Tehran",
+   "address": null,
+   "geo": null,
+   "sources": [
+    "https://www.iranconcert.com/concert/18085/"
+   ],
+   "match": []
+  },
+  {
+   "id": "arena-iranmall",
+   "name_fa": "سالن آرنا ایران‌مال",
+   "name_en": "Iranmall Arena",
+   "kind": "hall",
+   "area_fa": "تهران",
+   "area_en": "Tehran",
+   "address": null,
+   "geo": null,
+   "sources": [
+    "https://www.iranconcert.com/concert/18074/"
+   ],
+   "match": []
+  },
+  {
+   "id": "milad-conf",
+   "name_fa": "مرکز همایش‌های برج میلاد",
+   "name_en": "Milad Tower Conference Center",
+   "kind": "hall",
+   "area_fa": "تهران",
+   "area_en": "Tehran",
+   "address": null,
+   "geo": null,
+   "sources": [
+    "https://shahraranews.ir/fa/news/456166/%DA%A9%D9%86%D8%B3%D8%B1%D8%AA-%D9%87%D8%A7%DB%8C-%D9%87%D9%81%D8%AA%D9%87-%D8%AF%D9%88%D9%85-%D8%A2%D8%A8%D8%A7%D9%86-1405-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA"
+   ],
+   "match": []
+  },
+  {
+   "id": "razmal",
+   "name_fa": "سالن رزمال",
+   "name_en": "Razmal Hall",
+   "kind": "hall",
+   "area_fa": "تهران",
+   "area_en": "Tehran",
+   "address": null,
+   "geo": null,
+   "sources": [
+    "https://www.iranconcert.com/concert/18077/"
+   ],
+   "match": []
+  },
+  {
+   "id": "mahak-hall",
+   "name_fa": "سالن محک",
+   "name_en": "Mahak Hall",
+   "kind": "hall",
+   "area_fa": "تهران",
+   "area_en": "Tehran",
+   "address": null,
+   "geo": null,
+   "sources": [
+    "https://shahraranews.ir/fa/news/456166/%DA%A9%D9%86%D8%B3%D8%B1%D8%AA-%D9%87%D8%A7%DB%8C-%D9%87%D9%81%D8%AA%D9%87-%D8%AF%D9%88%D9%85-%D8%A2%D8%A8%D8%A7%D9%86-1405-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA"
+   ],
+   "match": []
+  },
+  {
+   "id": "music-museum",
+   "name_fa": "موزه موسیقی ایران",
+   "name_en": "Iran Music Museum",
+   "kind": "museum",
+   "area_fa": "تهران",
+   "area_en": "Tehran",
+   "address": null,
+   "geo": null,
+   "sources": [
+    "https://shahraranews.ir/fa/news/456166/%DA%A9%D9%86%D8%B3%D8%B1%D8%AA-%D9%87%D8%A7%DB%8C-%D9%87%D9%81%D8%AA%D9%87-%D8%AF%D9%88%D9%85-%D8%A2%D8%A8%D8%A7%D9%86-1405-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA"
+   ],
+   "match": []
+  }
+ ]
+}

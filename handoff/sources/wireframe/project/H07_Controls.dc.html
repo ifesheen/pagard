@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>H07 دکمه و کنترل‌ها</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<dc-import name="H00_Base" hint-size="0,0"></dc-import>
+<div style="width:860px;height:420px;box-sizing:border-box;background:#fff;padding:40px;display:flex;flex-direction:column;gap:32px">
+  <div style="display:flex;gap:24px;align-items:center">
+    <div class="pd" style="width:200px;height:50px"></div>
+    <div class="pl" style="width:200px;height:50px"></div>
+    <div class="ol" style="width:200px;height:50px"></div>
+    <div class="pd" style="width:104px;height:34px"></div>
+    <div class="pl" style="width:104px;height:34px"></div>
+  </div>
+  <div style="display:flex;gap:16px;align-items:center">
+    <div class="ci"><svg class="g" style="width:20px;height:20px"><use href="#i-search"/></svg></div>
+    <div class="ci"><svg class="g" style="width:20px;height:20px"><use href="#i-filter"/></svg></div>
+    <div class="ci"><svg class="g" style="width:20px;height:20px"><use href="#i-bookmark"/></svg></div>
+    <div class="ci"><svg class="g" style="width:20px;height:20px"><use href="#i-share"/></svg></div>
+    <div class="ci"><svg class="g" style="width:20px;height:20px"><use href="#i-bell"/></svg></div>
+    <div class="ci" style="background:#D2D7E0"><svg class="g dk" style="width:20px;height:20px"><use href="#i-bookmark"/></svg></div>
+    <div class="sw" style="margin-right:24px"><i style="right:4px"></i></div>
+    <div class="sw on"><i style="left:4px"></i></div>
+  </div>
+  <div style="display:flex;gap:24px;align-items:center">
+    <dc-import name="H03_Chips" count="5" selected="1" hint-size="362px,36px"></dc-import>
+    <div style="display:flex;gap:8px"><div class="pd" style="width:56px;height:24px"></div><div class="pl" style="width:56px;height:24px"></div><div class="p" style="width:56px;height:24px"></div></div>
+  </div>
+  <div style="display:flex;gap:24px;align-items:center">
+    <div style="width:362px;height:48px;border-radius:99px;background:#EEF0F4;display:flex;align-items:center;gap:12px;padding:0 16px;box-sizing:border-box"><svg class="g" style="width:20px;height:20px"><use href="#i-search"/></svg><div class="pl" style="width:150px;height:12px;background:#D9DDE5"></div></div>
+    <div style="width:240px;height:48px;border-radius:14px;background:#EEF0F4;display:flex;align-items:center;justify-content:space-between;padding:0 16px;box-sizing:border-box"><div class="pl" style="width:110px;height:12px;background:#D9DDE5"></div><svg class="g" style="width:18px;height:18px"><use href="#i-down"/></svg></div>
+    <div style="display:flex;gap:10px;align-items:center"><div style="width:14px;height:14px;border-radius:50%;background:#AEB7C6"></div><div style="width:14px;height:14px;border-radius:50%;background:#D2D7E0"></div><div style="width:14px;height:14px;border-radius:50%;background:#E8EAEE"></div></div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":860,"height":420}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

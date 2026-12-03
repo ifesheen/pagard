@@ -1,0 +1,28 @@
+{
+  "_comment": "IMNA report of 26 Mehr 1405.",
+  "source_url": "https://www.imna.ir/news/1013226/",
+  "source_published": "26 مهر 1405",
+  "context_year": 1405,
+  "events": [
+    {
+      "title_fa": "سحرخوانی",
+      "type": "other",
+      "venue_name_fa": "تالار رودکی",
+      "venue_name_en": "Rudaki Hall",
+      "date_start": "7 آبان",
+      "date_end": "8 آبان",
+      "start_time": "20:00",
+      "disciplines": [
+        "persian_classical"
+      ],
+      "participants": [
+        "مجتبی عسگری",
+        "آرمین جوانبخت"
+      ],
+      "source_tier": 3,
+      "about_fa": "کنسرتی با صدای مجتبی عسگری و سرپرستی و سنتور آرمین جوانبخت، با گروهی از نوازندگان سازهای چندمضراب. برنامه بیشتر بر آلبوم «سحرخوانی» (۱۳۹۱) تکیه دارد و یازدهمین رویداد طرح «طرز تازه» بنیاد رودکی است. بلیت از ایران‌کنسرت.",
+      "about_en": "Mojtaba Asgari sings, with Armin Javanbakht leading on santur and an ensemble of hammered and plucked instruments. The set draws mostly on the 2012 album Saharkhani. It is the eleventh event of the Roudaki Foundation's Tarz-e Tazeh series. Tickets via Iran Concert.",
+      "notes": "Two nights, 20:00 each."
+    }
+  ]
+}

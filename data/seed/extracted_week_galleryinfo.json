@@ -1,0 +1,828 @@
+{
+ "_comment": "Gallery Info event pages, read by agent/scrape_galleryinfo.py.",
+ "source_url": "https://www.galleryinfo.ir/",
+ "source_published": "9 آبان 1405",
+ "context_year": 1405,
+ "events": [
+  {
+   "title_fa": "حضور",
+   "type": "exhibition",
+   "venue_name_fa": "بنیاد لاجوردی",
+   "venue_address": "خیابان کریمخان، خیابان نجات‌الهی‌(ویلا)،خیابان سپند‌شرقی، پلاک‌20، ساختمان 32",
+   "date_start_iso": "2026-10-09",
+   "date_end_iso": "2026-12-21",
+   "hours": "17 - 21",
+   "closed_days": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "رضا لواسانی"
+   ],
+   "about_fa": "نمایشگاه انفرادی رضا لواسانی در بنیاد لاجوردی.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21442",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "زیر نیم کاسه",
+   "type": "exhibition",
+   "venue_name_fa": "گالری دلگشا",
+   "venue_address": "خیابان انقلاب، خیابان دوازدهم فروردین، کوچه نوروز،پلاک 17",
+   "date_start_iso": "2026-10-30",
+   "date_end_iso": "2026-12-04",
+   "hours": "16 - 20",
+   "closed_days": [
+    "شنبه",
+    "یکشنبه",
+    "سه شنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "زهرا نوری‌زنوز"
+   ],
+   "about_fa": "نمایشگاه انفرادی زهرا نوری‌زنوز در گالری دلگشا.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21544",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "جان اشیا",
+   "type": "exhibition",
+   "venue_name_fa": "نگارخانه لاله",
+   "venue_address": "خیابان دکتر فاطمی، ضلع شمالی پارک لاله،روبروی پارکینگ طبقاتی",
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-12-06",
+   "hours": "10 - 18",
+   "closed_days": [],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [],
+   "about_fa": "نمایشگاه گروهی در نگارخانه لاله.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21584",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "خاطرم سرشار باد",
+   "type": "exhibition",
+   "venue_name_fa": "گالری ایرانشهر",
+   "venue_address": "آدرس جدید گالری: خیابان ویلا، کوچه ششم، پلاک ۱۵",
+   "date_start_iso": "2026-11-13",
+   "date_end_iso": "2026-12-13",
+   "hours": "9 - 21",
+   "closed_days": [],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "فرشید داوودی"
+   ],
+   "about_fa": "نمایشگاه انفرادی فرشید داوودی در گالری ایرانشهر.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21609",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "تغییراتی بیش‌از حد برای درکِ آدمی",
+   "type": "exhibition",
+   "venue_name_fa": "گالری شمیس",
+   "venue_address": "فرمانیه، بلوار اندرزگو، خیابان دانیالی، شماره ۸",
+   "date_start_iso": "2026-11-20",
+   "date_end_iso": "2026-12-04",
+   "hours": "16 - 21",
+   "closed_days": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [],
+   "about_fa": "نمایشگاه گروهی در گالری شمیس.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21614",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "خط و ربط",
+   "type": "exhibition",
+   "venue_name_fa": "گالری دنا",
+   "venue_address": "خیابان سپهبد قرنی، بعد از چهار راه طالقانی، کوچه سوسن، پلاک۴، زنگ۲",
+   "date_start_iso": "2026-11-20",
+   "date_end_iso": "2026-12-01",
+   "hours": "16 - 20",
+   "closed_days": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "یوریک کریم مسیحی"
+   ],
+   "about_fa": "نمایشگاه انفرادی یوریک کریم مسیحی در گالری دنا.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21616",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "ریگ جن",
+   "type": "exhibition",
+   "venue_name_fa": "گالری ۳۳",
+   "venue_address": "امیرآباد شمالی . خیابان گرد آفرید .پلاک 33",
+   "date_start_iso": "2026-11-20",
+   "date_end_iso": "2026-12-04",
+   "hours": "16 - 20",
+   "closed_days": [
+    "شنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "امین بینش‌پژوه"
+   ],
+   "about_fa": "نمایشگاه انفرادی امین بینش‌پژوه در گالری ۳۳.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21617",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "­­­­فَراموشْتَـــــــــــن‌‌",
+   "type": "exhibition",
+   "venue_name_fa": "گالری اِو",
+   "venue_address": "خیابان کریم خان زند. خیابان خردمند شمالی . کوچه اعرابی ۳ . پلاک ۵ . طبقه همکف و اول",
+   "date_start_iso": "2026-11-20",
+   "date_end_iso": "2026-12-04",
+   "hours": "14 - 19",
+   "closed_days": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "مریم حبیبی‌نیا"
+   ],
+   "about_fa": "نمایشگاه انفرادی مریم حبیبی‌نیا در گالری اِو.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21618",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "بینابینی",
+   "type": "exhibition",
+   "venue_name_fa": "گالری دوست",
+   "venue_address": "خیابان خرمشهر، خیابان عشقیار، خیابان چهارم، شماره ۴، گالری دوست",
+   "date_start_iso": "2026-11-20",
+   "date_end_iso": "2026-12-22",
+   "hours": "16 - 20",
+   "closed_days": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "محدثه باقری"
+   ],
+   "about_fa": "نمایشگاه انفرادی محدثه باقری در گالری دوست.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21619",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "لی‌لا",
+   "type": "exhibition",
+   "venue_name_fa": "گالری آتبین",
+   "venue_address": "خیابان ولی عصر قبل از چهارراه پارک وی کوچه خاکزاد پلاک ۴۲",
+   "date_start_iso": "2026-11-20",
+   "date_end_iso": "2026-12-01",
+   "hours": "16 - 21",
+   "closed_days": [],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "نسترن معصومی"
+   ],
+   "about_fa": "نمایشگاه انفرادی نسترن معصومی در گالری آتبین.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21622",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "خرید حضوری",
+   "type": "exhibition",
+   "venue_name_fa": "گالری بستان",
+   "venue_address": "تهران- خیابان مطهری- خیابان لارستان- نبش بیست و دو- پلاک ۷۱",
+   "date_start_iso": "2026-11-20",
+   "date_end_iso": "2026-12-01",
+   "hours": "16 - 20",
+   "closed_days": [
+    "دوشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "انسیه زرگر"
+   ],
+   "about_fa": "نمایشگاه انفرادی انسیه زرگر در گالری بستان.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21624",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "آستانه",
+   "type": "exhibition",
+   "venue_name_fa": "گالری یافته",
+   "venue_address": "تهران، دروس، خ یارمحمدی، بن بست طالقانی پ ۸",
+   "date_start_iso": "2026-11-20",
+   "date_end_iso": "2026-12-04",
+   "hours": "16 - 20",
+   "closed_days": [
+    "شنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "آبتین یاری"
+   ],
+   "about_fa": "نمایشگاه انفرادی آبتین یاری در گالری یافته.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21625",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "تاریخ، خواب یک خرگوش است",
+   "type": "exhibition",
+   "venue_name_fa": "گالری هما",
+   "venue_address": "خیابان کریم خان زند، خیابان سنایی، کوچه چهارم غربی، پلاک ۸، واحد یک",
+   "date_start_iso": "2026-11-20",
+   "date_end_iso": "2026-11-30",
+   "hours": "11 - 19",
+   "closed_days": [],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "قاسم لطفی"
+   ],
+   "about_fa": "نمایشگاه انفرادی قاسم لطفی در گالری هما.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21627",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "مازاد",
+   "type": "exhibition",
+   "venue_name_fa": "گالری اُ",
+   "venue_address": "خیابان سنایی، خیابان شاهین (خدری)، پلاک ۱۸، طبقه ی اول",
+   "date_start_iso": "2026-11-20",
+   "date_end_iso": "2026-12-01",
+   "hours": "12 - 20",
+   "closed_days": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "ملیکا رضازاده"
+   ],
+   "about_fa": "نمایشگاه انفرادی ملیکا رضازاده در گالری اُ.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21628",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "سکوتِ نیزارهای زمزمه‌گر",
+   "type": "exhibition",
+   "venue_name_fa": "پروژه‌های ۰۰۹۸۲۱",
+   "venue_address": "خیابان کریمخان زند، خیابان خردمند، کوچه ۱۸، پلاک ۲۵",
+   "date_start_iso": "2026-11-20",
+   "date_end_iso": "2026-12-01",
+   "hours": "16 - 20",
+   "closed_days": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "پریناز گودرزیان"
+   ],
+   "about_fa": "نمایشگاه انفرادی پریناز گودرزیان در پروژه‌های ۰۰۹۸۲۱.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21631",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "پرتونامه",
+   "type": "exhibition",
+   "venue_name_fa": "زیرزمین دستان",
+   "venue_address": "خیابان فرشته، خیابان بیدار، پلاک 6",
+   "date_start_iso": "2026-11-20",
+   "date_end_iso": "2026-12-11",
+   "hours": "11 - 19",
+   "closed_days": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "کیارش علیمی"
+   ],
+   "about_fa": "نمایشگاه انفرادی کیارش علیمی در زیرزمین دستان.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21632",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "یادزُدایی از نَرینگی: واریاسون دوم",
+   "type": "exhibition",
+   "venue_name_fa": "گالری بینا",
+   "venue_address": "تهران، خیابان کریمخان زند، خیابان آبان جنوبی (عضدی)، کوچه اردشیر ارشد، پلاک هفت، واحد پنج",
+   "date_start_iso": "2026-11-20",
+   "date_end_iso": "2026-12-04",
+   "hours": "16 - 20",
+   "closed_days": [
+    "شنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "افشین چیذرى"
+   ],
+   "about_fa": "نمایشگاه انفرادی افشین چیذرى در گالری بینا.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21633",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "اضطراب",
+   "type": "exhibition",
+   "venue_name_fa": "گالری اعتماد ۱",
+   "venue_address": "میدان هفت تیر، مفتح جنوبى، بن بست شیرودى پلاک ۲۵",
+   "date_start_iso": "2026-11-20",
+   "date_end_iso": "2026-12-15",
+   "hours": "12 - 20",
+   "closed_days": [
+    "دوشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [],
+   "about_fa": "نمایشگاه گروهی در گالری اعتماد ۱.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21636",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "باد",
+   "type": "exhibition",
+   "venue_name_fa": "مدار موازی",
+   "venue_address": "ونک، خیابان سئول، پلاک ۴۰",
+   "date_start_iso": "2026-11-20",
+   "date_end_iso": "2026-12-18",
+   "hours": "11 - 19",
+   "closed_days": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "سپیده زمانی"
+   ],
+   "about_fa": "نمایشگاه انفرادی سپیده زمانی در مدار موازی.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21637",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "اِلتهاب",
+   "type": "exhibition",
+   "venue_name_fa": "گالری نگاه",
+   "venue_address": "خیابان مطهری، خیابان جم (فجر)،خیابان غفاری،شماره 64",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-13",
+   "hours": "11 - 19",
+   "closed_days": [
+    "دوشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "سیدرضا حسینی"
+   ],
+   "about_fa": "نمایشگاه انفرادی سیدرضا حسینی در گالری نگاه.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21639",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "خیال ناتمام",
+   "type": "exhibition",
+   "venue_name_fa": "گالری شکوه",
+   "venue_address": "فرمانیه.بلوار شهید اندرزگو.خیابان سلیمی شمالی.کوچه امیر نوری.پلاک 19",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-07",
+   "hours": "16 - 19",
+   "closed_days": [
+    "پنجشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [],
+   "about_fa": "نمایشگاه انفرادی در گالری شکوه.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21640",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "سکوت فیگوراتیو",
+   "type": "exhibition",
+   "venue_name_fa": "گالری کارشیو",
+   "venue_address": "تهران، خیابان کریمخان، زیر پل کریمخان، خیابان سنایی، میدان سنایی، کوچه دوازدهم، پلاک ۱۳",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-07",
+   "hours": "16 - 20",
+   "closed_days": [
+    "شنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "منوچهر معتبر"
+   ],
+   "about_fa": "نمایشگاه انفرادی منوچهر معتبر در گالری کارشیو.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21641",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "سی‌سرا",
+   "type": "exhibition",
+   "venue_name_fa": "گالری آرت سنتر",
+   "venue_address": "بلوار اندرزگو، سلیمی شمالی، پلاک ۱۴۵، باغ انجمن خوشنویسان",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-15",
+   "hours": "11 - 21",
+   "closed_days": [],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "صادق ادهم"
+   ],
+   "about_fa": "نمایشگاه انفرادی صادق ادهم در گالری آرت سنتر.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21642",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "سفید برفی",
+   "type": "exhibition",
+   "venue_name_fa": "گالری شیرین",
+   "venue_address": "خیابان کریمخان‌زند، خیابان سنایی، کوچه‌ی سیزدهم، پلاک ۵",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-06",
+   "hours": "11 - 19",
+   "closed_days": [
+    "دوشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "فاتک موسوی"
+   ],
+   "about_fa": "نمایشگاه انفرادی فاتک موسوی در گالری شیرین.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21643",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "و انسان در رنج زاده شد",
+   "type": "exhibition",
+   "venue_name_fa": "گالری شیرین II",
+   "venue_address": "خیابان کریمخان زند، خیابان سنایی، کوچه ی سیزدهم، پلاک5",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-06",
+   "hours": "11 - 19",
+   "closed_days": [
+    "دوشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "کیومرث کیاست"
+   ],
+   "about_fa": "نمایشگاه انفرادی کیومرث کیاست در گالری شیرین II.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21644",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "محدوده",
+   "type": "exhibition",
+   "venue_name_fa": "گالری والی",
+   "venue_address": "میدان ونک، خیابان شهید خدامی، پلاک 72",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-08",
+   "hours": "12 - 20",
+   "closed_days": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "شیلا کلامیان"
+   ],
+   "about_fa": "نمایشگاه انفرادی شیلا کلامیان در گالری والی.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21645",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "میراث مستظرفه",
+   "type": "exhibition",
+   "venue_name_fa": "گالری کاما",
+   "venue_address": "جردن ،خیابان دیدار شمالی  کوچه کیش شرقی پلاک ۲۰ ،طبقه اول",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-07",
+   "hours": "16 - 20",
+   "closed_days": [
+    "شنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [],
+   "about_fa": "نمایشگاه گروهی در گالری کاما.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21648",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "تهران۱۳۶۹/۱۳۸۸",
+   "type": "exhibition",
+   "venue_name_fa": "پروژه‌های بیرون از دستان: کانون دید",
+   "venue_address": "فرشته، خیابان بیدار، خیابان مریم غربی، بعد از کوچه راز",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-18",
+   "hours": "11 - 19",
+   "closed_days": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "البرز کاظمی"
+   ],
+   "about_fa": "نمایشگاه انفرادی البرز کاظمی در پروژه‌های بیرون از دستان: کانون دید.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21650",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "چیزهای کوچک",
+   "type": "exhibition",
+   "venue_name_fa": "گالری میرانا",
+   "venue_address": "جردن خیابان دریابندری (ارمغان غربی)، پلاک ۱۳",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-02",
+   "hours": "15 - 19",
+   "closed_days": [
+    "شنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [],
+   "about_fa": "نمایشگاه انفرادی در گالری میرانا.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21651",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "آفتابگردان مقدس است",
+   "type": "exhibition",
+   "venue_name_fa": "گالری عصر",
+   "venue_address": "میرزای شیرازی شمالی، خیابان دلاویز، پلاک ۱۸",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-07",
+   "hours": "16 - 20",
+   "closed_days": [
+    "شنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "مه‌ناز حسن‌پور"
+   ],
+   "about_fa": "نمایشگاه انفرادی مه‌ناز حسن‌پور در گالری عصر.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21652",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "احضار قندریز",
+   "type": "exhibition",
+   "venue_name_fa": "2+ فرشته (سام سنتر)",
+   "venue_address": "تهران، الهیه، خیابان فرشته، پلاک ۱۰۶، مرکز تجاری سام سنتر، طبقه ۱-",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-11",
+   "hours": "11 - 19",
+   "closed_days": [],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "منصور قندریز"
+   ],
+   "about_fa": "نمایشگاه انفرادی منصور قندریز در 2+ فرشته (سام سنتر).",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21654",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "بودن یا نبودن",
+   "type": "exhibition",
+   "venue_name_fa": "گالری بازدید",
+   "venue_address": "فرشته، خیابان آقابزرگی، ساختمان شیرین، پلاک 21، طبقه 6 واحد 603",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-11",
+   "hours": "16 - 20",
+   "closed_days": [
+    "شنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [],
+   "about_fa": "نمایشگاه گروهی در گالری بازدید.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21655",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "بازمانده",
+   "type": "exhibition",
+   "venue_name_fa": "گالری امکان",
+   "venue_address": "خیابان مطهری، خیابان فجر (جم)، خیابان غفاری، پلاک ۵۱، طبقه اول",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-11",
+   "hours": "17 - 21",
+   "closed_days": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "محسن شاهمردی"
+   ],
+   "about_fa": "نمایشگاه انفرادی محسن شاهمردی در گالری امکان.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21656",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "بودن/یا/نبودن",
+   "type": "exhibition",
+   "venue_name_fa": "تالار این/جا",
+   "venue_address": "تهران،خیابان انقلاب، مابین چهارراه کالج و میدان فردوسی، پلاک ۸۵۴، طبقه اول/ بالای حیاط",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-11",
+   "hours": "14 - 20",
+   "closed_days": [
+    "شنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [],
+   "about_fa": "نمایشگاه گروهی در تالار این/جا.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21658",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "جستجوی شماره ۱: تداعی",
+   "type": "exhibition",
+   "venue_name_fa": "گالری دیدار-بازار",
+   "venue_address": "میدان هفت‌تیر٬ خیابان مفتح جنوبی٬ قبل از طالقانی٬ کوچهٔ مبینی٬ شمارهٔ۱۰",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-04",
+   "hours": "16 - 20",
+   "closed_days": [
+    "پنجشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "انسیه جعفری"
+   ],
+   "about_fa": "نمایشگاه انفرادی انسیه جعفری در گالری دیدار-بازار.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21659",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "به آنچه ثبت نمی‌شود بیشتر باور دارم",
+   "type": "exhibition",
+   "venue_name_fa": "گالری دیدار",
+   "venue_address": "خیابان مفتح جنوبی، کوچه ی مبینی، پلاک 10",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-04",
+   "hours": "16 - 20",
+   "closed_days": [
+    "پنجشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "فرینو اطلسی"
+   ],
+   "about_fa": "نمایشگاه انفرادی فرینو اطلسی در گالری دیدار.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21660",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "آنامورف",
+   "type": "exhibition",
+   "venue_name_fa": "گالری ثالث",
+   "venue_address": "کریم خان زند بین ایرانشهر و ماهشهر شماره١٤٨",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-08",
+   "hours": "10 - 21",
+   "closed_days": [],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    " نفس   میردامادی"
+   ],
+   "about_fa": "نمایشگاه انفرادی  نفس   میردامادی در گالری ثالث.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21661",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "دومین سالانه آثار هنرمندان هنر فردا",
+   "type": "exhibition",
+   "venue_name_fa": "گالری بی",
+   "venue_address": "آجودانیه، خیابان سباری، نبش کوچه توکلی شرقی، پلاک 26، ساختمان آگرا، بال غربی، طبقه B، گالری بی",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-11",
+   "hours": "12 - 20",
+   "closed_days": [],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [],
+   "about_fa": "نمایشگاه انفرادی در گالری بی.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21663",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "نمایش سالانه نقاشی و مجسمه",
+   "type": "exhibition",
+   "venue_name_fa": "گالری نقش نگار",
+   "venue_address": "سعادت اباد. چهارراه قیصر امین پور(میدان شهرداری). بلوار جوریکی(بلوار شهرداری شمالی) خ سپیدار. پ ۱۰.",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-08",
+   "hours": "17 - 20",
+   "closed_days": [],
+   "disciplines": [
+    "sculpture",
+    "painting"
+   ],
+   "domain_hint": "visual_art",
+   "participants": [],
+   "about_fa": "نمایشگاه گروهی در گالری نقش نگار.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21665",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  },
+  {
+   "title_fa": "دهان بسته",
+   "type": "exhibition",
+   "venue_name_fa": "گالری باوان",
+   "venue_address": "خیابان مطهری، خیابان لارستان، خیابان عبده، پلاک ۷",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-14",
+   "hours": "12 - 20",
+   "closed_days": [
+    "شنبه",
+    "یکشنبه"
+   ],
+   "disciplines": [],
+   "domain_hint": "visual_art",
+   "participants": [
+    "احمد مرشد‌لو"
+   ],
+   "about_fa": "نمایشگاه انفرادی احمد مرشد‌لو در گالری باوان.",
+   "source_url": "https://www.galleryinfo.ir/Event/fa/21666",
+   "source_tier": 2,
+   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+  }
+ ]
+}

@@ -1,0 +1,620 @@
+<title>کیس استادی پاگرد</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="کیس استادی پاگرد: راهنمای هفتگی رویدادهای هنر و دیزاین تهران، از پژوهش و داده تا هویت و اپ">
+<style>
+@font-face { font-family: "Estedad"; font-weight: 100 900; font-display: swap; src: url(data:font/woff2;base64,__FONT_AR__) format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC; }
+@font-face { font-family: "Estedad"; font-weight: 100 900; font-display: swap; src: url(data:font/woff2;base64,__FONT_LA__) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+/* Layout: one long scroll, a blue hero in the brand's splash colours, then calm iOS-grouped sections that each hold one interaction. */
+:root {
+  --bg: #F2F2F7; --card: #FFFFFF; --fill: rgba(118,118,128,0.12); --label: #0B0B0F; --label-2: rgba(60,60,67,0.7); --sep: rgba(60,60,67,0.18);
+  --tint: #3452FF; --tint-soft: rgba(52,82,255,0.1); --on-tint: #FFFFFF; --coral: #FF6A4D; --warn: #B84E00; --warn-soft: rgba(255,149,0,0.15);
+  --ok: #1B7F3A; --ok-soft: rgba(52,199,89,0.16); --bar: rgba(249,249,251,0.86); --shadow: 0 1px 2px rgba(10,20,60,0.04), 0 10px 30px rgba(10,20,60,0.08);
+  --font: "Estedad", -apple-system, "SF Pro Text", system-ui, sans-serif;
+  --r-group: 22px; --r-card: 28px; --spring: cubic-bezier(.34, 1.4, .5, 1); --ease: cubic-bezier(.2, .8, .2, 1);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #000000; --card: #1C1C1E; --fill: rgba(118,118,128,0.24); --label: #FFFFFF; --label-2: rgba(235,235,245,0.68); --sep: rgba(84,84,88,0.6);
+  --tint: #7088FF; --tint-soft: rgba(112,136,255,0.18); --on-tint: #000000; --coral: #FF7E66; --warn: #FFB340; --warn-soft: rgba(255,159,10,0.18);
+  --ok: #4CD964; --ok-soft: rgba(76,217,100,0.18); --bar: rgba(22,22,24,0.86); --shadow: none; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #000000; --card: #1C1C1E; --fill: rgba(118,118,128,0.24); --label: #FFFFFF; --label-2: rgba(235,235,245,0.68); --sep: rgba(84,84,88,0.6);
+  --tint: #7088FF; --tint-soft: rgba(112,136,255,0.18); --on-tint: #000000; --coral: #FF7E66; --warn: #FFB340; --warn-soft: rgba(255,159,10,0.18);
+  --ok: #4CD964; --ok-soft: rgba(76,217,100,0.18); --bar: rgba(22,22,24,0.86); --shadow: none; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { margin: 0; background: var(--bg); color: var(--label); font: 400 17px/1.8 var(--font); -webkit-font-smoothing: antialiased;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--bar); }
+a { color: var(--tint); text-decoration: none; font-weight: 600; }
+a:hover { text-decoration: underline; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--tint); outline-offset: 3px; border-radius: 8px; }
+h1, h2, h3, p { margin: 0; text-wrap: balance; }
+.wrap { max-width: 1040px; margin: 0 auto; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; direction: ltr; unicode-bidi: embed; }
+
+/* top bar */
+.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 31; margin-inline: calc(-1 * max(16px, env(safe-area-inset-left, 0px))); padding: 8px max(16px, env(safe-area-inset-left, 0px));
+  background: var(--bar); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); border-bottom: 0.5px solid var(--sep); }
+.top-in { max-width: 1040px; margin: 0 auto; display: flex; align-items: center; gap: 10px; }
+.top nav { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; flex: 1; min-width: 0; }
+.top nav a { flex: none; padding: 6px 12px; border-radius: 999px; font-size: 14px; font-weight: 600; color: var(--label-2); white-space: nowrap; }
+.top nav a.on { background: var(--tint-soft); color: var(--tint); text-decoration: none; }
+.theme { width: 36px; height: 36px; flex: none; border-radius: 50%; border: 0; background: var(--fill); color: var(--tint); display: grid; place-items: center; }
+.theme svg { width: 20px; height: 20px; }
+
+/* hero */
+.hero { margin-inline: calc(-1 * max(16px, env(safe-area-inset-left, 0px))); padding: 56px max(16px, env(safe-area-inset-left, 0px)) 0;
+  background: radial-gradient(120% 90% at 50% 20%, #4C68FF 0%, #3452FF 55%, #2336D9 100%); color: #fff; overflow: hidden; }
+.hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 32px; align-items: end; }
+.hero-text { padding-bottom: 56px; }
+.eyebrow { font-size: 14px; font-weight: 600; letter-spacing: 0; color: rgba(255,255,255,.86); }
+.hero h1 { font-size: clamp(40px, 7vw, 76px); font-weight: 800; line-height: 1.15; margin-top: 8px; }
+.hero .lead { font-size: 20px; line-height: 1.7; margin-top: 18px; max-width: 30em; color: rgba(255,255,255,.92); }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 28px; margin-top: 28px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.3); }
+.facts dt { font-size: 13px; color: rgba(255,255,255,.8); }
+.facts dd { margin: 0; font-size: 16px; font-weight: 600; line-height: 1.6; }
+.hero-art { align-self: stretch; display: grid; place-items: center; padding: 24px 0 8px; min-height: 280px; }
+.hero-art svg { width: min(100%, 360px); overflow: visible; cursor: pointer; }
+.hero-art .hint { position: absolute; }
+.hero-note { font-size: 13px; color: rgba(255,255,255,.85); text-align: center; margin-top: 10px; }
+.hd { fill: #fff; } .hd.cor { fill: #FF6A4D; stroke: #fff; stroke-width: 1.6; }
+.dots.run .d1 { animation: pop .5s var(--spring) both; transform-origin: 233.7px 48.6px; }
+.dots.run .d2 { animation: hop1 .6s var(--spring) .35s both; transform-origin: 220.2px 34.2px; }
+.dots.run .d3 { animation: hop2 .75s var(--spring) .75s both; transform-origin: 206.7px 19.8px; }
+.dots.run .ring { animation: ring .9s var(--ease) 1.25s both; }
+.dots.run .word { animation: wordin .7s var(--ease) 1.45s both; }
+.ring { fill: none; stroke: #fff; stroke-width: 1.4; opacity: 0; transform-box: fill-box; transform-origin: center; }
+@keyframes pop { from { transform: scale(0); } to { transform: scale(1); } }
+@keyframes hop1 { 0% { transform: translate(13.5px, 14.4px) scale(.5); opacity: 0; } 35% { transform: translate(8px, -6px) scale(1.12); opacity: 1; } 70% { transform: translate(0, 2px) scale(.94); } 100% { transform: none; opacity: 1; } }
+@keyframes hop2 { 0% { transform: translate(13.5px, 14.4px) scale(.4); opacity: 0; } 30% { transform: translate(9px, -12px) scale(1.2); opacity: 1; } 62% { transform: translate(0, 4px) scale(.88, 1.1); } 78% { transform: translate(0, -2px) scale(1.06, .94); } 100% { transform: none; opacity: 1; } }
+@keyframes ring { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(5); opacity: 0; } }
+@keyframes wordin { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+/* sections */
+section.sec { padding: 72px 0 8px; }
+.kicker { font-size: 14px; font-weight: 700; color: var(--tint); }
+h2 { font-size: clamp(28px, 4.4vw, 44px); font-weight: 800; line-height: 1.3; margin-top: 6px; }
+.sec-lead { font-size: 18px; color: var(--label-2); margin-top: 12px; max-width: 38em; }
+.group { background: var(--card); border-radius: var(--r-group); box-shadow: var(--shadow); padding: 20px; margin-top: 28px; }
+.group h3 { font-size: 20px; font-weight: 800; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; }
+.chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { border: 0; border-radius: 999px; padding: 8px 16px; background: var(--fill); font-size: 15px; font-weight: 600; color: var(--label); transition: background .25s var(--spring), transform .25s var(--spring); }
+.chip[aria-pressed="true"], .chip.on { background: var(--tint); color: var(--on-tint); }
+.chip:active { transform: scale(.95); }
+.tag { display: inline-flex; font-size: 12px; font-weight: 600; padding: 2px 10px; border-radius: 999px; background: var(--fill); color: var(--label-2); }
+.tag.warn { background: var(--warn-soft); color: var(--warn); } .tag.ok { background: var(--ok-soft); color: var(--ok); } .tag.soft { background: var(--tint-soft); color: var(--tint); }
+.note { font-size: 14px; color: var(--label-2); line-height: 1.7; }
+.cap { font-size: 13px; color: var(--label-2); }
+
+/* 1 sources */
+.src-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 20px; align-items: start; margin-top: 18px; }
+.src-list { display: grid; gap: 8px; }
+.bar-row { display: grid; grid-template-columns: 112px 1fr 44px; align-items: center; gap: 10px; font-size: 14px; }
+.bar-row .bar { height: 12px; border-radius: 99px; background: var(--fill); overflow: hidden; }
+.bar-row .bar i { display: block; height: 100%; width: 0; border-radius: 99px; background: var(--tint); transition: width .7s var(--ease); }
+.bar-row .n { text-align: left; font-weight: 700; font-variant-numeric: tabular-nums; }
+.bar-row.off { opacity: .45; }
+.mini-list { background: var(--bg); border-radius: 18px; padding: 8px 14px; display: grid; gap: 0; min-height: 188px; }
+.mini-item { display: flex; gap: 10px; align-items: center; padding: 9px 0; border-top: .5px solid var(--sep); font-size: 14px; animation: slide .45s var(--ease) both; }
+.mini-item:first-child { border-top: 0; }
+.mini-item b { font-weight: 700; } .mini-item small { color: var(--label-2); display: block; font-size: 12px; }
+.mini-ico { width: 34px; height: 34px; border-radius: 10px; background: var(--tint-soft); flex: none; }
+@keyframes slide { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* 2 freshness */
+.dots99 { display: grid; grid-template-columns: repeat(auto-fill, minmax(18px, 1fr)); gap: 6px; max-width: 440px; margin-top: 18px; }
+.dots99 i { aspect-ratio: 1; border-radius: 50%; background: var(--fill); transition: background .6s ease, transform .6s var(--spring); }
+.dots99 i.live { background: var(--coral); }
+.dots99.stale i:not(.live) { transform: scale(.55); }
+.big-num { font-size: 56px; font-weight: 800; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.disc { display: grid; gap: 10px; }
+.disc-card { text-align: start; width: 100%; border: 0; background: var(--bg); border-radius: 18px; padding: 16px 18px; display: grid; gap: 4px; }
+.disc-card[aria-expanded="true"] { background: var(--tint-soft); }
+.disc-card .t { font-weight: 800; font-size: 18px; } .disc-card .d { display: none; color: var(--label-2); font-size: 15px; }
+.disc-card[aria-expanded="true"] .d { display: block; }
+
+/* 3 decisions */
+.dec { border-top: .5px solid var(--sep); }
+.dec:first-child { border-top: 0; }
+.dec button { width: 100%; border: 0; background: transparent; text-align: start; padding: 14px 0; display: flex; gap: 12px; align-items: center; justify-content: space-between; font-weight: 700; font-size: 17px; }
+.dec .why { display: none; padding: 0 0 16px; color: var(--label-2); font-size: 16px; }
+.dec.open .why { display: block; } .dec.open button .chev { transform: rotate(90deg); } .chev { transition: transform .3s var(--spring); flex: none; color: var(--label-2); }
+
+/* 4 brand */
+.brand-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: stretch; }
+.stair { background: linear-gradient(135deg, #3452FF, #2336D9); border-radius: var(--r-card); min-height: 300px; display: grid; place-items: center; position: relative; overflow: hidden; }
+.stair svg { width: min(78%, 330px); overflow: visible; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-top: 12px; }
+.sw { border: 0; text-align: start; border-radius: 18px; padding: 0; overflow: hidden; background: var(--card); box-shadow: var(--shadow); }
+.sw .c { height: 64px; } .sw .m { padding: 8px 12px 10px; font-size: 13px; line-height: 1.5; } .sw .m b { display: block; font-size: 14px; }
+.type-demo { margin-top: 14px; display: grid; gap: 6px; }
+.type-demo > div { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; border-top: .5px solid var(--sep); padding-top: 6px; }
+.type-demo small { color: var(--label-2); font-size: 12px; flex: none; }
+
+/* 5 product / phone */
+.prod { display: grid; grid-template-columns: 320px 1fr; gap: 36px; align-items: center; margin-top: 28px; }
+.phone { width: 320px; max-width: 100%; aspect-ratio: 390 / 845; border-radius: 46px; border: 9px solid #15172B; background: #15172B; box-shadow: 0 30px 60px rgba(10,20,60,.22); position: relative; overflow: hidden; justify-self: center; }
+.phone img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.03); transition: opacity .45s ease, transform .6s var(--ease); border-radius: 36px; }
+.phone img.on { opacity: 1; transform: none; }
+.phone::after { content: ""; position: absolute; top: 8px; left: 50%; width: 86px; height: 22px; margin-left: -43px; border-radius: 12px; background: #15172B; }
+.shots-nav { display: grid; gap: 8px; }
+.shot-btn { border: 0; background: var(--card); border-radius: 18px; padding: 14px 16px; text-align: start; box-shadow: var(--shadow); display: grid; gap: 2px; border: 2px solid transparent; }
+.shot-btn[aria-pressed="true"] { border-color: var(--tint); }
+.shot-btn b { font-size: 17px; } .shot-btn span { font-size: 14px; color: var(--label-2); line-height: 1.6; }
+
+/* 6 confidence */
+.calc { display: grid; grid-template-columns: 1.2fr .8fr; gap: 24px; margin-top: 18px; align-items: start; }
+.field { display: grid; gap: 8px; padding: 12px 0; border-top: .5px solid var(--sep); }
+.field:first-child { border-top: 0; padding-top: 0; }
+.field label, .field .l { font-weight: 700; font-size: 16px; }
+.seg { display: flex; background: var(--fill); border-radius: 999px; padding: 2px; gap: 2px; width: fit-content; max-width: 100%; }
+.seg button { border: 0; background: transparent; border-radius: 999px; padding: 6px 16px; font-size: 14px; font-weight: 600; color: var(--label-2); }
+.seg button[aria-pressed="true"] { background: var(--card); color: var(--label); box-shadow: 0 3px 8px rgba(0,0,0,.12); }
+.sw-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.switch { width: 51px; height: 31px; border-radius: 999px; background: var(--fill); border: 0; position: relative; padding: 0; flex: none; transition: background .25s ease; }
+.switch i { position: absolute; top: 2px; inset-inline-start: 2px; width: 27px; height: 27px; border-radius: 50%; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.2); transition: inset-inline-start .35s var(--spring); }
+.switch[aria-checked="true"] { background: #34C759; } .switch[aria-checked="true"] i { inset-inline-start: 22px; }
+.meter { display: grid; gap: 14px; position: sticky; top: 84px; background: var(--bg); border-radius: var(--r-card); padding: 20px; }
+.gauge { height: 18px; border-radius: 99px; background: var(--fill); position: relative; overflow: hidden; }
+.gauge i { position: absolute; inset-block: 0; inset-inline-start: 0; border-radius: 99px; background: var(--warn); transition: width .5s var(--ease), background .3s ease; }
+.gauge.good i { background: #34C759; }
+.gauge b { position: absolute; inset-block: -3px; width: 2px; background: var(--label); inset-inline-start: 80%; }
+.state { font-size: 22px; font-weight: 800; }
+.breakdown { display: grid; gap: 4px; font-size: 14px; color: var(--label-2); font-variant-numeric: tabular-nums; }
+.breakdown div { display: flex; justify-content: space-between; gap: 10px; }
+.preset-row { margin-top: 14px; }
+
+/* pipeline */
+.pipe { display: flex; gap: 8px; overflow-x: auto; padding: 4px 0 8px; scrollbar-width: none; }
+.pipe button { flex: none; border: 0; background: var(--bg); border-radius: 18px; padding: 12px 16px; min-width: 130px; text-align: start; border: 2px solid transparent; }
+.pipe button b { display: block; font-size: 15px; } .pipe button span { font-size: 12px; color: var(--label-2); }
+.pipe button[aria-pressed="true"] { border-color: var(--tint); background: var(--tint-soft); }
+.pipe-detail { margin-top: 10px; background: var(--bg); border-radius: 18px; padding: 14px 18px; min-height: 96px; font-size: 16px; }
+.pipe-detail code { background: var(--fill); border-radius: 8px; padding: 1px 8px; font-size: 13px; }
+
+/* 7 experiences */
+.week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; margin-top: 18px; }
+.day { border: 0; background: var(--bg); border-radius: 16px; padding: 10px 4px 12px; display: grid; gap: 6px; justify-items: center; font-size: 12px; color: var(--label-2); border: 2px solid transparent; }
+.day b { font-size: 20px; color: var(--label); font-variant-numeric: tabular-nums; }
+.day .stack { display: flex; flex-direction: column-reverse; width: 100%; max-width: 40px; gap: 2px; min-height: 70px; justify-content: flex-start; }
+.day .stack i { display: block; width: 100%; border-radius: 6px; background: var(--tint); }
+.day .stack i.n { background: var(--coral); } .day .stack i.r { background: #34C759; }
+.day[aria-pressed="true"] { border-color: var(--tint); }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 12px; font-size: 13px; color: var(--label-2); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-inline-end: 6px; }
+.day-list { margin-top: 14px; display: grid; gap: 6px; }
+.day-list > div { background: var(--bg); border-radius: 14px; padding: 8px 14px; font-size: 15px; display: flex; justify-content: space-between; gap: 12px; }
+.timeline { display: grid; gap: 0; margin-top: 18px; }
+.step { display: grid; grid-template-columns: 40px 1fr; gap: 14px; padding-bottom: 18px; position: relative; }
+.step::before { content: ""; position: absolute; inset-inline-start: 19px; top: 38px; bottom: 0; width: 2px; background: var(--sep); }
+.step:last-child::before { display: none; }
+.step .n { width: 40px; height: 40px; border-radius: 50%; background: var(--tint-soft); color: var(--tint); display: grid; place-items: center; font-weight: 800; }
+.step b { font-size: 17px; } .step p { color: var(--label-2); font-size: 15px; }
+
+/* 8 system */
+.sys { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.demo { background: var(--bg); border-radius: 20px; padding: 18px; display: grid; gap: 14px; justify-items: start; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 26px; border-radius: 999px; border: 0; font-weight: 700; font-size: 17px; background: var(--fill); color: var(--tint); transition: transform .35s var(--spring); }
+.btn:active { transform: scale(.95); } .btn.p { background: var(--tint); color: var(--on-tint); } .btn.t { background: var(--tint-soft); } .btn.s { min-height: 36px; padding: 0 16px; font-size: 14px; font-weight: 600; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 10px; width: 100%; }
+.tile { aspect-ratio: 1; border-radius: 16px; display: grid; place-items: center; background: linear-gradient(135deg, hsl(var(--h) 90% 93%), hsl(calc(var(--h) + 28) 85% 86%)); color: hsl(var(--h) 55% 36%); }
+.tile svg { width: 56%; height: 56%; }
+[data-theme="dark"] .tile { background: linear-gradient(135deg, hsl(var(--h) 38% 22%), hsl(calc(var(--h) + 28) 34% 28%)); color: hsl(var(--h) 80% 78%); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tile { background: linear-gradient(135deg, hsl(var(--h) 38% 22%), hsl(calc(var(--h) + 28) 34% 28%)); color: hsl(var(--h) 80% 78%); } }
+.hue { width: 100%; }
+
+/* numbers */
+.nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 14px; margin-top: 28px; }
+.num { background: var(--card); border-radius: var(--r-group); box-shadow: var(--shadow); padding: 18px 20px; }
+.num b { display: block; font-size: 44px; line-height: 1.2; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--tint); }
+.num span { font-size: 15px; color: var(--label-2); line-height: 1.6; display: block; }
+
+.learn { display: grid; gap: 16px; }
+.quote { font-size: clamp(22px, 3.2vw, 30px); font-weight: 800; line-height: 1.6; }
+.next li { margin-bottom: 8px; }
+footer { padding: 72px 0 96px; color: var(--label-2); font-size: 14px; }
+
+@media (max-width: 760px) {
+  .hero .wrap, .src-grid, .brand-grid, .prod, .calc, .sys { grid-template-columns: 1fr; }
+  .meter { position: static; } .prod .phone { order: -1; } .hero-art { min-height: 200px; }
+  .facts { grid-template-columns: 1fr; }
+  .bar-row { grid-template-columns: 92px 1fr 40px; }
+  .week { gap: 4px; } .day { padding: 8px 2px 10px; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+</style>
+
+<div class="top"><div class="top-in">
+  <nav id="nav" aria-label="بخش‌ها">
+    <a href="#problem">مسئله</a><a href="#research">پژوهش</a><a href="#decisions">تصمیم‌ها</a><a href="#brand">برند</a><a href="#product">محصول</a><a href="#data">داده‌ی صادق</a><a href="#experiences">تجربه جدید</a><a href="#system">سیستم طراحی</a><a href="#numbers">اعداد</a>
+  </nav>
+  <button class="theme" id="themeBtn" aria-label="تغییر تم روشن و تیره"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></button>
+</div></div>
+
+<header class="hero"><div class="wrap">
+  <div class="hero-text">
+    <p class="eyebrow">کیس استادی · طراحی محصول، داده و هویت</p>
+    <h1>پاگرد: راهنمای هفتگی هنر و دیزاین تهران</h1>
+    <p class="lead">اپی برای کسی که می‌خواهد بداند این هفته در تهران کجا برود. بدون ثبت رویداد و بلیت‌فروشی، فقط اطلاعات راستین، با منبع و با حالت «تأییدنشده» وقتی چیزی را نمی‌دانیم.</p>
+    <dl class="facts">
+      <div><dt>نقش</dt><dd>طراح محصول و سرپرست پروژه؛ Claude به‌عنوان تیم پژوهش، داده و توسعه</dd></div>
+      <div><dt>زمان</dt><dd>۱۰ روز، ۲ تا ۱۱ آبان ۱۴۰۵</dd></div>
+      <div><dt>خروجی</dt><dd>پژوهش، خط لوله‌ی داده، هویت بصری، سیستم طراحی، وب‌اپ نصب‌شدنی روی آیفون</dd></div>
+      <div><dt>ابزار</dt><dd>Claude، پایتون، HTML و CSS و جاوااسکریپت ساده، Claude in Chrome</dd></div>
+    </dl>
+  </div>
+  <div class="hero-art">
+    <svg id="heroSvg" viewBox="-8 -103.2 258.8 163.2" role="img" aria-label="لوگوی پاگرد؛ برای پخش دوباره‌ی انیمیشن بزنید">
+      <g class="dots run" id="heroDots">__WORD_PATH__
+        <circle class="ring" cx="206.7" cy="19.8" r="9"/>
+        <circle class="hd d1" cx="233.7" cy="48.6" r="9"/><circle class="hd d2" cx="220.2" cy="34.2" r="9"/><circle class="hd cor d3" cx="206.7" cy="19.8" r="9"/>
+      </g>
+    </svg>
+    <p class="hero-note">سه نقطه‌ی «پ» پله‌اند. بزنید تا دوباره بالا بروند.</p>
+  </div>
+</div></header>
+
+<main class="wrap">
+
+<section class="sec" id="problem">
+  <p class="kicker">۱ · مسئله</p>
+  <h2>رویدادها هستند، ولی جایی که بشود یک‌جا دید نیست</h2>
+  <p class="sec-lead">برای این‌که بدانی این هفته کجا بروی، باید ده‌ها پیج اینستاگرام، کانال تلگرام و فهرست خبری را بگردی. گالری اینفو آرشیو خوبی از نمایشگاه‌ها دارد، ولی رشته‌ی طراحی، تئاتر، تجربه و اپ موبایل ندارد.</p>
+  <div class="group">
+    <h3>منبع‌های واقعی این هفته</h3>
+    <p class="note">هر منبع را روشن و خاموش کن تا ببینی پاگرد از هر کدام چند رویداد خوانده. عددها از داده‌ی واقعی اپ است.</p>
+    <div class="src-grid">
+      <div class="src-list" id="srcList"></div>
+      <div class="mini-list" id="miniList" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="research">
+  <p class="kicker">۲ · پژوهش</p>
+  <h2>سه کشفی که مسیر را عوض کرد</h2>
+  <p class="sec-lead">شش محصول خارجی و یک رقیب داخلی بررسی شد. ArtRabbit نزدیک‌ترین بود: نقشه و ردیف «الان باز»، ولی فقط چهار شهر را تحریریه می‌کند. از Dice یاد گرفتیم که مانع اصلی رفتن به رویداد، تنها بودن است.</p>
+  <div class="cols">
+    <div class="group" style="margin-top:20px"><h3>کشف ۱ و ۳</h3><div class="disc" id="disc"></div></div>
+    <div class="group" style="margin-top:20px">
+      <h3>کشف ۲: فهرست‌ها زود بیات می‌شوند</h3>
+      <p class="note">از یک فهرست ۹۹ ردیفی، پانزده روز بعد فقط ۴ ردیف هنوز باز بود. دو حالت را مقایسه کن.</p>
+      <div class="seg" style="margin-top:12px" id="staleSeg"><button aria-pressed="true" data-d="0">روز ۰</button><button aria-pressed="false" data-d="15">روز ۱۵</button></div>
+      <div class="dots99" id="dots99" role="img" aria-label="۹۹ نقطه؛ نقطه‌های مرجانی ردیف‌های هنوز باز هستند"></div>
+      <p style="margin-top:14px"><span class="big-num" id="staleNum">۹۹</span> <span class="note">ردیف باز</span></p>
+    </div>
+  </div>
+  <p class="note" style="margin-top:16px">نتیجه: پاگرد هر رویداد را با تاریخ پایان و وضعیت زنده نشان می‌دهد و چیزی را که تمام شده پنهان می‌کند. داده‌ی طراحی هم بیشتر در اینستاگرام اعلام می‌شود، نه وب.</p>
+</section>
+
+<section class="sec" id="decisions">
+  <p class="kicker">۳ · تصمیم‌ها</p>
+  <h2>هر تصمیم یک «چرا» دارد</h2>
+  <p class="sec-lead">فیلتر کن و هر تصمیم را باز کن.</p>
+  <div class="group">
+    <div class="chip-row" id="decChips" role="group" aria-label="دسته‌ی تصمیم"></div>
+    <div id="decList" style="margin-top:8px"></div>
+  </div>
+</section>
+
+<section class="sec" id="brand">
+  <p class="kicker">۴ · برند</p>
+  <h2>نقطه‌ها پله‌اند</h2>
+  <p class="sec-lead">«پاگرد» سطح صافی است میان دو رشته پله، جایی که مکث می‌کنیم. «پا + گرد» هم یعنی پیاده گشتن. حرف «پ» سه نقطه دارد و همان سه نقطه پله شد؛ پله‌ی بالا مرجانی است و در کل محصول یک معنا دارد: «الان می‌شود رفت».</p>
+  <div class="brand-grid" style="margin-top:28px">
+    <div class="stair" aria-hidden="false">
+      <svg viewBox="0 0 120 120" id="stairSvg" role="img" aria-label="سه نقطه‌ی پله‌ای">
+        <path d="M20 100h24v-20h24v-20h24v-20" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="3" stroke-linejoin="round"/>
+        <circle id="sd1" cx="80" cy="78" r="11" fill="#fff"/><circle id="sd2" cx="60" cy="58" r="11" fill="#fff"/><circle id="sd3" cx="40" cy="38" r="11" fill="#FF6A4D" stroke="#fff" stroke-width="2"/>
+      </svg>
+      <button class="chip" id="climb" style="position:absolute;bottom:16px;inset-inline-start:16px;background:#fff;color:#2336D9">بالا برو</button>
+    </div>
+    <div class="group" style="margin:0">
+      <h3>چرا این نشانه</h3>
+      <p class="note" style="margin-top:6px">نسخه‌ی اول، یک پله‌ی خطی کنار کلمه، «شلوغ» تشخیص داده شد: دو ایده‌ی جدا کنار هم. سه گزینه‌ی تازه ساخته شد و «نقطه‌ها پله‌اند» با تأیید انتخاب شد.</p>
+      <ul class="note" style="padding-inline-start:20px;margin:10px 0 0">
+        <li>حرف «پ» خودش نشانه است؛ کلمه با «ٮ» بی‌نقطه چیده شده و سه نقطه جدا کشیده شده‌اند.</li>
+        <li>پله‌ها رو به چپ بالا می‌روند، هم‌جهت با خواندن فارسی. در نسخه‌ی لاتین رو به راست.</li>
+        <li>آیکن: فقط سه نقطه روی مربع آبی؛ در ۱۶ پیکسل هم خوانا است.</li>
+        <li>حروف به منحنی تبدیل شده‌اند، پس به نصب فونت وابسته نیستند.</li>
+      </ul>
+      <p class="note" style="margin-top:10px">دامنه‌ی pagard.ir و pagard.app ثبت‌شده به نظر می‌رسند؛ نام تجاری هنوز باز است.</p>
+    </div>
+  </div>
+  <div class="group">
+    <h3>رنگ و حروف</h3>
+    <p class="note">روی هر رنگ بزن تا کد کپی شود. رنگ‌ها با تم عوض می‌شوند.</p>
+    <div class="swatches" id="swatches"></div>
+    <div class="type-demo" id="typeDemo"></div>
+  </div>
+</section>
+
+<section class="sec" id="product">
+  <p class="kicker">۵ · محصول</p>
+  <h2>اپ همان چیزی است که کاربر از iOS می‌شناسد</h2>
+  <p class="sec-lead">عنوان بزرگ، تب بخش‌بندی‌شده، گروه جاافتاده و نوار تب. نسخه‌ی مینیمال سوئیسی هم ساخته شد و کنار رفت، چون برای اپ موبایل سرد و بی‌روح بود. صفحه را عوض کن:</p>
+  <div class="prod">
+    <div class="phone" id="phone" role="img" aria-label="نمایش صفحه‌های اپ">__PHONE_IMGS__</div>
+    <div class="shots-nav" id="shots"></div>
+  </div>
+</section>
+
+<section class="sec" id="data">
+  <p class="kicker">۶ · داده‌ی صادق</p>
+  <h2>اگر نمی‌دانیم، می‌گوییم نمی‌دانیم</h2>
+  <p class="sec-lead">کاربر پرسید: «داده‌ها واقعی‌اند؟» پاسخ یک خط لوله شد. هر رویداد از صفحه‌ی خود منبع خوانده می‌شود، یک امتیاز اطمینان می‌گیرد و منبع‌هایش در اپ دیده می‌شوند.</p>
+  <div class="group">
+    <h3>خط لوله</h3>
+    <div class="pipe" id="pipe" role="group" aria-label="مراحل خط لوله"></div>
+    <div class="pipe-detail" id="pipeDetail" aria-live="polite"></div>
+  </div>
+  <div class="group">
+    <h3>محاسبه‌گر اطمینان</h3>
+    <p class="note">همان فرمولی که در کد است (<span class="mono">quality.py</span>). ورودی‌ها را عوض کن؛ از ۰٫۸ به بالا «تأیید خودکار» می‌شود، وگرنه «نیاز به بازبینی».</p>
+    <div class="chip-row preset-row" id="presets" role="group" aria-label="نمونه‌های آماده"></div>
+    <div class="calc">
+      <div>
+        <div class="field"><span class="l">نوع منبع</span><div class="seg" id="tier"><button data-v="1" aria-pressed="false">خود برگزارکننده</button><button data-v="2" aria-pressed="true">سایت یا پایگاه</button><button data-v="3" aria-pressed="false">خبر یا فهرست</button></div><span class="cap">رده‌ی ۱: ۰٫۸ · رده‌ی ۲: ۰٫۷ · رده‌ی ۳: ۰٫۵</span></div>
+        <div class="field"><div class="sw-row"><span class="l">تاریخ شروع و پایان هر دو معلوم‌اند</span><button class="switch" role="switch" aria-checked="true" data-k="dates"><i></i></button></div></div>
+        <div class="field"><div class="sw-row"><span class="l">ساعت کار مشخص است</span><button class="switch" role="switch" aria-checked="false" data-k="hours"><i></i></button></div></div>
+        <div class="field"><div class="sw-row"><span class="l">نشانی مشخص است</span><button class="switch" role="switch" aria-checked="true" data-k="addr"><i></i></button></div></div>
+        <div class="field"><div class="sw-row"><span class="l">فقط ماه معلوم است، نه روز</span><button class="switch" role="switch" aria-checked="false" data-k="month"><i></i></button></div></div>
+        <div class="field"><span class="l">منبع مستقل همخوان</span><div class="seg" id="corr"><button data-v="0" aria-pressed="true">۰</button><button data-v="1" aria-pressed="false">۱</button><button data-v="2" aria-pressed="false">۲</button></div></div>
+        <div class="field"><span class="l">مشکل شناسایی‌شده (مثل «مکان بدون نام فارسی»)</span><div class="seg" id="prob"><button data-v="0" aria-pressed="true">۰</button><button data-v="1" aria-pressed="false">۱</button><button data-v="2" aria-pressed="false">۲</button></div></div>
+      </div>
+      <div class="meter">
+        <div class="state" id="calcState">—</div>
+        <div class="gauge" id="gauge"><i id="gaugeFill"></i><b></b></div>
+        <div class="big-num" id="calcNum">۰٫۷۰</div>
+        <div class="breakdown" id="calcBreak"></div>
+        <p class="note" id="calcNote"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="experiences">
+  <p class="kicker">۷ · فصل تازه: تجربه جدید</p>
+  <h2>کلاس سفال، سوشی و عطرسازی از اینستاگرام</h2>
+  <p class="sec-lead">کاربر خواست بخشی برای «تجربه»‌ها اضافه شود: کارگاه سفال، کلاس سوشی و کارهای بامزه. این رویدادها فقط در اینستاگرام اعلام می‌شوند، و اینستاگرام بدون ورود باز نمی‌شود.</p>
+  <div class="cols">
+    <div class="group" style="margin-top:20px">
+      <h3>چطور داده آمد</h3>
+      <div class="timeline">
+        <div class="step"><div class="n">۱</div><div><b>دیوار ورود</b><p>مرورگر برنامه و جست‌وجوی وب به پیج <span class="mono">majarano_studio</span> نرسیدند. وارد حساب نشدیم و دور نزدیم.</p></div></div>
+        <div class="step"><div class="n">۲</div><div><b>کروم خود کاربر</b><p>با افزونه‌ی Claude in Chrome و حساب خود کاربر، فقط خواندن: بدون لایک، فالو و پیام. هایلایت‌ها (استوری) باز نشد، چون به صاحب پیج می‌گوید چه کسی دیده.</p></div></div>
+        <div class="step"><div class="n">۳</div><div><b>پیدا کردن برگزارکننده</b><p>از هشتگ‌هایی مثل #تجربه_جدید و #ورکشاپ، سه پیج با برنامه‌ی هفته پیدا شد: اکیپا، نبات و راوا.</p></div></div>
+        <div class="step"><div class="n">۴</div><div><b>خواندن اسلایدها</b><p>برنامه‌ی هفته روی اسلاید است. هر عنوان، تاریخ، ساعت و قیمت را همان‌طور که چاپ شده نوشتیم و چیزی اضافه نکردیم.</p></div></div>
+        <div class="step"><div class="n">۵</div><div><b>کلیک = همان پست</b><p>هر کارت برگزارکننده را می‌نویسد و با کلیک خود پست اینستاگرام را باز می‌کند.</p></div></div>
+      </div>
+    </div>
+    <div class="group" style="margin-top:20px">
+      <h3>برنامه‌ی یک هفته (۹ تا ۱۷ آبان)</h3>
+      <p class="note">روی هر روز بزن تا بدانی چه چیزی آن روز ثبت شده.</p>
+      <div class="week" id="week" role="group" aria-label="روزهای هفته"></div>
+      <div class="legend"><span><i style="background:var(--tint)"></i>اکیپا</span><span><i style="background:var(--coral)"></i>نبات</span><span><i style="background:#34C759"></i>راوا</span></div>
+      <div class="day-list" id="dayList" aria-live="polite"></div>
+    </div>
+  </div>
+  <div class="group">
+    <h3>آنچه ننوشتیم</h3>
+    <p class="note">اکیپا فقط عنوان کارگاه‌ها را روی اسلاید گذاشته؛ ساعت، قیمت و مکان را با پیام مستقیم می‌دهد. پس در اپ همین‌طور نوشته شده: «در پست ذکر نشده؛ از طریق پیام مستقیم به برگزارکننده بپرسید». ماجرانو هفته‌ی گذشته کارگاه‌هایش را برگزار کرده بود و پست هفته‌ی بعد هنوز نیامده بود، پس وارد «این هفته» نشد. برای تصویر، کارگاه‌هایی که عکس خودشان را ندارند یک کاشی رنگی با نقش فعالیت دارند، نه عکس ساختگی.</p>
+  </div>
+</section>
+
+<section class="sec" id="system">
+  <p class="kicker">۸ · سیستم طراحی</p>
+  <h2>هر چیزی که اپ دارد یک اسم دارد</h2>
+  <p class="sec-lead">توکن‌ها از خود اپ استخراج شد و به یک سیستم طراحی اصولی تبدیل شد: پالت پایه (۴۷ رنگ) ← ۲۵ نقش معنایی در سه تم (روشن، تیره، کنتراست بالا) ← کامپوننت. ۱۴ سبک حروف، مقیاس فاصله و گوشه و حرکت، ۲۳ کامپوننت با حالت‌ها و پیش‌نمایش زنده، کتابخانه‌ی جاوااسکریپت، و ۱۳ سند راهنما از رنگ تا حاکمیت.</p>
+  <div class="sys" style="margin-top:28px">
+    <div class="demo" aria-label="نمونه‌ی دکمه‌ها">
+      <h3>دکمه و تگ</h3>
+      <div style="display:flex;flex-wrap:wrap;gap:10px"><button class="btn p">نمایش نتایج</button><button class="btn t">ذخیره</button><button class="btn">انصراف</button><button class="btn s t">کپی آدرس</button></div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px"><span class="tag">دیزاین صنعتی</span><span class="tag warn">تأییدنشده</span><span class="tag soft">به زودی</span></div>
+    </div>
+    <div class="demo">
+      <h3>کاشی تجربه (۱۲ رنگ)</h3>
+      <div class="tiles" id="tiles"></div>
+    </div>
+  </div>
+  <div class="group">
+    <h3>صادقانه درباره‌ی دسترس‌پذیری</h3>
+    <p class="note">کنتراست همه‌ی جفت‌های متنی محاسبه شد، نه حدس. دو جفت اپ مردود بود و در سیستم اصلاح شد: متن ثانویه‌ی تم روشن (آلفای ۰٫۶۴ ← ۰٫۷۴) و متن آبی روی زمینه‌ی کم‌رنگ تم تیره (۴٫۱ ← ۴٫۶). سفید روی آبی روشن‌تر تم تیره ۳٫۲:۱ بود و در سیستم مشکی شد (۶٫۷:۱). مرجانی روی سفید ۲٫۸:۱ است؛ مقدار برند است، همیشه کنار نوشته می‌آید و دست‌نخورده ماند. سه تم داریم و کنتراست بالا همه‌ی متن‌ها را به AAA می‌رساند.</p>
+    <p class="note" style="margin-top:8px">انحراف‌های اپ فعلی از سیستم در README سیستم طراحی فهرست شده‌اند تا اصلاح شوند.</p>
+    <p style="margin-top:12px"><a href="__DS_URL__" target="_blank" rel="noopener">بازکردن سیستم طراحی پاگرد ↗</a></p>
+  </div>
+</section>
+
+<section class="sec" id="numbers">
+  <p class="kicker">۹ · اعداد (۱۱ آبان ۱۴۰۵)</p>
+  <h2>آنچه ساخته شد</h2>
+  <div class="nums">
+    <div class="num"><b>۳۷۳</b><span>رویداد جاری در پنج حوزه: تجربه ۱۷۸، تئاتر ۱۲۹، تجسمی ۵۲، موسیقی ۱۴</span></div>
+    <div class="num"><b>۱۱۷</b><span>مکان؛ ۶۱ تا با جای دقیق روی نقشه‌ی واقعی OpenStreetMap</span></div>
+    <div class="num"><b>۷</b><span>سایت و پیج منبع: اینستاگرام، تیوال، گالری اینفو، ایران‌کنسرت و چند خبرگزاری</span></div>
+    <div class="num"><b>۵۶</b><span>عکس واقعی از صفحه‌ی خود رویداد، با اعتبار و لینک به آن صفحه</span></div>
+    <div class="num"><b>۱۳</b><span>مسابقه و فراخوان باز، با مهلت و منبع؛ ۸ جشنواره در تقویم</span></div>
+    <div class="num"><b>۲۳</b><span>تست خودکار و مقایسه‌ی تقویم شمسی جاوااسکریپت با پایتون روی ۴٬۳۸۳ روز</span></div>
+  </div>
+  <p class="note" style="margin-top:14px">از ۳۷۳ رویداد، ۳۶۴ تا به‌طور خودکار تأیید شده‌اند و ۹ تا نیاز به بازبینی دارند. «تأیید خودکار» یعنی منبع و فیلدها از آستانه‌ی ۰٫۸ گذشته‌اند، نه این‌که با گالری چک شده باشد.</p>
+</section>
+
+<section class="sec" id="next">
+  <p class="kicker">۱۰ · گام بعد و آنچه یاد گرفتم</p>
+  <h2>پایلوت واقعی</h2>
+  <div class="cols" style="margin-top:20px">
+    <div class="group" style="margin-top:8px"><h3>گام بعد</h3>
+      <ul class="next note" style="padding-inline-start:20px;margin:10px 0 0">
+        <li>پایلوت با ۱۰ فضای طراحی و ۵۰ کاربر؛ اندازه‌گیری نصب و بازگشت هفتگی</li>
+        <li>خواندن هفتگی برنامه‌ی پیج‌ها (اکیپا، نبات، راوا، ماجرانو) و اضافه کردن پیج‌های دیگر</li>
+        <li>اجازه‌گرفتن برای عکس‌ها از گالری اینفو، گالری‌ها و استودیوها پیش از انتشار عمومی</li>
+        <li>انتخاب دامنه و ثبت علامت تجاری</li>
+        <li>تب دیزاین: پر شدن با منبع دیزاین‌محور (انجمن طراحان گرافیک، دانشکده‌ها) و اعلام هفته‌ی دیزاین تهران</li>
+      </ul></div>
+    <div class="group learn" style="margin-top:8px"><h3>آنچه یاد گرفتم</h3>
+      <p class="quote">در محصول اطلاعاتی، کیفیت داده خود تجربه‌ی کاربری است.</p>
+      <p class="note">وقتی چیزی را نمی‌دانی، نوشتن «نمی‌دانیم» هم طراحی است: برچسب، منبع و حالت خالی، همه جزئی از رابط‌اند. و کار با Claude مثل مدیریت یک شرکت کوچک است: هر چه خواسته‌ی من دقیق‌تر و محدودیتم روشن‌تر (مثلاً «به کسی پیام نده»)، خروجی قابل‌اعتمادتر.</p></div>
+  </div>
+</section>
+
+<footer>کیس استادی پاگرد · ۱۱ آبان ۱۴۰۵ · اعداد و عکس‌ها از نسخه‌ی کنونی اپ‌اند.</footer>
+</main>
+
+<script>
+const fa = (n) => String(n).replace(/\d/g, (d) => "۰۱۲۳۴۵۶۷۸۹"[d]).replace(".", "٫");
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
+
+/* theme */
+(function () {
+  const root = document.documentElement, saved = store.get("pg-theme");
+  if (saved) root.setAttribute("data-theme", saved);
+  $("#themeBtn").addEventListener("click", () => {
+    const dark = root.getAttribute("data-theme") ? root.getAttribute("data-theme") === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+    const next = dark ? "light" : "dark"; root.setAttribute("data-theme", next); store.set("pg-theme", next); buildSwatches();
+  });
+})();
+
+/* nav highlight */
+(function () {
+  const links = $$("#nav a"), map = new Map(links.map((a) => [a.getAttribute("href").slice(1), a]));
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { links.forEach((l) => l.classList.remove("on")); const a = map.get(e.target.id); if (a) { a.classList.add("on"); a.scrollIntoView({ inline: "center", block: "nearest" }); } } }), { rootMargin: "-40% 0px -55% 0px" });
+  $$("section.sec").forEach((s) => io.observe(s));
+})();
+
+/* hero replay */
+$("#heroSvg").addEventListener("click", () => { const g = $("#heroDots"); g.classList.remove("run"); void g.getBoundingClientRect(); g.classList.add("run"); });
+
+/* 1 sources */
+const SOURCES = __SOURCES__;
+(function () {
+  const on = new Set(SOURCES.map((s) => s.id)), list = $("#srcList"), mini = $("#miniList"), max = Math.max(...SOURCES.map((s) => s.n));
+  function draw() {
+    list.innerHTML = SOURCES.map((s) => `<button class="bar-row ${on.has(s.id) ? "" : "off"}" data-id="${s.id}" aria-pressed="${on.has(s.id)}" style="border:0;background:none;padding:2px 0;text-align:start"><span>${s.name}</span><span class="bar"><i style="width:${on.has(s.id) ? Math.max(4, s.n / max * 100) : 0}%"></i></span><span class="n">${fa(s.n)}</span></button>`).join("");
+    const items = SOURCES.filter((s) => on.has(s.id)).flatMap((s) => s.sample.map((t) => ({ t, s })));
+    const total = SOURCES.filter((s) => on.has(s.id)).reduce((a, s) => a + s.n, 0);
+    mini.innerHTML = (items.length ? items.slice(0, 6).map((x) => `<div class="mini-item"><span class="mini-ico" style="background:${x.s.col}22"></span><div><b>${x.t}</b><small>${x.s.name}</small></div></div>`).join("") : `<div class="note" style="padding:24px 4px">هیچ منبعی روشن نیست. اپ خالی است.</div>`) + `<div class="note" style="padding:10px 0 4px">${fa(total)} رویداد در یک فهرست</div>`;
+  }
+  list.addEventListener("click", (e) => { const b = e.target.closest("[data-id]"); if (!b) return; on.has(b.dataset.id) ? on.delete(b.dataset.id) : on.add(b.dataset.id); draw(); });
+  draw();
+})();
+
+/* 2 discoveries + freshness */
+(function () {
+  const D = [
+    ["دادهٔ طراحی در وب نیست", "چند جستجوی هدفمند برای نشست، کارگاه و نمایشگاه طراحی در مهر و آبان ۱۴۰۵ هیچ مورد جاری نیاورد. این رویدادها بیشتر در اینستاگرام و تلگرام اعلام می‌شوند. تمایز بازار درست است، ولی پر کردن اپ سخت."],
+    ["منبع‌ها با هم تناقض دارند", "از پنج رویدادی که در دو منبع پیدا شد، دو مورد اختلاف داشتند: یک گالری با دو آدرس و یک نمایشگاه با دو نام مکان. پس اپ اختلاف را نشان می‌دهد و پنهان نمی‌کند."],
+  ];
+  $("#disc").innerHTML = D.map((d, i) => `<button class="disc-card" aria-expanded="${i === 0}"><span class="t">${d[0]}</span><span class="d">${d[1]}</span></button>`).join("");
+  $("#disc").addEventListener("click", (e) => { const b = e.target.closest(".disc-card"); if (b) b.setAttribute("aria-expanded", b.getAttribute("aria-expanded") !== "true"); });
+  const wrap = $("#dots99"); wrap.innerHTML = Array.from({ length: 99 }, (_, i) => `<i class="${i < 99 ? "live" : ""}"></i>`).join("");
+  const dots = $$("i", wrap), keep = new Set([7, 31, 58, 84]);
+  $("#staleSeg").addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b) return; $$("#staleSeg button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    const stale = b.dataset.d === "15"; wrap.classList.toggle("stale", stale);
+    dots.forEach((d, i) => d.classList.toggle("live", !stale || keep.has(i))); $("#staleNum").textContent = fa(stale ? 4 : 99);
+  });
+})();
+
+/* 3 decisions */
+const DECISIONS = __DECISIONS__;
+(function () {
+  const cats = ["همه", ...new Set(DECISIONS.map((d) => d.c))]; let cur = "همه";
+  const chips = $("#decChips"), list = $("#decList");
+  function draw() {
+    chips.innerHTML = cats.map((c) => `<button class="chip" aria-pressed="${c === cur}" data-c="${c}">${c}</button>`).join("");
+    list.innerHTML = DECISIONS.filter((d) => cur === "همه" || d.c === cur).map((d, i) => `<div class="dec"><button aria-expanded="false"><span>${d.t} <span class="tag" style="margin-inline-start:6px">${d.c}</span></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="M8 2L2 8l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="why">${d.w}</div></div>`).join("");
+  }
+  chips.addEventListener("click", (e) => { const b = e.target.closest("[data-c]"); if (b) { cur = b.dataset.c; draw(); } });
+  list.addEventListener("click", (e) => { const b = e.target.closest(".dec > button"); if (b) { const p = b.parentElement; p.classList.toggle("open"); b.setAttribute("aria-expanded", p.classList.contains("open")); } });
+  draw();
+})();
+
+/* 4 brand */
+(function () {
+  $("#climb").addEventListener("click", () => {
+    const ids = ["sd1", "sd2", "sd3"].map((i) => document.getElementById(i));
+    ids.forEach((d, i) => d.animate([{ transform: "translate(" + (i === 0 ? 0 : 20) + "px," + (i === 0 ? 0 : 20) + "px) scale(.4)", opacity: 0 }, { transform: "translate(" + (i === 0 ? 0 : 12) + "px,-14px) scale(1.2)", opacity: 1, offset: .5 }, { transform: "none", opacity: 1 }], { duration: 700, delay: i * 380, easing: "cubic-bezier(.34,1.4,.5,1)", fill: "backwards" }));
+  });
+})();
+const TOK = [["accent","آبی پاگرد","#3452FF","#7088FF"],["signal-live","مرجانی","#FF6A4D","#FF7E66"],["surface-page","زمینه","#F2F2F7","#000000"],["surface-raised","سطح","#FFFFFF","#1C1C1E"],["text-warning","هشدار","#B84E00","#FFB340"],["text-primary","متن","#0B0B0F","#FFFFFF"]];
+function isDark() { const t = document.documentElement.getAttribute("data-theme"); return t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches; }
+function buildSwatches() {
+  $("#swatches").innerHTML = TOK.map((t) => { const v = isDark() ? t[3] : t[2]; return `<button class="sw" data-hex="${v}"><div class="c" style="background:${v};border-bottom:.5px solid var(--sep)"></div><div class="m"><b>${t[1]}</b><span class="mono">${v}</span> · <span class="mono">--${t[0]}</span></div></button>`; }).join("");
+}
+$("#swatches").addEventListener("click", (e) => { const b = e.target.closest(".sw"); if (!b) return; const hex = b.dataset.hex; const m = b.querySelector(".m b"); const old = m.textContent; const done = () => { m.textContent = "کپی شد"; setTimeout(() => (m.textContent = old), 900); }; try { navigator.clipboard.writeText(hex).then(done, done); } catch (er) { done(); } });
+buildSwatches();
+$("#typeDemo").innerHTML = [["عنوان بزرگ", "34 / 800", "این هفته در دیزاین", 34, 800], ["عنوان بخش", "22 / 800", "این هفته تمام می‌شود", 22, 800], ["عنوان ردیف", "17 / 700", "کاغذ تا منظره", 17, 700], ["متن", "17 / 400", "نمایشگاه انفرادی در گالری دوست", 17, 400], ["زیرنویس", "15 / 400", "تا یکشنبه ۲۶ آبان", 15, 400]].map((r) => `<div><span style="font-size:${r[3]}px;font-weight:${r[4]}">${r[2]}</span><small>${r[0]} · <span class="mono">${r[1]}</span></small></div>`).join("");
+
+/* 5 product */
+const SHOTS = [["feed","هنرهای تجسمی","«الان باز است» با کارت‌های بزرگ و «این هفته تمام می‌شود» با پوستر واقعی."],["exp","تجربه جدید","کارگاه‌های هفته روز به روز، با برگزارکننده و کاشی رنگی."],["design","دیزاین","هفته‌ی دیزاین تهران «به زودی» با لینک سایت رسمی، بدون پر کردن با غیر دیزاین."],["theatre","تئاتر","۱۲۹ اجرا از تیوال و برنامه‌ی تئاتر شهر."],["detail","جزئیات رویداد","پوستر از صفحه‌ی خود رویداد، با اعتبار و لینک به آن."],["src","منبع و ساعت","هر رویداد منبع و یک جمله‌ی صادقانه دارد."],["dark","حالت تاریک","سیاه کامل و سطح #1C1C1E، مثل اپ‌های iOS."],["splash","لودینگ","سه نقطه پله می‌شوند، نقطه‌ی مرجانی فرود می‌آید و کلمه ظاهر می‌شود."]];
+(function () {
+  const imgs = $$("#phone img"); let cur = 0;
+  $("#shots").innerHTML = SHOTS.map((s, i) => `<button class="shot-btn" aria-pressed="${i === 0}" data-i="${i}"><b>${s[1]}</b><span>${s[2]}</span></button>`).join("");
+  function show(i) { cur = i; imgs.forEach((im, j) => im.classList.toggle("on", j === i)); $$("#shots button").forEach((b, j) => b.setAttribute("aria-pressed", j === i)); }
+  $("#shots").addEventListener("click", (e) => { const b = e.target.closest("[data-i]"); if (b) show(+b.dataset.i); });
+  $("#phone").addEventListener("click", () => show((cur + 1) % imgs.length));
+  show(0);
+})();
+
+/* 6 pipeline + calculator */
+const PIPE = [["جمع‌آوری","scrape_*.py","گالری اینفو (۵۲ صفحه با JSON-LD و مختصات دقیق)، تیوال (۲۰۱ اجرا، فیلتر تهران)، ایران‌کنسرت و اینستاگرام با کروم کاربر. با شناسه‌ی صادقانه‌ی پژوهشی، با مکث بین درخواست‌ها."],["ساخت","build_week.py","اجراهای شهرهای دیگر حذف می‌شوند. برنامه‌ی تئاتر شهر با اجرای تیوال یکی می‌شود (۵ مورد) و منبع دوم می‌گیرد. جای هر مکان از خود صفحه‌ی گالری‌اینفو می‌آید."],["استخراج","extract.py","متن خبرها به رکورد ساختاریافته تبدیل می‌شود؛ جایی که منبع نگفته، فیلد خالی می‌ماند: حدس نمی‌زنیم."],["نرمال‌سازی","normalize.py","تاریخ شمسی به UTC، ساعت تهران، روزهای تعطیل، اصلاح حروف عربی. هر مشکل (مثل «مکان بدون نام فارسی») فهرست می‌شود."],["امتیاز","quality.py","رده‌ی منبع، کامل بودن فیلدها، منبع مستقل همخوان و مشکل‌ها امتیاز ۰ تا ۱ می‌سازند. کلید یکتایی: عنوان + مکان + روز شروع."],["اپ","export_app.py","فقط داده‌ی عمومی خروجی می‌شود: رویداد، مکان، تصویر با اعتبار، منابع. هر رویداد وضعیت زنده‌اش را در مرورگر حساب می‌کند."]];
+(function () {
+  $("#pipe").innerHTML = PIPE.map((p, i) => `<button aria-pressed="${i === 0}" data-i="${i}"><b>${p[0]}</b><span class="mono">${p[1]}</span></button>`).join("");
+  const show = (i) => { $$("#pipe button").forEach((b, j) => b.setAttribute("aria-pressed", j === i)); $("#pipeDetail").innerHTML = `<b>${PIPE[i][0]}</b> <code class="mono">${PIPE[i][1]}</code><p class="note" style="margin-top:6px">${PIPE[i][2]}</p>`; };
+  $("#pipe").addEventListener("click", (e) => { const b = e.target.closest("[data-i]"); if (b) show(+b.dataset.i); }); show(0);
+})();
+(function () {
+  const st = { tier: 2, dates: true, hours: false, addr: true, month: false, corr: 0, prob: 0 };
+  const BASE = { 1: 0.8, 2: 0.7, 3: 0.5 };
+  const PRESETS = [["نمایشگاه گالری اینفو", { tier: 2, dates: true, hours: true, addr: true, month: false, corr: 0, prob: 0 }], ["نمایش تیوال + برنامه‌ی تئاتر شهر", { tier: 2, dates: true, hours: false, addr: true, month: false, corr: 1, prob: 0 }], ["فقط ماه اعلام شده", { tier: 3, dates: true, hours: false, addr: false, month: true, corr: 0, prob: 1 }], ["پوستر اینستاگرام برگزارکننده", { tier: 1, dates: true, hours: false, addr: false, month: false, corr: 0, prob: 0 }], ["خبر بدون مکان فارسی", { tier: 3, dates: true, hours: false, addr: true, month: false, corr: 0, prob: 1 }]];
+  $("#presets").innerHTML = PRESETS.map((p, i) => `<button class="chip" data-p="${i}">${p[0]}</button>`).join("");
+  function calc() {
+    const rows = [["رده‌ی منبع", BASE[st.tier]]]; let s = BASE[st.tier];
+    if (st.dates) { s += .1; rows.push(["هر دو تاریخ", .1]); }
+    if (st.hours) { s += .05; rows.push(["ساعت کار", .05]); }
+    if (st.addr) { s += .05; rows.push(["نشانی", .05]); }
+    if (st.corr) { s += st.corr * .15; rows.push(["منبع همخوان × " + fa(st.corr), st.corr * .15]); }
+    if (st.month) { s -= .15; rows.push(["فقط ماه", -.15]); }
+    if (st.prob) { s -= st.prob * .15; rows.push(["مشکل × " + fa(st.prob), -st.prob * .15]); }
+    s = Math.max(0, Math.min(1, Math.round(s * 100) / 100));
+    const good = s >= .8;
+    $("#calcNum").textContent = fa(s.toFixed(2)); $("#gaugeFill").style.width = s * 100 + "%"; $("#gauge").classList.toggle("good", good);
+    $("#calcState").innerHTML = good ? '<span class="tag ok" style="font-size:16px;padding:4px 14px">تأیید خودکار</span>' : '<span class="tag warn" style="font-size:16px;padding:4px 14px">نیاز به بازبینی</span>';
+    $("#calcBreak").innerHTML = rows.map((r) => `<div><span>${r[0]}</span><span dir="ltr">${r[1] > 0 ? "+" : "−"}${fa(Math.abs(r[1]).toFixed(2))}</span></div>`).join("");
+    $("#calcNote").textContent = good ? "در اپ بدون برچسب نمایش داده می‌شود، با لینک منبع." : "در اپ با برچسب «تأییدنشده» یا توضیح «ساعت را بپرسید» می‌آید.";
+  }
+  function sync() {
+    $$("#tier button").forEach((b) => b.setAttribute("aria-pressed", +b.dataset.v === st.tier));
+    $$("#corr button").forEach((b) => b.setAttribute("aria-pressed", +b.dataset.v === st.corr));
+    $$("#prob button").forEach((b) => b.setAttribute("aria-pressed", +b.dataset.v === st.prob));
+    $$(".switch").forEach((b) => b.setAttribute("aria-checked", !!st[b.dataset.k])); calc();
+  }
+  $("#tier").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { st.tier = +b.dataset.v; sync(); } });
+  $("#corr").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { st.corr = +b.dataset.v; sync(); } });
+  $("#prob").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { st.prob = +b.dataset.v; sync(); } });
+  $$(".switch").forEach((b) => b.addEventListener("click", () => { st[b.dataset.k] = !st[b.dataset.k]; sync(); }));
+  $("#presets").addEventListener("click", (e) => { const b = e.target.closest("[data-p]"); if (b) { Object.assign(st, PRESETS[+b.dataset.p][1]); sync(); } });
+  sync();
+})();
+
+/* 7 week */
+const WEEK = __WEEK__;
+(function () {
+  const wrap = $("#week"), list = $("#dayList"); const maxN = Math.max(...WEEK.map((d) => d.e + d.n + d.r));
+  wrap.innerHTML = WEEK.map((d, i) => `<button class="day" aria-pressed="${i === 5}" data-i="${i}"><span>${d.name}</span><b>${fa(d.e + d.n + d.r)}</b><span class="stack">${[["",d.e],["n",d.n],["r",d.r]].map((x) => x[1] ? `<i class="${x[0]}" style="height:${Math.max(6, x[1] / maxN * 70)}px"></i>` : "").join("")}</span></button>`).join("");
+  function show(i) { $$(".day", wrap).forEach((b, j) => b.setAttribute("aria-pressed", j === i)); const d = WEEK[i]; list.innerHTML = `<div class="note">${d.label}</div>` + d.sample.map((s) => `<div><span>${s[0]}</span><span class="note">${s[1]}</span></div>`).join(""); }
+  wrap.addEventListener("click", (e) => { const b = e.target.closest("[data-i]"); if (b) show(+b.dataset.i); });
+  show(5);
+})();
+
+/* 8 tiles */
+const TILES = __TILES__;
+$("#tiles").innerHTML = TILES.map((t) => `<div class="tile" style="--h:${t[0]}" title="${t[2]}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-label="${t[2]}">${t[1]}</svg></div>`).join("");
+</script>

@@ -1,0 +1,89 @@
+{
+  "v": 3,
+  "createdOnFiles": { "v": 1, "at": "2026-11-02T12:00:00Z" },
+  "title": "وایرفریم پاگرد",
+  "launch": { "view": "canvas", "page": "B" },
+  "pages": [
+    { "id": "A", "name": "A · شروع" },
+    { "id": "B", "name": "B · این هفته" },
+    { "id": "C", "name": "C · رویداد" },
+    { "id": "D", "name": "D · مکان‌ها و نقشه" },
+    { "id": "E", "name": "E · مسابقات" },
+    { "id": "F", "name": "F · اخبار" },
+    { "id": "G", "name": "G · برای شما" },
+    { "id": "H", "name": "H · اجزا" }
+  ],
+  "boards": {
+    "A01_Splash.dc.html": { "x": 0, "y": 0, "w": 402, "h": 874, "title": "A01 · لودینگ", "page": "A", "radius": 36 },
+    "A02_HomeLTR.dc.html": { "x": 482, "y": 0, "w": 402, "h": 874, "title": "A02 · خانه (انگلیسی، چپ‌به‌راست)", "page": "A", "radius": 36 },
+
+    "B01_Feed.dc.html": { "x": 0, "y": 0, "w": 402, "h": 874, "title": "B01 · فید رشته", "page": "B", "radius": 36 },
+    "B02_FeedScrolled.dc.html": { "x": 482, "y": 0, "w": 402, "h": 874, "title": "B02 · فید، اسکرول‌شده", "page": "B", "radius": 36 },
+    "B03_Design.dc.html": { "x": 964, "y": 0, "w": 402, "h": 874, "title": "B03 · دیزاین", "page": "B", "radius": 36 },
+    "B04_Workshops.dc.html": { "x": 1446, "y": 0, "w": 402, "h": 874, "title": "B04 · فید با کارگاه‌ها", "page": "B", "radius": 36 },
+    "B05_Experience.dc.html": { "x": 1928, "y": 0, "w": 402, "h": 874, "title": "B05 · تجربه جدید", "page": "B", "radius": 36 },
+    "B06_Search.dc.html": { "x": 0, "y": 994, "w": 402, "h": 874, "title": "B06 · جستجو", "page": "B", "radius": 36 },
+    "B07_FilterEmpty.dc.html": { "x": 482, "y": 994, "w": 402, "h": 874, "title": "B07 · فیلتر بدون نتیجه", "page": "B", "radius": 36 },
+    "B08_TabEmpty.dc.html": { "x": 964, "y": 994, "w": 402, "h": 874, "title": "B08 · رشته‌ی خالی", "page": "B", "radius": 36 },
+    "B09_SheetDomains.dc.html": { "x": 1446, "y": 994, "w": 402, "h": 874, "title": "B09 · شیت انتخاب رشته", "page": "B", "radius": 36 },
+    "B10_SheetFilters.dc.html": { "x": 1928, "y": 994, "w": 402, "h": 874, "title": "B10 · شیت فیلتر", "page": "B", "radius": 36 },
+
+    "C01_EventTop.dc.html": { "x": 0, "y": 0, "w": 402, "h": 874, "title": "C01 · رویداد، بالا", "page": "C", "radius": 36 },
+    "C02_EventBottom.dc.html": { "x": 482, "y": 0, "w": 402, "h": 874, "title": "C02 · رویداد، ادامه", "page": "C", "radius": 36 },
+    "C03_EventExperience.dc.html": { "x": 964, "y": 0, "w": 402, "h": 874, "title": "C03 · رویداد تجربه", "page": "C", "radius": 36 },
+    "C04_EventNotFound.dc.html": { "x": 1446, "y": 0, "w": 402, "h": 874, "title": "C04 · رویداد پیدا نشد", "page": "C", "radius": 36 },
+
+    "D01_Places.dc.html": { "x": 0, "y": 0, "w": 402, "h": 874, "title": "D01 · فهرست مکان‌ها", "page": "D", "radius": 36 },
+    "D02_PlaceTop.dc.html": { "x": 482, "y": 0, "w": 402, "h": 874, "title": "D02 · مکان، بالا", "page": "D", "radius": 36 },
+    "D03_PlaceBottom.dc.html": { "x": 964, "y": 0, "w": 402, "h": 874, "title": "D03 · مکان، ادامه", "page": "D", "radius": 36 },
+    "D04_Map.dc.html": { "x": 1446, "y": 0, "w": 402, "h": 874, "title": "D04 · نقشه", "page": "D", "radius": 36 },
+    "D05_MapPeek.dc.html": { "x": 1928, "y": 0, "w": 402, "h": 874, "title": "D05 · نقشه با کارت مکان", "page": "D", "radius": 36 },
+    "D06_MapWalks.dc.html": { "x": 0, "y": 994, "w": 402, "h": 874, "title": "D06 · نقشه، مسیرهای پیاده", "page": "D", "radius": 36 },
+
+    "E01_Calls.dc.html": { "x": 0, "y": 0, "w": 402, "h": 874, "title": "E01 · فهرست مسابقات", "page": "E", "radius": 36 },
+    "E02_CallDetail.dc.html": { "x": 482, "y": 0, "w": 402, "h": 874, "title": "E02 · جزئیات مسابقه", "page": "E", "radius": 36 },
+    "E03_CallsEmpty.dc.html": { "x": 964, "y": 0, "w": 402, "h": 874, "title": "E03 · مسابقه‌ی باز نیست", "page": "E", "radius": 36 },
+
+    "F01_News.dc.html": { "x": 0, "y": 0, "w": 402, "h": 874, "title": "F01 · فهرست اخبار", "page": "F", "radius": 36 },
+    "F02_Article.dc.html": { "x": 482, "y": 0, "w": 402, "h": 874, "title": "F02 · خبر", "page": "F", "radius": 36 },
+    "F03_Festivals.dc.html": { "x": 964, "y": 0, "w": 402, "h": 874, "title": "F03 · جشنواره‌ها", "page": "F", "radius": 36 },
+    "F04_About.dc.html": { "x": 1446, "y": 0, "w": 402, "h": 874, "title": "F04 · درباره", "page": "F", "radius": 36 },
+
+    "G01_ForYouEmpty.dc.html": { "x": 0, "y": 0, "w": 402, "h": 874, "title": "G01 · برای شما، اولین ورود", "page": "G", "radius": 36 },
+    "G02_ForYou.dc.html": { "x": 482, "y": 0, "w": 402, "h": 874, "title": "G02 · برای شما، پر", "page": "G", "radius": 36 },
+    "G03_Digest.dc.html": { "x": 964, "y": 0, "w": 402, "h": 874, "title": "G03 · خلاصه‌ی هفته", "page": "G", "radius": 36 },
+
+    "H01_TabBar.dc.html": { "x": 0, "y": 0, "w": 402, "h": 83, "title": "H01 · نوار تب", "page": "H" },
+    "H02_AppBar.dc.html": { "x": 482, "y": 0, "w": 402, "h": 102, "title": "H02 · نوار بالا", "page": "H" },
+    "H03_Chips.dc.html": { "x": 964, "y": 0, "w": 362, "h": 36, "title": "H03 · تب‌های چیپی", "page": "H" },
+    "H04_Row.dc.html": { "x": 1406, "y": 0, "w": 362, "h": 64, "title": "H04 · ردیف فهرست", "page": "H" },
+    "H05_SecHead.dc.html": { "x": 1848, "y": 0, "w": 362, "h": 24, "title": "H05 · سرتیتر بخش", "page": "H" },
+    "H06_Hero.dc.html": { "x": 0, "y": 240, "w": 362, "h": 260, "title": "H06 · کارت بزرگ", "page": "H" },
+    "H07_Controls.dc.html": { "x": 442, "y": 240, "w": 860, "h": 420, "title": "H07 · دکمه و کنترل‌ها", "page": "H" },
+    "H08_States.dc.html": { "x": 1382, "y": 240, "w": 860, "h": 420, "title": "H08 · حالت‌های خالی، لودینگ و هشدار", "page": "H" },
+    "H00_Base.dc.html": { "x": 0, "y": 600, "w": 24, "h": 24, "title": "H00 · پایه‌ی آیکن و سبک", "page": "H" }
+  },
+  "order": [
+    "A01_Splash.dc.html", "A02_HomeLTR.dc.html",
+    "B01_Feed.dc.html", "B02_FeedScrolled.dc.html", "B03_Design.dc.html", "B04_Workshops.dc.html", "B05_Experience.dc.html",
+    "B06_Search.dc.html", "B07_FilterEmpty.dc.html", "B08_TabEmpty.dc.html", "B09_SheetDomains.dc.html", "B10_SheetFilters.dc.html",
+    "C01_EventTop.dc.html", "C02_EventBottom.dc.html", "C03_EventExperience.dc.html", "C04_EventNotFound.dc.html",
+    "D01_Places.dc.html", "D02_PlaceTop.dc.html", "D03_PlaceBottom.dc.html", "D04_Map.dc.html", "D05_MapPeek.dc.html", "D06_MapWalks.dc.html",
+    "E01_Calls.dc.html", "E02_CallDetail.dc.html", "E03_CallsEmpty.dc.html",
+    "F01_News.dc.html", "F02_Article.dc.html", "F03_Festivals.dc.html", "F04_About.dc.html",
+    "G01_ForYouEmpty.dc.html", "G02_ForYou.dc.html", "G03_Digest.dc.html",
+    "H01_TabBar.dc.html", "H02_AppBar.dc.html", "H03_Chips.dc.html", "H04_Row.dc.html", "H05_SecHead.dc.html", "H06_Hero.dc.html",
+    "H07_Controls.dc.html", "H08_States.dc.html", "H00_Base.dc.html"
+  ],
+  "notes": {
+    "tA": { "x": 0, "y": -300, "text": "A · شروع", "kind": "title1", "maxW": 884, "page": "A" },
+    "tB": { "x": 0, "y": -300, "text": "B · این هفته (فید رویدادها)", "kind": "title1", "maxW": 2330, "page": "B" },
+    "tC": { "x": 0, "y": -300, "text": "C · رویداد", "kind": "title1", "maxW": 1848, "page": "C" },
+    "tD": { "x": 0, "y": -300, "text": "D · مکان‌ها و نقشه", "kind": "title1", "maxW": 2330, "page": "D" },
+    "tE": { "x": 0, "y": -300, "text": "E · مسابقات", "kind": "title1", "maxW": 1366, "page": "E" },
+    "tF": { "x": 0, "y": -300, "text": "F · اخبار", "kind": "title1", "maxW": 1848, "page": "F" },
+    "tG": { "x": 0, "y": -300, "text": "G · برای شما", "kind": "title1", "maxW": 1366, "page": "G" },
+    "tH": { "x": 0, "y": -300, "text": "H · اجزای مشترک", "kind": "title1", "maxW": 2210, "page": "H" }
+  },
+  "designSystems": []
+}

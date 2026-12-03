@@ -1,0 +1,30 @@
+{
+  "_comment": "Miras Aria (CHTN) report of 28 Mehr 1405.",
+  "source_url": "https://www.chtn.ir/news/1405072802891/",
+  "source_published": "28 مهر 1405",
+  "context_year": 1405,
+  "events": [
+    {
+      "title_fa": "کارگاه آشنایی با کچه‌بافی",
+      "type": "workshop",
+      "venue_name_fa": "خانه کلارا آبکار",
+      "venue_name_en": "Clara Abkar House",
+      "venue_address": "خیابان جمهوری، کوچه شیروانی، کوچه کلارا آبکار، پلاک ۶",
+      "date_start": "3 آبان",
+      "date_end": "3 آبان",
+      "start_time": "10:00",
+      "hours": "10:00-13:00",
+      "disciplines": [
+        "ceramics_craft",
+        "textile"
+      ],
+      "participants": [
+        "الهام باباولیان"
+      ],
+      "price": "free",
+      "source_tier": 3,
+      "about_fa": "کارگاه رایگان سه‌ساعته برای آشنایی با کچه‌بافی (نمدِ نقش‌دار) و اجرای طرح روی بافت، با مدرسی الهام باباولیان. برگزارکننده: معاونت صنایع‌دستی استان تهران. ثبت‌نام با پیام در اینستاگرام mahlam_handmade.",
+      "about_en": "A free three-hour introduction to kache-bafi felt weaving and working a pattern into the weave, taught by Elham Babavalian. Run by Tehran province's handicrafts office. Register by messaging mahlam_handmade on Instagram."
+    }
+  ]
+}

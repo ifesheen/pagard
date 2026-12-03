@@ -1,0 +1,158 @@
+{
+ "places": [
+  {
+   "id": "tw-موزه-تصاویر-معاصر",
+   "name_fa": "موزه تصاویر معاصر",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "خ وصال شیرازی",
+   "area_en": null,
+   "address": "خ وصال شیرازی، نرسیده به بلوار کشاورز، بالاتر از ایتالیا، کوچه شیرین بیانی (مریم), پلاک ۵، کافه تاریخ",
+   "geo": null,
+   "sources": [
+    "https://www.tiwall.com/"
+   ],
+   "match": []
+  },
+  {
+   "id": "tw-تالار-مولوی",
+   "name_fa": "تالار مولوی",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "انقلاب",
+   "area_en": null,
+   "address": "خیابان انقلاب، ابتدای خیابان شانزده آذر، شماره شانزده، جنب کلینیک دانشگاه تهران، مرکز تئاتر مولوی",
+   "geo": null,
+   "sources": [
+    "https://www.tiwall.com/"
+   ],
+   "match": []
+  },
+  {
+   "id": "tw-خانه-نمایش-مهرگان",
+   "name_fa": "خانه نمایش مهرگان",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "انقلاب",
+   "area_en": null,
+   "address": "خیابان انقلاب، خیابان دانشگاه، خیابان وحید نظری، پلاک ۶۰",
+   "geo": null,
+   "sources": [
+    "https://www.tiwall.com/"
+   ],
+   "match": []
+  },
+  {
+   "id": "tw-بنیاد-آسه‌خوری-نون",
+   "name_fa": "بنیاد آسه‌خوری نون",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "انقلاب",
+   "area_en": null,
+   "address": "خیابان انقلاب، بین چهارراه ولیعصر و خیابان حافظ، خیابان خارک، پایین‌تر از تالار وحدت، کوچه صائب، آسه‌‌خوری نون‎",
+   "geo": null,
+   "sources": [
+    "https://www.tiwall.com/"
+   ],
+   "match": []
+  },
+  {
+   "id": "tw-تماشاخانه-صحنه-آبی",
+   "name_fa": "تماشاخانه صحنه آبی",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "ولیعصر بالاتر از چهارراه طالقانی",
+   "area_en": null,
+   "address": "خیابان ولیعصر بالاتر از چهارراه طالقانی، بعد از کوچه ریاض، پلاک ۱۵۹۵",
+   "geo": null,
+   "sources": [
+    "https://www.tiwall.com/"
+   ],
+   "match": []
+  },
+  {
+   "id": "tw-آموزشگاه-هنری-دادار",
+   "name_fa": "آموزشگاه هنری دادار",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "ملک",
+   "area_en": null,
+   "address": "خیابان ملک، بعد از بیمه تامین اجتماعی، پلاک ۳۲، واحد ۱۲، آموزشگاه هنری دادار",
+   "geo": null,
+   "sources": [
+    "https://www.tiwall.com/"
+   ],
+   "match": []
+  },
+  {
+   "id": "tw-آموزشگاه-هنرهای-سینمایی-هنر-ارجمند",
+   "name_fa": "آموزشگاه هنرهای سینمایی هنر ارجمند",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "دکتر شریعتی",
+   "area_en": null,
+   "address": "تهران، خیابان دکتر شریعتی، چهرراه بهار شیراز، خیابان کاج، پلاک ۳۹",
+   "geo": null,
+   "sources": [
+    "https://www.tiwall.com/"
+   ],
+   "match": []
+  },
+  {
+   "id": "tw-موسسه-فرهنگی-هنری-کوروش",
+   "name_fa": "موسسه فرهنگی هنری کوروش",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "فاطمی",
+   "area_en": null,
+   "address": "میدان فاطمی، ابتدای اتوبان گمنام، تقاطع جهان مهر، پلاک ۱، طبقه ۲، واحد ۲",
+   "geo": null,
+   "sources": [
+    "https://www.tiwall.com/"
+   ],
+   "match": []
+  },
+  {
+   "id": "tw-موسسه-فرهنگی-و-هنری-برگ",
+   "name_fa": "موسسه فرهنگی و هنری برگ",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "بهشتی",
+   "area_en": null,
+   "address": "خیابان بهشتی، خیابان قائم مقام فرهانی، کوچه آزادگان، پلاک ۲۲",
+   "geo": null,
+   "sources": [
+    "https://www.tiwall.com/"
+   ],
+   "match": []
+  },
+  {
+   "id": "tw-مجموعه-E-ACT",
+   "name_fa": "مجموعه E-ACT",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "لواسانی",
+   "area_en": null,
+   "address": "فرمانیه غربی (لواسانی)، بین خیابان گل و مهدی زاده، مجموعه E-ACT",
+   "geo": null,
+   "sources": [
+    "https://www.tiwall.com/"
+   ],
+   "match": []
+  },
+  {
+   "id": "tw-ژرفا-استودیو",
+   "name_fa": "ژرفا استودیو",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "امامت",
+   "area_en": null,
+   "address": "خیابان امامت، خیابان عبدالعظیمی، بین کوچه زارع و مسعود سعد",
+   "geo": null,
+   "sources": [
+    "https://www.tiwall.com/"
+   ],
+   "match": []
+  }
+ ]
+}

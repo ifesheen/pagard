@@ -1,0 +1,93 @@
+{
+ "_comment": "status: confirmed | planned (month announced) | usual (typical month, 1405 not announced) | unconfirmed | ended",
+ "festivals": [
+  {
+   "id": "fajr-theater",
+   "domain": "theater",
+   "name_fa": "جشنواره‌ی بین‌المللی تئاتر فجر",
+   "name_en": "Fajr International Theatre Festival",
+   "edition_fa": "دوره‌ی ۴۵",
+   "start": "2027-01-20T20:30:00+00:00",
+   "end": "2027-01-31T20:29:00+00:00",
+   "status": "confirmed",
+   "source": "https://purson.ir/fa/content/1437706/"
+  },
+  {
+   "id": "fajr-visual",
+   "domain": "visual_art",
+   "name_fa": "جشنواره‌ی هنرهای تجسمی فجر",
+   "name_en": "Fajr Visual Arts Festival",
+   "edition_fa": "دوره‌ی ۱۹",
+   "month": 11,
+   "status": "planned",
+   "source": "https://www.mehrnews.com/news/6977771/"
+  },
+  {
+   "id": "fajr-music",
+   "domain": "music",
+   "name_fa": "جشنواره‌ی بین‌المللی موسیقی فجر",
+   "name_en": "Fajr International Music Festival",
+   "edition_fa": "",
+   "month": 11,
+   "status": "usual",
+   "source": null
+  },
+  {
+   "id": "design-week",
+   "domain": "design",
+   "name_fa": "هفته‌ی دیزاین تهران",
+   "name_en": "Tehran Design Week",
+   "edition_fa": "دوره‌ی سوم",
+   "month": 11,
+   "status": "confirmed",
+   "source": "https://tehrandesignw.com/",
+   "start": "2027-01-26",
+   "end": "2027-02-01",
+   "note": "Official site, checked 2026-11-30: exhibition 6-9 Bahman 1405 at Iran Mall exhibition centre, city programme 6-12 Bahman."
+  },
+  {
+   "id": "puppet",
+   "domain": "theater",
+   "name_fa": "جشنواره‌ی بین‌المللی نمایش عروسکی تهران (مبارک)",
+   "name_en": "Tehran International Puppet Theatre Festival",
+   "edition_fa": "دوره‌ی ۲۱",
+   "start": "2026-10-17T20:30:00+00:00",
+   "end": "2026-10-22T20:29:00+00:00",
+   "status": "ended",
+   "source": "https://www.khabaronline.ir/news/2281196/"
+  },
+  {
+   "id": "art-month",
+   "domain": "visual_art",
+   "name_fa": "ماه هنر تهران",
+   "name_en": "Tehran Art Month",
+   "edition_fa": "",
+   "start": "2026-08-20T20:30:00+00:00",
+   "end": "2026-09-11T20:29:00+00:00",
+   "status": "ended",
+   "source": "https://mizehonari.ir/"
+  },
+  {
+   "id": "book-fair",
+   "domain": "design",
+   "name_fa": "نمایشگاه بین‌المللی کتاب تهران",
+   "name_en": "Tehran International Book Fair",
+   "edition_fa": "دوره‌ی ۳۷",
+   "start": "2026-05-12T20:30:00+00:00",
+   "end": "2026-05-23T20:29:00+00:00",
+   "status": "ended",
+   "source": "https://www.mehrnews.com/news/6756584/"
+  },
+  {
+   "id": "tehran-auction",
+   "domain": "visual_art",
+   "name_fa": "حراج تهران",
+   "name_en": "Tehran Auction",
+   "edition_fa": "دوره‌ی ۲۵",
+   "start": "2026-07-12T20:30:00+00:00",
+   "end": "2026-07-13T20:29:00+00:00",
+   "status": "ended",
+   "source": "https://www.artymag.ir/events/7ih2/"
+  }
+ ]
+}

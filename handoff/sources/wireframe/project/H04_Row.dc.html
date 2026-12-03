@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Row</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<dc-import name="H00_Base" hint-size="0,0"></dc-import>
+<div class="row" style="width:362px;height:64px">
+  <div class="bx" style="width:64px;height:64px;border-radius:16px"><svg class="g" style="width:{{iconSize}}px;height:{{iconSize}}px"><use href="{{icon}}"/></svg></div>
+  <div class="col"><div class="p" style="width:{{titleW}}%;height:14px"></div><div class="pl" style="width:50%;height:10px"></div><sc-if value="{{three}}" hint-placeholder-val="{{true}}"><div class="pl" style="width:30%;height:10px"></div></sc-if></div>
+  <svg class="g flip" style="width:18px;height:18px"><use href="#i-chev"/></svg>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"thumb":{"editor":"enum","default":"img","options":["img","spark","pin","user"]},"lines":{"editor":"int","default":3,"min":2,"max":3},"titleW":{"editor":"int","default":70,"min":40,"max":90},"$preview":{"width":362,"height":64}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const t = this.props.thumb ?? 'img';
+    return { icon: '#i-' + t, iconSize: t === 'spark' ? 36 : 28, three: (this.props.lines ?? 3) === 3, titleW: this.props.titleW ?? 70 };
+  }
+}
+</script>
+</body>
+</html>

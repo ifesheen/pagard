@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>D01 فهرست مکان‌ها</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<dc-import name="H00_Base" hint-size="0,0"></dc-import>
+<div class="scr">
+  <dc-import name="H02_AppBar" variant="tab" hint-size="402px,102px"></dc-import>
+  <div class="body" style="padding-top:16px">
+    <div style="display:flex;flex-direction:column;gap:10px"><div class="p" style="width:140px;height:28px"></div><div class="pl" style="width:84px;height:12px"></div></div>
+    <div style="height:48px;border-radius:99px;background:#EEF0F4;display:flex;align-items:center;gap:12px;padding:0 16px"><svg class="g" style="width:20px;height:20px"><use href="#i-search"/></svg><div class="pl" style="width:170px;height:12px;background:#D9DDE5"></div></div>
+    <dc-import name="H03_Chips" count="5" selected="0" hint-size="362px,36px"></dc-import>
+    <div class="cd row" style="padding:12px"><div class="bx" style="width:96px;height:64px;border-radius:16px"><svg class="g" style="width:32px;height:32px"><use href="#i-map"/></svg></div><div class="col"><div class="pl" style="width:96px;height:10px"></div><div class="p" style="width:132px;height:14px"></div></div><svg class="g flip" style="width:18px;height:18px"><use href="#i-chev"/></svg></div>
+    <dc-import name="H05_SecHead" w="72" hint-size="362px,24px"></dc-import>
+    <div style="display:flex;gap:12px;margin-left:-20px;overflow:hidden">
+      <div style="width:300px;flex:none;display:flex;flex-direction:column;gap:10px"><div class="bx" style="height:180px;border-radius:28px"><svg class="g" style="width:52px;height:52px"><use href="#i-img"/></svg></div><div class="pl" style="width:84px;height:10px"></div><div class="p" style="width:180px;height:16px"></div></div>
+      <div style="width:300px;flex:none;display:flex;flex-direction:column;gap:10px"><div class="bx" style="height:180px;border-radius:28px"><svg class="g" style="width:52px;height:52px"><use href="#i-img"/></svg></div><div class="pl" style="width:84px;height:10px"></div><div class="p" style="width:180px;height:16px"></div></div>
+    </div>
+    <dc-import name="H05_SecHead" w="64" hint-size="362px,24px"></dc-import>
+    <dc-import name="H04_Row" thumb="img" lines="2" hint-size="362px,64px"></dc-import>
+  </div>
+  <dc-import name="H01_TabBar" active="1" hint-size="402px,83px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":402,"height":874}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

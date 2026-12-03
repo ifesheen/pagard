@@ -1,0 +1,25 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-21T07:13:03Z"
+ },
+ "title": "Pagard Design System",
+ "namespace": "Pagard",
+ "libraries": [],
+ "sections": {},
+ "groups": [],
+ "assetGroups": {},
+ "blobs": {},
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Claude",
+  "via": "Claude Code",
+  "at": "2026-11-21T07:13:03Z",
+  "note": "Rebuilt for the Minimal Swiss style: tokens in two themes, 15 components, cover, brand book."
+ }
+}

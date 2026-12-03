@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>F02 خبر</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<dc-import name="H00_Base" hint-size="0,0"></dc-import>
+<div class="scr">
+  <dc-import name="H02_AppBar" variant="detail" actionCount="0" hint-size="402px,102px"></dc-import>
+  <div class="body" style="padding-top:8px;gap:14px">
+    <div class="bx" style="height:200px;border-radius:28px"><svg class="g" style="width:60px;height:60px"><use href="#i-img"/></svg></div>
+    <div class="pl" style="width:150px;height:8px"></div>
+    <div style="display:flex;gap:8px"><div class="pd" style="width:64px;height:26px"></div><div class="pl" style="width:84px;height:26px"></div></div>
+    <div style="display:flex;flex-direction:column;gap:10px"><div class="p" style="width:290px;height:24px"></div><div class="p" style="width:160px;height:24px"></div></div>
+    <div style="display:flex;flex-direction:column;gap:8px"><div class="pl" style="width:100%;height:10px"></div><div class="pl" style="width:90%;height:10px"></div></div>
+    <div class="cd" style="padding:4px 16px;display:flex;flex-direction:column">
+      <div class="row" style="padding:14px 0;border-bottom:1.5px solid #E8EAEE;align-items:flex-start"><div class="pd" style="width:8px;height:8px;margin-top:4px"></div><div class="col"><div class="pl" style="width:100%;height:9px;background:#D2D7E0"></div><div class="pl" style="width:70%;height:9px;background:#D2D7E0"></div></div></div>
+      <div class="row" style="padding:14px 0;align-items:flex-start"><div class="pd" style="width:8px;height:8px;margin-top:4px"></div><div class="col"><div class="pl" style="width:100%;height:9px;background:#D2D7E0"></div><div class="pl" style="width:55%;height:9px;background:#D2D7E0"></div></div></div>
+    </div>
+    <dc-import name="H05_SecHead" w="72" hint-size="362px,24px"></dc-import>
+    <dc-import name="H04_Row" thumb="pin" lines="2" hint-size="362px,64px"></dc-import>
+  </div>
+  <dc-import name="H01_TabBar" active="3" hint-size="402px,83px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":402,"height":874}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

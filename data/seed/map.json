@@ -1,0 +1,10 @@
+{
+ "src": "media/map-tehran.jpg",
+ "z": 14,
+ "tx0": 10528,
+ "ty0": 6443,
+ "w": 2304,
+ "h": 2560,
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "attribution_url": "https://www.openstreetmap.org/copyright"
+}

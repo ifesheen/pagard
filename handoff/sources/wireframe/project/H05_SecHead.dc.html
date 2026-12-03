@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>SecHead</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<dc-import name="H00_Base" hint-size="0,0"></dc-import>
+<div style="width:362px;height:24px;display:flex;justify-content:space-between;align-items:center"><div class="p" style="width:{{w}}px;height:18px"></div><div class="pl" style="width:20px;height:12px"></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"w":{"editor":"int","default":96,"min":48,"max":200},"$preview":{"width":362,"height":24}}'>
+class Component extends DCLogic {
+  renderVals() { return { w: this.props.w ?? 96 }; }
+}
+</script>
+</body>
+</html>

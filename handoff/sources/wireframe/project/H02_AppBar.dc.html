@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>AppBar</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<dc-import name="H00_Base" hint-size="0,0"></dc-import>
+<div style="width:402px;height:102px;box-sizing:border-box;padding:62px 20px 0;display:flex;align-items:center;justify-content:space-between;background:#fff">
+  <sc-if value="{{isHome}}" hint-placeholder-val="{{true}}">
+    <div class="p" style="width:72px;height:24px"></div>
+    <div style="display:flex;gap:8px"><div class="ci"><svg class="g" style="width:20px;height:20px"><use href="#i-search"/></svg></div><div class="ci"><svg class="g" style="width:20px;height:20px"><use href="#i-filter"/></svg></div><div class="ci"><div class="p" style="width:18px;height:8px"></div></div></div>
+  </sc-if>
+  <sc-if value="{{isTab}}" hint-placeholder-val="{{false}}">
+    <div class="p" style="width:72px;height:24px"></div>
+    <div class="ci"><div class="p" style="width:18px;height:8px"></div></div>
+  </sc-if>
+  <sc-if value="{{isDetail}}" hint-placeholder-val="{{false}}">
+    <div class="ci"><svg class="g flip" style="width:20px;height:20px"><use href="#i-chevr"/></svg></div>
+    <div style="display:flex;gap:8px"><sc-for list="{{actions}}" as="a" hint-placeholder-count="3"><div class="ci"><svg class="g" style="width:20px;height:20px"><use href="{{a.href}}"/></svg></div></sc-for></div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"variant":{"editor":"enum","default":"home","options":["home","tab","detail"]},"actionCount":{"editor":"int","default":3,"min":0,"max":3},"$preview":{"width":402,"height":102}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const v = this.props.variant ?? 'home';
+    const n = this.props.actionCount ?? 3;
+    const all = ['#i-bell', '#i-bookmark', '#i-share'];
+    return { isHome: v === 'home', isTab: v === 'tab', isDetail: v === 'detail', actions: all.slice(0, n).map((href) => ({ href })) };
+  }
+}
+</script>
+</body>
+</html>

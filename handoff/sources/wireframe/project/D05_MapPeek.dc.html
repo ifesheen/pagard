@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>D05 نقشه با کارت مکان</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<dc-import name="H00_Base" hint-size="0,0"></dc-import>
+<div class="scr">
+  <dc-import name="H02_AppBar" variant="detail" actionCount="0" hint-size="402px,102px"></dc-import>
+  <div class="body" style="padding-top:8px;gap:14px">
+    <div class="p" style="width:120px;height:24px"></div>
+    <div style="position:relative;height:340px;border-radius:22px;background:#E4E7ED;overflow:hidden">
+      <svg width="362" height="340" style="position:absolute;inset:0" aria-hidden="true"><path d="M0 70L120 100L210 50L362 110M40 340L110 220L250 270L362 190M180 0L200 130L150 240L190 340" fill="none" stroke="#D2D7E0" stroke-width="10" stroke-linecap="round"/><circle cx="230" cy="150" r="36" fill="#C9CFDA" opacity=".6"/></svg>
+      <svg class="g dk" style="position:absolute;top:100px;right:90px;width:34px;height:34px"><use href="#i-pin"/></svg>
+      <svg class="g dk" style="position:absolute;top:130px;right:113px;width:42px;height:42px;stroke-width:3.4"><use href="#i-pin"/></svg>
+      <svg class="g" style="position:absolute;top:240px;right:120px;width:34px;height:34px"><use href="#i-pin"/></svg>
+      <svg class="g" style="position:absolute;top:60px;right:270px;width:34px;height:34px"><use href="#i-pin"/></svg>
+      <div style="position:absolute;top:14px;left:14px;display:flex;flex-direction:column;gap:8px"><div class="ci" style="background:#fff"><svg class="g" style="width:20px;height:20px"><use href="#i-plus"/></svg></div><div class="ci" style="background:#fff"><svg class="g" style="width:20px;height:20px"><use href="#i-minus"/></svg></div></div>
+    </div>
+    <div class="cd" style="padding:14px;display:flex;flex-direction:column;gap:14px">
+      <div class="row"><div class="bx" style="width:64px;height:64px;border-radius:16px"><svg class="g" style="width:28px;height:28px"><use href="#i-img"/></svg></div><div class="col"><div class="p" style="width:70%;height:14px"></div><div class="pl" style="width:50%;height:10px"></div></div></div>
+      <div class="pd" style="height:44px;width:100%"></div>
+    </div>
+  </div>
+  <dc-import name="H01_TabBar" active="1" hint-size="402px,83px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":402,"height":874}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

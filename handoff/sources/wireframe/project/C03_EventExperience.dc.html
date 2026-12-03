@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>C03 رویداد تجربه</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<dc-import name="H00_Base" hint-size="0,0"></dc-import>
+<div class="scr">
+  <dc-import name="H02_AppBar" variant="detail" actionCount="3" hint-size="402px,102px"></dc-import>
+  <div class="body" style="padding-top:8px;gap:14px">
+    <div class="bx" style="height:200px;border-radius:28px;position:relative;overflow:hidden"><div style="position:absolute;width:150px;height:150px;border-radius:50%;background:#C9CFDA;top:-40px;right:-40px;opacity:.6"></div><div style="position:absolute;width:90px;height:90px;border-radius:50%;background:#C9CFDA;bottom:-30px;left:-20px;opacity:.5"></div><svg class="g" style="width:84px;height:84px;position:relative"><use href="#i-spark"/></svg></div>
+    <div style="display:flex;gap:8px"><div class="pl" style="width:88px;height:26px"></div></div>
+    <div style="display:flex;flex-direction:column;gap:10px"><div class="p" style="width:270px;height:24px"></div></div>
+    <div style="display:flex;gap:8px;align-items:center"><svg class="g dk" style="width:18px;height:18px"><use href="#i-user"/></svg><div class="pd" style="width:140px;height:12px"></div></div>
+    <div class="cd row" style="padding:12px 14px"><svg class="g dk" style="width:22px;height:22px"><use href="#i-info"/></svg><div class="col"><div class="pl" style="width:100%;height:9px;background:#D2D7E0"></div><div class="pl" style="width:60%;height:9px;background:#D2D7E0"></div></div></div>
+    <div class="cd" style="padding:4px 16px;display:flex;flex-direction:column">
+      <div class="row" style="height:56px;border-bottom:1.5px solid #E8EAEE"><div class="pl" style="width:56px;height:12px;background:#D2D7E0"></div><div class="col"><div class="p" style="width:130px;height:12px"></div></div></div>
+      <div class="row" style="height:56px;border-bottom:1.5px solid #E8EAEE"><div class="pl" style="width:56px;height:12px;background:#D2D7E0"></div><div class="col"><div style="display:flex;gap:8px;align-items:center"><div class="pd" style="width:110px;height:12px"></div><svg class="g" style="width:16px;height:16px"><use href="#i-link"/></svg></div></div></div>
+      <div class="row" style="height:56px;border-bottom:1.5px solid #E8EAEE"><div class="pl" style="width:56px;height:12px;background:#D2D7E0"></div><div class="col"><div class="pl" style="width:110px;height:12px"></div></div></div>
+      <div class="row" style="height:56px"><div class="pl" style="width:56px;height:12px;background:#D2D7E0"></div><div class="col"><div class="pl" style="width:90px;height:12px"></div></div></div>
+    </div>
+  </div>
+  <dc-import name="H01_TabBar" active="0" hint-size="402px,83px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":402,"height":874}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

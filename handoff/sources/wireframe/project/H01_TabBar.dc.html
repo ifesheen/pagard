@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>TabBar</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<dc-import name="H00_Base" hint-size="0,0"></dc-import>
+<div style="width:402px;height:83px;box-sizing:border-box;padding:10px 12px 0;border-top:1.5px solid #EEF0F4;background:#fff;display:flex">
+  <sc-for list="{{tabs}}" as="t" hint-placeholder-count="5">
+    <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px"><div class="{{t.pill}}" style="width:28px;height:28px;border-radius:9px"></div><div class="{{t.pill}}" style="width:36px;height:6px"></div></div>
+  </sc-for>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"active":{"editor":"int","default":0,"min":0,"max":4},"$preview":{"width":402,"height":83}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const names = ['cal', 'bank', 'horn', 'news', 'star'];
+    const a = this.props.active ?? 0;
+    return { tabs: names.map((n, i) => ({ href: '#i-' + n, cls: i === a ? 'g dk' : 'g', pill: i === a ? 'pd' : 'p' })) };
+  }
+}
+</script>
+</body>
+</html>

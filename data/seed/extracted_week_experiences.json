@@ -1,0 +1,3074 @@
+{
+ "_comment": "Tiwall workshop and experience pages, read by agent/scrape_experiences.py.",
+ "source_url": "https://www.tiwall.com/",
+ "source_published": "10 آبان 1405",
+ "context_year": 1405,
+ "events": [
+  {
+   "title_fa": "سبک زندگی با ادبیات (دوره دهم)",
+   "type": "workshop",
+   "venue_name_fa": "موزه تصاویر معاصر - سالن شماره ۱",
+   "venue_address": "خ وصال شیرازی، نرسیده به بلوار کشاورز، بالاتر از ایتالیا، کوچه شیرین بیانی (مریم), پلاک ۵، کافه تاریخ",
+   "date_start_iso": "2026-12-03",
+   "date_end_iso": "2027-02-04",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/zendegibaadabiyat10",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "مدرسه تیاتر مولوی",
+   "type": "workshop",
+   "venue_name_fa": "تالار مولوی",
+   "venue_address": "خیابان انقلاب، ابتدای خیابان شانزده آذر، شماره شانزده، جنب کلینیک دانشگاه تهران، مرکز تئاتر مولوی",
+   "date_start_iso": "2026-12-16",
+   "date_end_iso": "2027-05-20",
+   "disciplines": [
+    "performing_class"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/molavi.school6",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "کارگاه بازیگری جدال با نقش",
+   "type": "workshop",
+   "venue_name_fa": "خانه نمایش مهرگان - سالن ۴",
+   "venue_address": "خیابان انقلاب، خیابان دانشگاه، خیابان وحید نظری، پلاک ۶۰",
+   "date_start_iso": "2026-11-22",
+   "date_end_iso": "2027-02-20",
+   "disciplines": [
+    "performing_class"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/bazigari219",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "کارگاه واگویه‌ای از علم هرمونوتیک",
+   "type": "workshop",
+   "venue_name_fa": "بنیاد آسه‌خوری نون",
+   "venue_address": "خیابان انقلاب، بین چهارراه ولیعصر و خیابان حافظ، خیابان خارک، پایین‌تر از تالار وحدت، کوچه صائب، آسه‌‌خوری نون‎",
+   "date_start_iso": "2026-02-05",
+   "date_end_iso": "2027-03-20",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/falsafeh2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "آکادمی موسیقی",
+   "type": "workshop",
+   "venue_name_fa": "تماشاخانه صحنه آبی",
+   "venue_address": "خیابان ولیعصر بالاتر از چهارراه طالقانی، بعد از کوچه ریاض، پلاک ۱۵۹۵",
+   "date_start_iso": "2026-12-06",
+   "date_end_iso": "2027-01-05",
+   "disciplines": [
+    "performing_class"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/musicacademy",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "بازیگری زمستانه",
+   "type": "workshop",
+   "venue_name_fa": "آموزشگاه هنری دادار",
+   "venue_address": "خیابان ملک، بعد از بیمه تامین اجتماعی، پلاک ۳۲، واحد ۱۲، آموزشگاه هنری دادار",
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2027-02-02",
+   "disciplines": [
+    "performing_class"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/bazigari228",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "آموزش بازیگری",
+   "type": "workshop",
+   "venue_name_fa": "آموزشگاه هنرهای سینمایی هنر ارجمند",
+   "venue_address": "تهران، خیابان دکتر شریعتی، چهرراه بهار شیراز، خیابان کاج، پلاک ۳۹",
+   "date_start_iso": "2026-12-22",
+   "date_end_iso": "2027-08-23",
+   "disciplines": [
+    "performing_class"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/bazigari220",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "ما چگونه ما شدیم و غرب چگونه غرب شد؟ | دوره سوم",
+   "type": "workshop",
+   "venue_name_fa": "موزه تصاویر معاصر - سالن شماره ۱",
+   "venue_address": "خ وصال شیرازی، نرسیده به بلوار کشاورز، بالاتر از ایتالیا، کوچه شیرین بیانی (مریم), پلاک ۵، کافه تاریخ",
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2027-02-05",
+   "disciplines": [],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/ma.gharb3",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "جامع گریم",
+   "type": "workshop",
+   "venue_name_fa": "موسسه فرهنگی هنری کوروش",
+   "venue_address": "میدان فاطمی، ابتدای اتوبان گمنام، تقاطع جهان مهر، پلاک ۱، طبقه ۲، واحد ۲",
+   "date_start_iso": "2026-12-05",
+   "date_end_iso": "2027-02-03",
+   "disciplines": [],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/makeup9",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "کارگاه بیانِ بازی‌گر، تمرینات تخصصی صدا، تنفس و اجرای نمایش‌نامه",
+   "type": "workshop",
+   "venue_name_fa": "موسسه فرهنگی و هنری برگ",
+   "venue_address": "خیابان بهشتی، خیابان قائم مقام فرهانی، کوچه آزادگان، پلاک ۲۲",
+   "date_start_iso": "2026-10-25",
+   "date_end_iso": "2026-12-13",
+   "disciplines": [
+    "performing_class"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/bazigari217",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "بازیگری تئاتر",
+   "type": "workshop",
+   "venue_name_fa": "موسسه فرهنگی هنری کوروش",
+   "venue_address": "میدان فاطمی، ابتدای اتوبان گمنام، تقاطع جهان مهر، پلاک ۱، طبقه ۲، واحد ۲",
+   "date_start_iso": "2026-12-05",
+   "date_end_iso": "2027-02-03",
+   "disciplines": [
+    "performing_class"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/bazigari226",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "کارگاه عملی سناریونویسی و کالبد شکافی فیلمنامه",
+   "type": "workshop",
+   "venue_name_fa": "مجموعه E-ACT - آکادمی",
+   "venue_address": "فرمانیه غربی (لواسانی)، بین خیابان گل و مهدی زاده، مجموعه E-ACT",
+   "date_start_iso": "2026-10-22",
+   "date_end_iso": "2027-03-20",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/filmnamenevisi22",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "کارگاه داستان‌نویسی بر اساس الگوهای پیرنگ",
+   "type": "workshop",
+   "venue_name_fa": "موسسه فرهنگی و هنری برگ",
+   "venue_address": "خیابان بهشتی، خیابان قائم مقام فرهانی، کوچه آزادگان، پلاک ۲۲",
+   "date_start_iso": "2026-12-03",
+   "date_end_iso": "2027-02-04",
+   "disciplines": [],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/nevisandegi32",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "نمایشنامه‌نویسی ۱",
+   "type": "workshop",
+   "venue_name_fa": "موسسه فرهنگی و هنری برگ",
+   "venue_address": "خیابان بهشتی، خیابان قائم مقام فرهانی، کوچه آزادگان، پلاک ۲۲",
+   "date_start_iso": "2026-10-03",
+   "date_end_iso": "2027-03-02",
+   "disciplines": [
+    "performing_class"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/namayshname6",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "کارگاه نمایشنامه‌نویسی با تمرکز بر ساختار و زبان نمایشنامه",
+   "type": "workshop",
+   "venue_name_fa": "تالار مولوی - سالن اصلی",
+   "venue_address": "خیابان انقلاب، ابتدای خیابان شانزده آذر، شماره شانزده، جنب کلینیک دانشگاه تهران، مرکز تئاتر مولوی",
+   "date_start_iso": "2026-08-17",
+   "date_end_iso": "2027-01-01",
+   "disciplines": [
+    "performing_class"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/namayshname8",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "معماری فیلمنامه",
+   "type": "workshop",
+   "venue_name_fa": "ژرفا استودیو",
+   "venue_address": "خیابان امامت، خیابان عبدالعظیمی، بین کوچه زارع و مسعود سعد",
+   "date_start_iso": "2026-10-23",
+   "date_end_iso": "2027-03-11",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/kargah.filmnameh4",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "بازیگری",
+   "type": "workshop",
+   "venue_name_fa": "موسسه فرهنگی هنری کوروش",
+   "venue_address": "میدان فاطمی، ابتدای اتوبان گمنام، تقاطع جهان مهر، پلاک ۱، طبقه ۲، واحد ۲",
+   "date_start_iso": "2026-12-05",
+   "date_end_iso": "2027-02-03",
+   "disciplines": [
+    "performing_class"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/bazigari224",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "برخورد بازیگر با متن و نمایشنامه",
+   "type": "workshop",
+   "venue_name_fa": "مجموعه E-ACT - آکادمی",
+   "venue_address": "فرمانیه غربی (لواسانی)، بین خیابان گل و مهدی زاده، مجموعه E-ACT",
+   "date_start_iso": "2026-09-01",
+   "date_end_iso": "2027-01-30",
+   "disciplines": [
+    "performing_class"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/bazigarba.matn2",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "نقالی و روایت ایرانی",
+   "type": "workshop",
+   "venue_name_fa": "ژرفا استودیو",
+   "venue_address": "خیابان امامت، خیابان عبدالعظیمی، بین کوچه زارع و مسعود سعد",
+   "date_start_iso": "2026-10-23",
+   "date_end_iso": "2027-03-11",
+   "disciplines": [],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/amozeshehnaghali7",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "کارگردانی سینما",
+   "type": "workshop",
+   "venue_name_fa": "موسسه فرهنگی هنری کوروش",
+   "venue_address": "میدان فاطمی، ابتدای اتوبان گمنام، تقاطع جهان مهر، پلاک ۱، طبقه ۲، واحد ۲",
+   "date_start_iso": "2026-12-05",
+   "date_end_iso": "2027-02-03",
+   "disciplines": [
+    "performing_class"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/kargardani28",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "ساخت موسیقی فیلم و تئاتر",
+   "type": "workshop",
+   "venue_name_fa": "مجموعه E-ACT - آکادمی",
+   "venue_address": "فرمانیه غربی (لواسانی)، بین خیابان گل و مهدی زاده، مجموعه E-ACT",
+   "date_start_iso": "2026-10-22",
+   "date_end_iso": "2027-03-20",
+   "disciplines": [
+    "performing_class"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/sakht.musiqifilm",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "فیلمنامه نویسی",
+   "type": "workshop",
+   "venue_name_fa": "موسسه فرهنگی هنری کوروش",
+   "venue_address": "میدان فاطمی، ابتدای اتوبان گمنام، تقاطع جهان مهر، پلاک ۱، طبقه ۲، واحد ۲",
+   "date_start_iso": "2026-12-05",
+   "date_end_iso": "2027-02-03",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/filmnamenevisi23",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "کارگاه از اسطوره تا درام",
+   "type": "workshop",
+   "venue_name_fa": "موسسه فرهنگی و هنری برگ",
+   "venue_address": "خیابان بهشتی، خیابان قائم مقام فرهانی، کوچه آزادگان، پلاک ۲۲",
+   "date_start_iso": "2026-11-24",
+   "date_end_iso": "2027-01-26",
+   "disciplines": [],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/ostureh",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "مدرسه‌ی نوشتنِ دراماتیکِ برگ",
+   "type": "workshop",
+   "venue_name_fa": "موسسه فرهنگی و هنری برگ",
+   "venue_address": "خیابان بهشتی، خیابان قائم مقام فرهانی، کوچه آزادگان، پلاک ۲۲",
+   "date_start_iso": "2026-10-24",
+   "date_end_iso": "2027-10-24",
+   "disciplines": [],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/nevisandegi28",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "جامع فیلمسازی: آزمایشگاه ساخت فیلم",
+   "type": "workshop",
+   "venue_name_fa": "مجموعه E-ACT - آکادمی",
+   "venue_address": "فرمانیه غربی (لواسانی)، بین خیابان گل و مهدی زاده، مجموعه E-ACT",
+   "date_start_iso": "2026-09-02",
+   "date_end_iso": "2027-01-31",
+   "disciplines": [],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.tiwall.com/p/filmsazi11",
+   "source_tier": 2,
+   "notes": "Read from the Tiwall page. Session times and price load by script and are not read; the app says so."
+  },
+  {
+   "title_fa": "تزئین ماگ کیک",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "cooking"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "خودآرایی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "شاتل سواری",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "city_outing"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "پدل برد سواری",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "city_outing"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تجربه جت اسکی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "city_outing"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تجربه غواصی تفریحی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "city_outing"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "کارگاه روابط عاطفی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "کارگاه بازنویسی داستان خویشتن",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "نقاشی روی آینه چوبی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تجربه طراحی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "نقاشی روی باکس چوبی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "نقاشی روی چوب",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تجربه درخت زندگی من",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "بافت میوکی هالوینی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "اکریلیک روی بوم",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت سینی معرق کاشی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "کالیگرافی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت اکسسوری سرامیکی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "pottery"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت زیورآلات چوبی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "مربیگری اوریگامی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-10-31",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تیراندازی با تفنگ و تپانچه",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "city_outing"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت جاشمعی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "پاستل روغنی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "پیش دستی مخصوص تو",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت ماگ سفری سرامیکی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "pottery"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "جاعودی دست ساز",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "pottery"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت ماگ هالوین یا پاییزی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "نقاشی روی بوم",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "آبرنگ و گلدوزی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "چاپ دستی به روش کلاژ دونفره",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "نقاشی روی ماگ شخصی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "کاستوم تیشرت دونفره",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت تابلو با کاشی شکسته",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تجسم (طراحی لباس دستی)",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تابلو هالوویینی با کاشی شکسته",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "کلاژ روی بوم",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت شمع موم عسلی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت شمع مایع",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت شمع شنی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "پاراگلایدر",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-01",
+   "date_end_iso": "2026-11-01",
+   "disciplines": [
+    "city_outing"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "مامان ها ساخت شمع سازی آیس",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "اکسسوری چوبی هالوین",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "زیرلیوانی موزاییکی هالوینی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تجربه گلدوزی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "مجسمه چوبی هالوین",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "سفالگری مادر و کودک",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "pottery"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "کارگاه طرحواره درمانی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "کارگاه سواد رابطه",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "کارگاه شفقت به خود",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تجربه هنردرمانی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "من از تکه‌های ساخته‌شده‌ام",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "نقاشی روی تت بگ",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "آبرنگ متالیک",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "پاستل گچی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت تقویمک",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "دستبند میوکی دونفره",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت دستبند میوکی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "نقاشی روی ظروف با تم هالووین",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "زیرلیوانی موزاییکی بساز",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "نقاشی روی ماگ دونفره",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-02",
+   "date_end_iso": "2026-11-02",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت آباژور سرامیکی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "pottery"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تجربه جاکارتی من",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "شبهای فیلم اورامان",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تجربه چمدان زندگی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ارزیابی اولیه روانشناختی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "روان درمانی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "روان درمانی کودک",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "رنگ آمیزی شمعدان پلی استر",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "بوکمارک آبرنگی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "دکوپاژ روی آینه چوبی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "دکوپاژ جعبه چوبی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت ماگ شخصی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت ماگ شخصی دونفره",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت کانزاشی چوبی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "چوب تراشی با چاقو",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "دکور آرت رنگ امیزی سنگ مصنوعی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "مجسمه سازی و نقش برجسته",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "نقاشی روی سفال",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "pottery"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تجربه ایران سرامیکی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "pottery"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "من بیرونی - من درونی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "شمع دست ساز",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "عطرسازی آلا",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "عطرسازی دونفره آلا",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تور سفر ونلایف",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "city_outing"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "نقاشی روی شمع هالووین",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "رنگ و لعاب",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "pottery"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت گل سرامیکی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "pottery"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت بند عینک",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت ماگ کریسمسی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "سفالگری تجربه لمس آب و خاک",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "pottery"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "سفالگری دونفره",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "pottery"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت جاشمعی و ماگ هالوین",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "سفالگری با چرخ",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "pottery"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "نقاشی بازآفرینی آثار ونگوگ",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت تراول ماگ سرامیکی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "pottery"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت زیرسیگاری سفالی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "pottery"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "سینما کمپ",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "نمایش و نقد فیلم",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "بحث خیلی آزاد انگلیسی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "بردگیم",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "disciplines": [
+    "games_play"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تور سفر ونلایف ارمنستان",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "city_outing"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تجربه سنگنوردی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "city_outing"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "باکس بیسکوئیتی هالووین",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "cooking"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تجربه بوم کیک",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "cooking"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تجربه فرم دهی با دست",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "کارگاه پخت باتوزی چینی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "cooking"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "شمع پینترستی خودت رو بساز",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "نقاشی روی شمع",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "مجسمه سازی با تکنیک پاپیه ماشه",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "نقاشی روی ظرف اکسسوری",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "شخصیت انیمه مورد علاقتو نقاشی کن",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "نقاشی روی آینه",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ویترای (نقاشی روی شیشه)",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "نقاشی بازآفرینی آثار ونگوگ",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "سفالگری با چرخ کودکان",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "pottery"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "سفالگری با دست کودکان",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "pottery"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "نقاشی ماگ شخصی با چرخ و لعاب",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "pottery"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تور سفر آموزشی در طبیعتگردی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "city_outing"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تجربه دریمکچر",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "games_play"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "پانتومیم",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "رویداد پاییزی سرامیک و عکاسی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "pottery"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تجربه سوارکاری",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "city_outing"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "کارائوکه هالووین",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "games_play"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "صابون دستساز گیاهی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت لیپ گلاس و شاین لب",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "بادی اسپلش و شاین بدن",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ساخت رژلب طبیعی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تجربه عطر سازی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "پخت موچی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "cooking"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "پخت بیانگ چینی",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "cooking"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "اولین نقاشی آبرنگ من",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "نقاشی روی توت بگ",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تجربه از تهران تا فشم",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "نقاشی روی کیف پارچه‌ای دونفره",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "کارگاه هنردرمانی خاک و خیال",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "talk_course"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "کاستوم تیشرت",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تجربه روایت من با لباس",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "تجربه جام شطرنج",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "games_play"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "ایستگاه اکنون",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "games_play"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "بازی مافیا",
+   "type": "workshop",
+   "organizer": "اکیپا (ekeepa_art)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-06",
+   "date_end_iso": "2026-11-06",
+   "disciplines": [
+    "games_play"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfKG_pAFyo9/",
+   "source_tier": 1,
+   "notes": "From the organiser's Instagram post 'this week' (@ekeepa_art, posted 31 Oct 2026). The post lists titles by weekday only: no times, prices or venue, which are sent by direct message."
+  },
+  {
+   "title_fa": "سفالگری",
+   "type": "workshop",
+   "organizer": "استودیو نبات (nabat_studio_)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "start_time": "16:00",
+   "disciplines": [
+    "pottery"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "about_fa": "هزینه روی پوستر: ۱٬۳۵۰٬۰۰۰ (واحد پول روی پوستر نوشته نشده).",
+   "source_url": "https://www.instagram.com/p/DfK0zD6MhZy/",
+   "source_tier": 1,
+   "notes": "From the 'ورکشاپ‌های پیش رو' poster by @nabat_studio_ (posted 1 Nov 2026). Date, time and price as printed; venue not on the poster."
+  },
+  {
+   "title_fa": "شکلات‌سازی و پاپسیکل",
+   "type": "workshop",
+   "organizer": "استودیو نبات (nabat_studio_)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-03",
+   "date_end_iso": "2026-11-03",
+   "start_time": "11:00",
+   "disciplines": [
+    "cooking"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "about_fa": "هزینه روی پوستر: ۱٬۶۸۰٬۰۰۰ (واحد پول روی پوستر نوشته نشده).",
+   "source_url": "https://www.instagram.com/p/DfK0zD6MhZy/",
+   "source_tier": 1,
+   "notes": "From the 'ورکشاپ‌های پیش رو' poster by @nabat_studio_ (posted 1 Nov 2026). Date, time and price as printed; venue not on the poster."
+  },
+  {
+   "title_fa": "نقاشی ظروف",
+   "type": "workshop",
+   "organizer": "استودیو نبات (nabat_studio_)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "start_time": "16:00",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "about_fa": "هزینه روی پوستر: ۹۸۰٬۰۰۰ (واحد پول روی پوستر نوشته نشده).",
+   "source_url": "https://www.instagram.com/p/DfK0zD6MhZy/",
+   "source_tier": 1,
+   "notes": "From the 'ورکشاپ‌های پیش رو' poster by @nabat_studio_ (posted 1 Nov 2026). Date, time and price as printed; venue not on the poster."
+  },
+  {
+   "title_fa": "گل‌آرایی",
+   "type": "workshop",
+   "organizer": "استودیو نبات (nabat_studio_)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "start_time": "11:00",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "about_fa": "هزینه روی پوستر: ۱٬۸۵۰٬۰۰۰ (واحد پول روی پوستر نوشته نشده).",
+   "source_url": "https://www.instagram.com/p/DfK0zD6MhZy/",
+   "source_tier": 1,
+   "notes": "From the 'ورکشاپ‌های پیش رو' poster by @nabat_studio_ (posted 1 Nov 2026). Date, time and price as printed; venue not on the poster."
+  },
+  {
+   "title_fa": "نقاشی آینه",
+   "type": "workshop",
+   "organizer": "استودیو نبات (nabat_studio_)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-04",
+   "date_end_iso": "2026-11-04",
+   "start_time": "16:00",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "about_fa": "هزینه روی پوستر: ۱٬۵۸۰٬۰۰۰ (واحد پول روی پوستر نوشته نشده).",
+   "source_url": "https://www.instagram.com/p/DfK0zD6MhZy/",
+   "source_tier": 1,
+   "notes": "From the 'ورکشاپ‌های پیش رو' poster by @nabat_studio_ (posted 1 Nov 2026). Date, time and price as printed; venue not on the poster."
+  },
+  {
+   "title_fa": "عطرسازی",
+   "type": "workshop",
+   "organizer": "استودیو نبات (nabat_studio_)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "start_time": "13:00",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "about_fa": "هزینه روی پوستر: ۱٬۵۸۰٬۰۰۰ (واحد پول روی پوستر نوشته نشده).",
+   "source_url": "https://www.instagram.com/p/DfK0zD6MhZy/",
+   "source_tier": 1,
+   "notes": "From the 'ورکشاپ‌های پیش رو' poster by @nabat_studio_ (posted 1 Nov 2026). Date, time and price as printed; venue not on the poster."
+  },
+  {
+   "title_fa": "نقاشی روی ظروف",
+   "type": "workshop",
+   "organizer": "استودیو نبات (nabat_studio_)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "start_time": "17:00",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "about_fa": "هزینه روی پوستر: ۹۸۰٬۰۰۰ (واحد پول روی پوستر نوشته نشده).",
+   "source_url": "https://www.instagram.com/p/DfK0zD6MhZy/",
+   "source_tier": 1,
+   "notes": "From the 'ورکشاپ‌های پیش رو' poster by @nabat_studio_ (posted 1 Nov 2026). Date, time and price as printed; venue not on the poster."
+  },
+  {
+   "title_fa": "نقاشی روی شمع",
+   "type": "workshop",
+   "organizer": "استودیو نبات (nabat_studio_)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "start_time": "17:00",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "about_fa": "هزینه روی پوستر: ۱٬۱۵۰٬۰۰۰ (واحد پول روی پوستر نوشته نشده).",
+   "source_url": "https://www.instagram.com/p/DfK0zD6MhZy/",
+   "source_tier": 1,
+   "notes": "From the 'ورکشاپ‌های پیش رو' poster by @nabat_studio_ (posted 1 Nov 2026). Date, time and price as printed; venue not on the poster."
+  },
+  {
+   "title_fa": "نقاشی روی توت بگ",
+   "type": "workshop",
+   "organizer": "استودیو نبات (nabat_studio_)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-07",
+   "date_end_iso": "2026-11-07",
+   "start_time": "17:00",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "about_fa": "هزینه روی پوستر: ۱٬۶۸۰٬۰۰۰ (واحد پول روی پوستر نوشته نشده).",
+   "source_url": "https://www.instagram.com/p/DfK0zD6MhZy/",
+   "source_tier": 1,
+   "notes": "From the 'ورکشاپ‌های پیش رو' poster by @nabat_studio_ (posted 1 Nov 2026). Date, time and price as printed; venue not on the poster."
+  },
+  {
+   "title_fa": "رژ لب‌سازی",
+   "type": "workshop",
+   "organizer": "استودیو نبات (nabat_studio_)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-07",
+   "date_end_iso": "2026-11-07",
+   "start_time": "16:00",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "about_fa": "هزینه روی پوستر: ۱٬۶۸۰٬۰۰۰ (واحد پول روی پوستر نوشته نشده).",
+   "source_url": "https://www.instagram.com/p/DfK0zD6MhZy/",
+   "source_tier": 1,
+   "notes": "From the 'ورکشاپ‌های پیش رو' poster by @nabat_studio_ (posted 1 Nov 2026). Date, time and price as printed; venue not on the poster."
+  },
+  {
+   "title_fa": "شمع دسری و نوشیدنی",
+   "type": "workshop",
+   "organizer": "استودیو نبات (nabat_studio_)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-08",
+   "date_end_iso": "2026-11-08",
+   "start_time": "17:00",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "about_fa": "هزینه روی پوستر: ۱٬۵۸۰٬۰۰۰ (واحد پول روی پوستر نوشته نشده).",
+   "source_url": "https://www.instagram.com/p/DfK0zD6MhZy/",
+   "source_tier": 1,
+   "notes": "From the 'ورکشاپ‌های پیش رو' poster by @nabat_studio_ (posted 1 Nov 2026). Date, time and price as printed; venue not on the poster."
+  },
+  {
+   "title_fa": "تابلو لیبان آرت",
+   "type": "workshop",
+   "organizer": "استودیو نبات (nabat_studio_)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-08",
+   "date_end_iso": "2026-11-08",
+   "start_time": "12:00",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "about_fa": "هزینه روی پوستر: ۲٬۵۵۰٬۰۰۰ (واحد پول روی پوستر نوشته نشده).",
+   "source_url": "https://www.instagram.com/p/DfK0zD6MhZy/",
+   "source_tier": 1,
+   "notes": "From the 'ورکشاپ‌های پیش رو' poster by @nabat_studio_ (posted 1 Nov 2026). Date, time and price as printed; venue not on the poster."
+  },
+  {
+   "title_fa": "شمع‌سازی لیوانی",
+   "type": "workshop",
+   "organizer": "استودیوی هنری راوا (ravaartstudio)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "hours": "11:00-14:00",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfNJK3rEQ8D/",
+   "source_tier": 1,
+   "notes": "From the 'Thursday Workshops' carousel by @ravaartstudio (posted 1 Nov 2026). The tiramisu slide prints 13 Aban next to 'Thursday'; the caption says Thursday, so 14 Aban is used. Price and venue are not in the post."
+  },
+  {
+   "title_fa": "ساخت گل لیلیوم (پیپ پاکنی)",
+   "type": "workshop",
+   "organizer": "استودیوی هنری راوا (ravaartstudio)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "hours": "11:00-14:00",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfNJK3rEQ8D/",
+   "source_tier": 1,
+   "notes": "From the 'Thursday Workshops' carousel by @ravaartstudio (posted 1 Nov 2026). The tiramisu slide prints 13 Aban next to 'Thursday'; the caption says Thursday, so 14 Aban is used. Price and venue are not in the post."
+  },
+  {
+   "title_fa": "تیرامیسو شکلاتی",
+   "type": "workshop",
+   "organizer": "استودیوی هنری راوا (ravaartstudio)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "hours": "16:00-18:00",
+   "disciplines": [
+    "cooking"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfNJK3rEQ8D/",
+   "source_tier": 1,
+   "notes": "From the 'Thursday Workshops' carousel by @ravaartstudio (posted 1 Nov 2026). The tiramisu slide prints 13 Aban next to 'Thursday'; the caption says Thursday, so 14 Aban is used. Price and venue are not in the post."
+  },
+  {
+   "title_fa": "آبرنگ با تم پاییزی",
+   "type": "workshop",
+   "organizer": "استودیوی هنری راوا (ravaartstudio)",
+   "venue_name_fa": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-05",
+   "date_end_iso": "2026-11-05",
+   "hours": "15:00-18:00",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "domain_hint": "experience",
+   "participants": [],
+   "source_url": "https://www.instagram.com/p/DfNJK3rEQ8D/",
+   "source_tier": 1,
+   "notes": "From the 'Thursday Workshops' carousel by @ravaartstudio (posted 1 Nov 2026). The tiramisu slide prints 13 Aban next to 'Thursday'; the caption says Thursday, so 14 Aban is used. Price and venue are not in the post."
+  }
+ ]
+}
