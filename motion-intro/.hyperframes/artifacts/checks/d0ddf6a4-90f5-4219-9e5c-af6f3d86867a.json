@@ -1,0 +1,1050 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 8,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_cold_seek_hidden_fromto_missing_reveal",
+        "severity": "error",
+        "message": "\"#s2\" starts hidden, but its gsap.fromTo() makes it visible only in the from-vars and omits opacity/autoAlpha from the destination. Cold render workers restore the hidden authored state, so the encoded element can stay invisible even when sequential snapshots look correct.",
+        "selector": "#s2",
+        "dataAttributes": {},
+        "sourceFile": "./motion-intro/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `opacity: 1` (or `autoAlpha: 1`) to the destination vars for \"#s2\" so every seek path establishes the visible end state explicitly."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "Track 2 has 6 timed elements in this HTML file. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "./motion-intro/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"hook\"> is a timeline element that contains nested <div id=\"dots\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#hook",
+        "dataAttributes": {},
+        "sourceFile": "./motion-intro/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"hook\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c1\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c1",
+        "dataAttributes": {},
+        "sourceFile": "./motion-intro/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c2\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c2",
+        "dataAttributes": {},
+        "sourceFile": "./motion-intro/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c3\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c3",
+        "dataAttributes": {},
+        "sourceFile": "./motion-intro/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c4\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c4",
+        "dataAttributes": {},
+        "sourceFile": "./motion-intro/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c5\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c5",
+        "dataAttributes": {},
+        "sourceFile": "./motion-intro/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c5\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"c6\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#c6",
+        "dataAttributes": {},
+        "sourceFile": "./motion-intro/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"c6\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 9,
+    "infoCount": 6,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 26.333,
+        "selector": "#sbL > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 264,
+          "top": 446.5,
+          "right": 308.33,
+          "bottom": 483.5,
+          "width": 44.33,
+          "height": 37
+        },
+        "containerSelector": "#sbD > span:nth-of-type(1)",
+        "text": "9:41",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 264,
+          "y": 446.5,
+          "width": 44.33,
+          "height": 37
+        },
+        "firstSeen": 25.068,
+        "lastSeen": 31.6,
+        "occurrences": 40,
+        "heldMs": 6532,
+        "times": [
+          25.068,
+          25.245,
+          25.421,
+          25.598,
+          25.774,
+          25.951,
+          26.127,
+          26.304,
+          26.333,
+          26.48,
+          26.657,
+          26.834,
+          27.01,
+          27.187,
+          27.363,
+          27.54,
+          27.716,
+          27.893,
+          28.069,
+          28.246,
+          28.422,
+          28.599,
+          28.775,
+          28.952,
+          29.128,
+          29.305,
+          29.482,
+          29.658,
+          29.835,
+          29.844,
+          30.011,
+          30.188,
+          30.364,
+          30.541,
+          30.717,
+          30.894,
+          31.07,
+          31.247,
+          31.423,
+          31.6
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 1.756,
+        "selector": "#s2",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -480,
+          "top": 1590,
+          "right": 200,
+          "bottom": 3012,
+          "width": 680,
+          "height": 1422
+        },
+        "containerSelector": "#screen",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 200,
+          "top": 1534,
+          "right": 880,
+          "bottom": 3012,
+          "width": 680,
+          "height": 1478
+        },
+        "overflow": {
+          "left": 680
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -480,
+          "y": 1590,
+          "width": 680,
+          "height": 1422
+        },
+        "firstSeen": 1.756,
+        "lastSeen": 5.267,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          1.756,
+          5.267
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 1.756,
+        "selector": "#p2",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -480,
+          "top": 1590,
+          "right": 200,
+          "bottom": 4161.14,
+          "width": 680,
+          "height": 2571.14
+        },
+        "containerSelector": "#s2",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -480,
+          "top": 1590,
+          "right": 200,
+          "bottom": 3012,
+          "width": 680,
+          "height": 1422
+        },
+        "overflow": {
+          "bottom": 1149.14
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "p2",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -480,
+          "y": 1590,
+          "width": 680,
+          "height": 2571.14
+        },
+        "firstSeen": 1.756,
+        "lastSeen": 29.844,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          1.756,
+          5.267,
+          8.778,
+          12.289,
+          15.8,
+          19.311,
+          22.822,
+          26.333,
+          29.844
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "warning",
+        "time": 1.756,
+        "selector": "#p1",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 200,
+          "top": 1590,
+          "right": 880,
+          "bottom": 7679.55,
+          "width": 680,
+          "height": 6089.55
+        },
+        "containerSelector": "#s1",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 200,
+          "top": 1590,
+          "right": 880,
+          "bottom": 3012,
+          "width": 680,
+          "height": 1422
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "p1",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 200,
+          "y": 1590,
+          "width": 680,
+          "height": 6089.55
+        },
+        "firstSeen": 1.756,
+        "lastSeen": 29.844,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          1.756,
+          5.267,
+          8.778,
+          12.289,
+          15.8,
+          19.311,
+          22.822,
+          26.333,
+          29.844
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 8.778,
+        "selector": "#p1",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 400,
+          "top": -490,
+          "right": 1080,
+          "bottom": 5599.55,
+          "width": 680,
+          "height": 6089.55
+        },
+        "containerSelector": "#s1",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 400,
+          "top": 490,
+          "right": 1080,
+          "bottom": 1912,
+          "width": 680,
+          "height": 1422
+        },
+        "overflow": {
+          "top": 980,
+          "bottom": 3687.55
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "p1",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 400,
+          "y": -490,
+          "width": 680,
+          "height": 6089.55
+        },
+        "firstSeen": 1.756,
+        "lastSeen": 29.844,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          1.756,
+          5.267,
+          8.778,
+          12.289,
+          15.8,
+          19.311,
+          22.822,
+          26.333,
+          29.844
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 8.778,
+        "selector": "#s1",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 400,
+          "top": 490,
+          "right": 1080,
+          "bottom": 1912,
+          "width": 680,
+          "height": 1422
+        },
+        "containerSelector": "#screen",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 200,
+          "top": 434,
+          "right": 880,
+          "bottom": 1912,
+          "width": 680,
+          "height": 1478
+        },
+        "overflow": {
+          "right": 200
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 400,
+          "y": 490,
+          "width": 680,
+          "height": 1422
+        },
+        "firstSeen": 8.778,
+        "lastSeen": 29.844,
+        "occurrences": 7,
+        "heldMs": 0,
+        "times": [
+          8.778,
+          12.289,
+          15.8,
+          19.311,
+          22.822,
+          26.333,
+          29.844
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "warning",
+        "time": 15.8,
+        "selector": "#p3",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 200,
+          "top": -1007.81,
+          "right": 880,
+          "bottom": 4836.45,
+          "width": 680,
+          "height": 5844.27
+        },
+        "containerSelector": "#s3",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 200,
+          "top": 490,
+          "right": 880,
+          "bottom": 1912,
+          "width": 680,
+          "height": 1422
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "p3",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 200,
+          "y": -1007.81,
+          "width": 680,
+          "height": 5844.27
+        },
+        "firstSeen": 15.8,
+        "lastSeen": 29.844,
+        "occurrences": 5,
+        "heldMs": 0,
+        "times": [
+          15.8,
+          19.311,
+          22.822,
+          26.333,
+          29.844
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 22.822,
+        "selector": "#p3",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 200,
+          "top": -1010,
+          "right": 880,
+          "bottom": 4834.27,
+          "width": 680,
+          "height": 5844.27
+        },
+        "containerSelector": "#s3",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 200,
+          "top": 490,
+          "right": 880,
+          "bottom": 1912,
+          "width": 680,
+          "height": 1422
+        },
+        "overflow": {
+          "top": 1500,
+          "bottom": 2922.27
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "p3",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 200,
+          "y": -1010,
+          "width": 680,
+          "height": 5844.27
+        },
+        "firstSeen": 15.8,
+        "lastSeen": 29.844,
+        "occurrences": 5,
+        "heldMs": 0,
+        "times": [
+          15.8,
+          19.311,
+          22.822,
+          26.333,
+          29.844
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 22.822,
+        "selector": "#p4",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 200,
+          "top": 490,
+          "right": 880,
+          "bottom": 1968.41,
+          "width": 680,
+          "height": 1478.41
+        },
+        "containerSelector": "#s4",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 200,
+          "top": 490,
+          "right": 880,
+          "bottom": 1912,
+          "width": 680,
+          "height": 1422
+        },
+        "overflow": {
+          "bottom": 56.41
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "p4",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 200,
+          "y": 490,
+          "width": 680,
+          "height": 1478.41
+        },
+        "firstSeen": 19.311,
+        "lastSeen": 29.844,
+        "occurrences": 4,
+        "heldMs": 0,
+        "times": [
+          19.311,
+          22.822,
+          26.333,
+          29.844
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 26.333,
+        "selector": "#p5",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 200,
+          "top": -410,
+          "right": 880,
+          "bottom": 2132.38,
+          "width": 680,
+          "height": 2542.38
+        },
+        "containerSelector": "#s5",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 200,
+          "top": 490,
+          "right": 880,
+          "bottom": 1912,
+          "width": 680,
+          "height": 1422
+        },
+        "overflow": {
+          "top": 900,
+          "bottom": 220.38
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "p5",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 200,
+          "y": -410,
+          "width": 680,
+          "height": 2542.38
+        },
+        "firstSeen": 22.822,
+        "lastSeen": 29.844,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          22.822,
+          26.333,
+          29.844
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 1.756,
+        "selector": "#screen",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 200,
+          "top": 1534,
+          "right": 880,
+          "bottom": 3012,
+          "width": 680,
+          "height": 1478
+        },
+        "containerSelector": "#root",
+        "text": "9:41 9:41",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 1092
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 200,
+          "y": 1534,
+          "width": 680,
+          "height": 1478
+        },
+        "firstSeen": 1.756,
+        "lastSeen": 29.844,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          1.756,
+          19.311,
+          29.844
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 1.756,
+        "selector": "#frame",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 186,
+          "top": 1520,
+          "right": 894,
+          "bottom": 3026,
+          "width": 708,
+          "height": 1506
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 1106
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 186,
+          "y": 1520,
+          "width": 708,
+          "height": 1506
+        },
+        "firstSeen": 1.756,
+        "lastSeen": 29.844,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          1.756,
+          19.311,
+          29.844
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 5.267,
+        "selector": "#s2",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -480,
+          "top": 490,
+          "right": 200,
+          "bottom": 1912,
+          "width": 680,
+          "height": 1422
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 480
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -480,
+          "y": 490,
+          "width": 680,
+          "height": 1422
+        },
+        "firstSeen": 5.267,
+        "lastSeen": 5.267,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.267
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 26.333,
+        "selector": "#sbL > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 264,
+          "top": 446.5,
+          "right": 308.33,
+          "bottom": 483.5,
+          "width": 44.33,
+          "height": 37
+        },
+        "containerSelector": "#sbD",
+        "text": "9:41",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 31.6
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 264,
+          "y": 446.5,
+          "width": 44.33,
+          "height": 37
+        },
+        "firstSeen": 26.333,
+        "lastSeen": 29.844,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          26.333,
+          29.844
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 29.844,
+        "selector": "#sbD > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 264,
+          "top": 1746.5,
+          "right": 308.33,
+          "bottom": 1783.5,
+          "width": 44.33,
+          "height": 37
+        },
+        "containerSelector": "#end",
+        "text": "9:41",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 31.6
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 264,
+          "y": 1746.5,
+          "width": 44.33,
+          "height": 37
+        },
+        "firstSeen": 29.844,
+        "lastSeen": 29.844,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          29.844
+        ]
+      },
+      {
+        "code": "canvas_covered",
+        "severity": "info",
+        "time": 29.844,
+        "selector": "#bg",
+        "message": "An opaque element covers the canvas above every other visible clip, so the frame shows only it.",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "fixHint": "Move the full-frame element below the content (earlier in the DOM or a lower z-index / track), or mark a deliberate full-frame card with data-layout-allow-occlusion.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "firstSeen": 29.844,
+        "lastSeen": 29.844,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          29.844
+        ]
+      }
+    ],
+    "duration": 31.6,
+    "samples": [
+      1.756,
+      5.267,
+      8.778,
+      12.289,
+      15.8,
+      19.311,
+      22.822,
+      26.333,
+      29.844
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 16,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.756,
+      8.778,
+      15.8,
+      22.822,
+      29.844
+    ],
+    "checked": 17,
+    "passed": 17
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"9:41\" at 24 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "9:41",
+        "selector": "#sbL > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 264,
+          "y": 1546.5,
+          "width": 44.33,
+          "height": 37
+        },
+        "time": 0,
+        "times": [
+          0,
+          25.105
+        ],
+        "fontPx": 24,
+        "floorPx": 28,
+        "seconds": 17.986,
+        "elements": [
+          {
+            "selector": "#sbL > span:nth-of-type(1)",
+            "text": "9:41",
+            "fontPx": 24,
+            "time": 0,
+            "seconds": 17.986
+          },
+          {
+            "selector": "#sbD > span:nth-of-type(1)",
+            "text": "9:41",
+            "fontPx": 24,
+            "time": 25.105,
+            "seconds": 6.495
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 253
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

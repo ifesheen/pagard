@@ -1,0 +1,89 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1920, height=1080"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Estedad";src:url("assets/fonts/estedad-arabic-wght-normal.woff2") format("woff2");font-weight:100 900;unicode-range:U+0600-06FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Estedad";src:url("assets/fonts/estedad-latin-wght-normal.woff2") format("woff2");font-weight:100 900;unicode-range:U+0000-00FF,U+2000-206F}
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Estedad",sans-serif}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#F4F6FD}
+#root{position:relative;width:1920px;height:1080px;overflow:hidden;direction:rtl;color:#0B0B0F}
+#cam{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.sc{position:absolute;top:0;width:1920px;height:1080px}
+#sc0{left:0}#sc1{left:-1920px}#sc2{left:-3840px}#sc3{left:-5760px}#sc4{left:-7680px;background:#3452FF}
+.bg3{position:absolute;inset:0;background:#F4F6FD}
+.t{position:absolute;font-weight:800;line-height:1.6;white-space:nowrap}
+.w{display:inline-block;opacity:0}
+.blue{color:#3452FF}
+.k{position:absolute;font-size:36px;font-weight:600;color:#575A70;line-height:1.8;opacity:0}
+.dots{position:absolute;left:900px;top:240px;width:120px;height:70px}
+.dots i{position:absolute;width:28px;height:28px;border-radius:50%;background:#3452FF;transform:scale(0)}
+.dots i:nth-child(1){left:80px;top:40px}.dots i:nth-child(2){left:46px;top:20px}.dots i:nth-child(3){left:12px;top:0;background:#FF6A4D}
+.ph{position:absolute;border-radius:64px;background:#fff;border:12px solid #0B0B0F;overflow:hidden;box-shadow:0 50px 90px rgba(30,42,120,.24)}
+.ph .st{position:absolute;left:0;right:0;top:0;height:44px;background:#fff;z-index:2}
+.ph .st b{position:absolute;left:50%;top:10px;width:30%;height:28px;margin-left:-15%;border-radius:20px;background:#000}
+.ph img{position:absolute;left:0;top:44px;width:100%;display:block}
+.ph.n,.ph.n .st{background:#0B0B0F}.ph.n{border-color:#26272F}
+.rule{position:absolute;height:3px;background:#0B0B0F;transform-origin:100% 50%;transform:scaleX(0)}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="20" data-width="1920" data-height="1080">
+<div id="cam" data-layout-allow-overflow>
+  <div id="sc0" class="sc" data-layout-allow-overflow>
+    <div class="dots"><i></i><i></i><i></i></div>
+    <div id="h1" class="t" style="right:0;left:0;text-align:center;top:360px;font-size:104px"><span class="w">ده</span> <span class="w">تا</span> <span class="w">پیج،</span> <span class="w">برای</span> <span class="w">یک</span> <span class="w">آخر</span> <span class="w">هفته؟</span></div>
+    <div id="h2" class="t blue" style="right:0;left:0;text-align:center;top:540px;font-size:140px"><span class="w">یک‌جا</span> <span class="w">ببین.</span></div>
+  </div>
+  <div id="sc1" class="sc" data-layout-allow-overflow>
+    <div class="k" id="k1" style="right:160px;top:340px">این هفته</div>
+    <div id="a1" class="t" style="right:160px;top:420px;font-size:112px"><span class="w">این</span> <span class="w">هفته</span><br><span class="w blue">کجا</span> <span class="w blue">بریم؟</span></div>
+    <div class="rule" id="r1" style="right:160px;top:760px;width:640px"></div>
+    <div class="k" id="k1b" style="right:160px;top:790px">الان باز، رو به پایان، در راه</div>
+    <div class="ph" id="p1" style="left:360px;top:70px;width:456px;height:960px" data-layout-allow-overflow><div class="st"><b></b></div><img id="p1i" src="assets/f-home-light.jpg" alt=""><img src="assets/tab-home-light.png" alt="" style="top:auto;bottom:0;z-index:3"></div>
+  </div>
+  <div id="sc2" class="sc" data-layout-allow-overflow>
+    <div id="a2" class="t" style="right:0;left:0;text-align:center;top:60px;font-size:88px"><span class="w">نقشه،</span> <span class="w">مکان‌ها</span> <span class="w">و</span> <span class="w blue">مسابقه‌ها</span></div>
+    <div class="ph p3" id="q1" style="left:380px;top:280px;width:380px;height:800px" data-layout-allow-overflow><div class="st"><b></b></div><img src="assets/calls-light.jpg" alt=""></div>
+    <div class="ph p3" id="q3" style="left:1160px;top:280px;width:380px;height:800px" data-layout-allow-overflow><div class="st"><b></b></div><img src="assets/places-light.jpg" alt=""></div>
+    <div class="ph p3" id="q2" style="left:750px;top:250px;width:420px;height:884px" data-layout-allow-overflow><div class="st"><b></b></div><img src="assets/map-light.jpg" alt=""></div>
+  </div>
+  <div id="sc3" class="sc" data-layout-allow-overflow>
+    <div class="bg3" id="night" style="background:#0B0B0F;clip-path:circle(0px at 700px 200px)"></div>
+    <div class="ph" id="d1" style="left:200px;top:90px;width:430px;height:905px" data-layout-allow-overflow><div class="st"><b></b></div><img src="assets/home-light.jpg" alt=""></div>
+    <div class="ph n" id="d2" style="left:680px;top:90px;width:430px;height:905px" data-layout-allow-overflow><div class="st"><b></b></div><img src="assets/home-dark.jpg" alt=""></div>
+    <div id="a3" class="t" style="right:180px;top:400px;font-size:120px;color:#fff"><span class="w">روز</span> <span class="w">و</span> <span class="w" style="color:#7088FF">شب</span></div>
+    <div class="k" id="k3" style="right:180px;top:620px;color:#B9BAC6">فارسی اول، روی آیفون</div>
+  </div>
+  <div id="sc4" class="sc" data-layout-allow-overflow>
+    <img id="logo" src="assets/pagard-logo-fa-light.svg" alt="پاگرد" style="position:absolute;left:660px;top:260px;width:600px;opacity:0">
+    <div id="a4" class="t" style="right:0;left:0;text-align:center;top:700px;font-size:58px;color:#fff"><span class="w">راهنمای</span> <span class="w">هفتگی</span> <span class="w">هنر</span> <span class="w">و</span> <span class="w">تجربه‌ی</span> <span class="w">تهران</span></div>
+  </div>
+</div>
+<audio id="music" src="assets/music6.m4a" data-start="0" data-duration="20" data-track-index="9" data-volume="0.85"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+const IN = "expo.out";
+const words = (sel, at, step = .08) => tl.fromTo(sel + " .w", { opacity: 0, y: 42 }, { opacity: 1, y: 0, duration: .6, ease: IN, stagger: step }, at);
+const kick = (sel, at) => tl.fromTo(sel, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .5, ease: IN }, at);
+// camera: one move per section, landing on the bar; scenes sit to the left, so the world slides right
+[[3.55, 1920], [7.55, 3840], [11.55, 5760], [15.55, 7680]].forEach(([t, x]) => tl.to("#cam", { x, duration: .65, ease: "power4.inOut" }, t));
+tl.to(".dots i", { scale: 1, duration: .45, ease: "back.out(2.2)", stagger: .14 }, .1);
+words("#h1", .35, .09); words("#h2", 2.0, .14);
+kick("#k1", 4.1); words("#a1", 4.2, .1);
+tl.to("#r1", { scaleX: 1, duration: .8, ease: IN }, 4.7); kick("#k1b", 5.0);
+tl.fromTo("#p1", { y: 220, rotate: -4 }, { y: 0, rotate: 0, duration: 1.0, ease: IN }, 3.9)
+  .to("#p1i", { y: -560, duration: 2.0, ease: "power2.inOut" }, 5.4);
+words("#a2", 8.15, .09);
+tl.fromTo("#q2", { y: 560 }, { y: 0, duration: .9, ease: IN }, 8.0)
+  .fromTo("#q1", { y: 700, x: 340, rotate: 0 }, { y: 0, x: 0, rotate: -7, duration: 1.1, ease: IN }, 8.25)
+  .fromTo("#q3", { y: 700, x: -360, rotate: 0 }, { y: 0, x: 0, rotate: 7, duration: 1.1, ease: IN }, 8.35)
+  .to(".p3", { y: -50, duration: 1.8, ease: "sine.inOut" }, 9.6);
+tl.fromTo("#d1", { y: 260 }, { y: 0, duration: .9, ease: IN }, 11.95)
+  .fromTo("#d2", { y: 420 }, { y: 0, duration: 1.0, ease: IN }, 12.1)
+  .to("#night", { clipPath: "circle(2400px at 700px 200px)", duration: 1.1, ease: "power2.inOut" }, 12.7);
+words("#a3", 13.2, .12); kick("#k3", 13.8);
+tl.fromTo("#logo", { opacity: 0, scale: .82 }, { opacity: 1, scale: 1, duration: .9, ease: "back.out(1.5)" }, 16.05);
+words("#a4", 16.8, .08);
+tl.to("#logo", { scale: 1.04, duration: 3.0, ease: "none" }, 16.95);
+window.__timelines["main"] = tl;
+</script>
+</body></html>

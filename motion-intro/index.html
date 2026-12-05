@@ -1,0 +1,126 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Estedad";src:url("assets/fonts/estedad-arabic-wght-normal.woff2") format("woff2");font-weight:100 900;unicode-range:U+0600-06FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Estedad";src:url("assets/fonts/estedad-latin-wght-normal.woff2") format("woff2");font-weight:100 900;unicode-range:U+0000-00FF,U+2000-206F}
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Estedad",sans-serif}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#F3F5FB}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;direction:rtl;color:#0B0B0F;--blue:#3452FF;--coral:#FF6A4D;--ink:#0B0B0F}
+#bg{position:absolute;inset:0;background:#F3F5FB}
+#bgN{position:absolute;inset:0;background:#0B0B0F;opacity:0}
+/* hook */
+#hook{position:absolute;inset:0;z-index:5}
+.hl{position:absolute;left:0;right:0;text-align:center;font-size:96px;font-weight:800;line-height:1.3;opacity:0}
+#h1{top:700px}#h2{top:840px;color:var(--blue)}
+#dots{position:absolute;left:50%;top:560px;width:120px;height:70px;margin-left:-60px}
+#dots i{position:absolute;width:26px;height:26px;border-radius:50%;background:var(--blue);transform:scale(0)}
+#dots i:nth-child(1){left:82px;top:40px}#dots i:nth-child(2){left:48px;top:20px}#dots i:nth-child(3){left:14px;top:0;background:var(--coral)}
+/* captions */
+.cap{position:absolute;left:0;right:0;top:150px;height:220px;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+.cap .k{font-size:30px;font-weight:600;color:#575A70;opacity:0}
+.cap .t{font-size:62px;font-weight:800;line-height:1.3;text-align:center;opacity:0}
+.cap .t b{color:var(--blue)}
+#c6 .t,#c6 .k{color:#fff}#c6 .t b{color:#7088FF}
+/* phone */
+#phone{position:absolute;left:186px;top:420px;width:708px;height:1506px;z-index:4;transform-origin:50% 40%}
+#frame{position:absolute;inset:0;border:14px solid #0C0C10;border-radius:96px;box-shadow:0 0 0 2px #2E2F38,0 50px 110px rgba(40,52,140,.25);z-index:5}
+#screen{position:absolute;left:14px;top:14px;width:680px;height:1478px;border-radius:82px;overflow:hidden;background:#fff;z-index:2}
+#isl{position:absolute;left:274px;top:36px;width:160px;height:46px;border-radius:23px;background:#000;z-index:8}
+.sb{position:absolute;height:56px;left:0;right:0;top:0;z-index:7;display:flex;justify-content:space-between;align-items:center;padding:6px 64px 0;direction:ltr;font-size:28px;font-weight:600}
+#sbL{background:#fff;color:#0B0B0F}#sbD{background:#0B0B0F;color:#fff;opacity:0}
+.sb i{display:inline-block;width:40px;height:18px;border:2.5px solid currentColor;border-radius:6px;position:relative}
+.sb i::after{content:"";position:absolute;left:2px;top:2px;bottom:2px;width:24px;background:currentColor;border-radius:2px}
+.s{position:absolute;left:0;top:56px;width:680px;height:1422px;overflow:hidden;background:#fff}
+.s img.pg{position:absolute;left:0;top:0;width:680px;display:block}
+.s img.tb{position:absolute;left:0;bottom:0;width:680px;display:block}
+#s2,#s3,#s4,#s5{opacity:0}#s6{background:#0B0B0F;clip-path:circle(0px at 66px 52px)}
+#shade{position:absolute;inset:0;background:#0B0B0F;opacity:0;pointer-events:none}
+.rip{position:absolute;width:90px;height:90px;margin:-45px 0 0 -45px;border-radius:50%;background:rgba(52,82,255,.22);border:3px solid rgba(52,82,255,.55);transform:scale(0);opacity:0;z-index:9}
+/* finale */
+#fin{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:60;object-fit:cover;background:#3452FF}
+#end{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:61}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="31.6" data-width="1080" data-height="1920">
+<div id="bg"></div><div id="bgN"></div>
+
+<div id="hook" class="clip" data-start="0" data-duration="4.0" data-track-index="1" data-layout-allow-overlap>
+  <div id="dots"><i></i><i></i><i></i></div>
+  <div id="h1" class="hl">این هفته کجا بریم؟</div>
+  <div id="h2" class="hl">پاگرد می‌دونه.</div>
+</div>
+
+<div id="c1" class="cap clip" data-start="4.1" data-duration="4.1" data-track-index="2"><div class="k">این هفته</div><div class="t">همه‌ی هنر تهران، <b>یک‌جا</b></div></div>
+<div id="c2" class="cap clip" data-start="8.24" data-duration="4.1" data-track-index="2"><div class="k">جزئیات رویداد</div><div class="t">ساعت، مکان و <b>منبع</b> هر خبر</div></div>
+<div id="c3" class="cap clip" data-start="12.38" data-duration="4.1" data-track-index="2"><div class="k">تجربه‌ی جدید</div><div class="t">کارگاه‌های تازه، <b>روز به روز</b></div></div>
+<div id="c4" class="cap clip" data-start="16.52" data-duration="4.1" data-track-index="2"><div class="k">مکان‌ها</div><div class="t">نقشه و <b>مسیر گالری‌گردی</b></div></div>
+<div id="c5" class="cap clip" data-start="20.66" data-duration="4.1" data-track-index="2"><div class="k">مسابقات</div><div class="t">مسابقه‌های دیزاین، <b>با مهلت</b></div></div>
+<div id="c6" class="cap clip" data-start="24.79" data-duration="2.07" data-track-index="2"><div class="k">روز و شب</div><div class="t">هر طور که <b>دوست داری</b></div></div>
+
+<div id="phone" data-layout-allow-overflow data-layout-allow-overlap>
+  <div id="screen" data-layout-allow-overflow data-layout-allow-overlap>
+    <div id="sbL" class="sb"><span>9:41</span><i></i></div><div id="sbD" class="sb"><span>9:41</span><i></i></div>
+    <div id="s1" class="s" data-layout-allow-overflow><img class="pg" id="p1" src="assets/f-home-light.jpg" alt=""><img class="tb" src="assets/tab-home-light.png" alt=""></div>
+    <div id="s2" class="s" data-layout-allow-overflow><img class="pg" id="p2" src="assets/f-event-light.jpg" alt=""><img class="tb" src="assets/tab-event-light.png" alt=""></div>
+    <div id="s3" class="s" data-layout-allow-overflow><img class="pg" id="p3" src="assets/f-exp-light.jpg" alt=""><img class="tb" src="assets/tab-exp-light.png" alt=""></div>
+    <div id="s4" class="s" data-layout-allow-overflow><img class="pg" id="p4" src="assets/map-light.jpg" alt=""></div>
+    <div id="s5" class="s" data-layout-allow-overflow><img class="pg" id="p5" src="assets/f-calls-light.jpg" alt=""><img class="tb" src="assets/tab-calls-light.png" alt=""></div>
+    <div id="s6" class="s" data-layout-allow-overflow><img class="pg" id="p6" src="assets/f-home-dark.jpg" alt=""><img class="tb" src="assets/tab-home-dark.png" alt=""></div>
+    <div id="r1" class="rip" style="left:560px;top:700px"></div>
+    <div id="r2" class="rip" style="left:600px;top:1400px"></div>
+    <div id="r3" class="rip" style="left:340px;top:1400px"></div>
+    <div id="r4" class="rip" style="left:66px;top:108px"></div>
+  </div>
+  <div id="frame"></div><div id="isl"></div>
+</div>
+
+<video id="fin" class="clip" src="assets/splash-cut.mp4" data-start="26.86" data-duration="1.8" data-track-index="3" muted playsinline></video>
+<img id="end" class="clip" src="assets/splash-end.jpg" data-start="28.62" data-duration="2.98" data-track-index="4" alt="">
+<audio id="music" src="assets/music5.m4a" data-start="0" data-duration="31.6" data-track-index="9" data-volume="0.85"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+const K = 680 / 804;   // screenshot px -> screen px
+// hook
+tl.to("#dots i", { scale: 1, duration: .45, ease: "back.out(2.4)", stagger: .12 }, .15)
+  .fromTo("#h1", { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: .6, ease: "power3.out" }, .35)
+  .fromTo("#h2", { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: .6, ease: "power3.out" }, 1.45)
+  .to("#hook", { opacity: 0, y: -120, duration: .55, ease: "power2.in" }, 3.25)
+  .fromTo("#phone", { y: 1600 }, { y: 0, duration: 1.0, ease: "expo.out" }, 3.15);
+// captions: kicker then title, out just before the next bar
+["#c1", "#c2", "#c3", "#c4", "#c5", "#c6"].forEach((c, i) => {
+  const s = [4.1, 8.24, 12.38, 16.52, 20.66, 24.79][i], e = [8.2, 12.34, 16.48, 20.62, 24.75, 26.82][i];
+  tl.fromTo(c + " .k", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: .4, ease: "power3.out" }, s + .05)
+    .fromTo(c + " .t", { opacity: 0, y: 36 }, { opacity: 1, y: 0, duration: .5, ease: "power3.out" }, s + .15)
+    .to([c + " .k", c + " .t"], { opacity: 0, y: -20, duration: .25, ease: "power2.in" }, e - .3);
+});
+const tap = (id, t) => tl.fromTo(id, { scale: .2, opacity: 0 }, { scale: 1.3, opacity: 1, duration: .22, ease: "power2.out" }, t).to(id, { scale: 1.7, opacity: 0, duration: .3, ease: "power1.in" }, t + .22);
+// S1 home: scroll, then tap a row
+tl.to("#p1", { y: -980, duration: 2.2, ease: "power2.inOut" }, 5.2);
+tap("#r1", 7.75);
+// S2 event: iOS push from the left (RTL), page scrolls
+tl.fromTo("#s2", { opacity: 1, x: -680 }, { opacity: 1, x: 0, duration: .55, ease: "power3.out" }, 8.1)
+  .to("#s1", { x: 200, duration: .55, ease: "power3.out" }, 8.1)
+  .to("#p2", { y: -760, duration: 2.0, ease: "power2.inOut" }, 9.5);
+// S3 experiences: tab switch (tap on the tab bar), crossfade, long scroll through days
+tap("#r2", 12.1);
+tl.fromTo("#s3", { opacity: 0 }, { opacity: 1, duration: .3, ease: "none" }, 12.32)
+  .to("#p3", { y: -1500, duration: 2.8, ease: "power2.inOut" }, 13.2);
+// S4 map: crossfade, punch-in on the pins, back out
+tl.fromTo("#s4", { opacity: 0 }, { opacity: 1, duration: .3, ease: "none" }, 16.46)
+  .to("#phone", { scale: 1.16, y: 60, duration: .9, ease: "power3.inOut" }, 17.3)
+  .to("#phone", { scale: 1, y: 0, duration: .8, ease: "power3.inOut" }, 19.6);
+// S5 competitions: tap, crossfade, scroll the deadlines
+tap("#r3", 20.4);
+tl.fromTo("#s5", { opacity: 0 }, { opacity: 1, duration: .3, ease: "none" }, 20.6)
+  .to("#p5", { y: -900, duration: 2.2, ease: "power2.inOut" }, 21.8);
+// S6 night: tap the theme button, circular reveal (same as the app's View Transition), background goes dark
+tap("#r4", 24.45);
+tl.fromTo("#s6", { clipPath: "circle(0px at 66px 52px)" }, { clipPath: "circle(1700px at 66px 52px)", duration: .9, ease: "power2.inOut" }, 24.7)
+  .to("#sbD", { opacity: 1, duration: .3 }, 24.9)
+  .to("#bgN", { opacity: 1, duration: .8, ease: "power2.inOut" }, 24.75)
+  .to("#p6", { y: -420, duration: 1.3, ease: "power2.inOut" }, 25.5)
+  .to("#phone", { y: 1300, duration: .6, ease: "power3.in" }, 26.3);
+window.__timelines["main"] = tl;
+</script>
+</body></html>
