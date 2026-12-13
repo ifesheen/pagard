@@ -376,7 +376,11 @@
    "about_fa": "نمایشگاه گروهی در گالری اعتماد ۱.",
    "source_url": "https://www.galleryinfo.ir/Event/fa/21636",
    "source_tier": 2,
-   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+   "notes": "Read from the Gallery Info event page. Statement and images not copied.",
+   "also_sources": [
+    "https://davvvat.ir/events/tehran/gallery"
+   ],
+   "corroborations": 1
   },
   {
    "title_fa": "باد",
@@ -398,7 +402,11 @@
    "about_fa": "نمایشگاه انفرادی سپیده زمانی در مدار موازی.",
    "source_url": "https://www.galleryinfo.ir/Event/fa/21637",
    "source_tier": 2,
-   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+   "notes": "Read from the Gallery Info event page. Statement and images not copied.",
+   "also_sources": [
+    "https://dastan.gallery/exhibitions/646/"
+   ],
+   "corroborations": 1
   },
   {
    "title_fa": "اِلتهاب",
@@ -478,7 +486,11 @@
    "about_fa": "نمایشگاه انفرادی صادق ادهم در گالری آرت سنتر.",
    "source_url": "https://www.galleryinfo.ir/Event/fa/21642",
    "source_tier": 2,
-   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+   "notes": "Read from the Gallery Info event page. Statement and images not copied.",
+   "also_sources": [
+    "https://davvvat.ir/event/38515f69cc/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%85%D8%AC%D8%B3%D9%85%D9%87%D9%87%D8%A7%DB%8C-%D8%B5%D8%A7%D8%AF%D9%82-%D8%A7%D8%AF%D9%87%D9%85-%D8%A8%D8%A7-%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%B3%DB%8C%D8%B3%D8%B1%D8%A7"
+   ],
+   "corroborations": 1
   },
   {
    "title_fa": "سفید برفی",
@@ -578,12 +590,17 @@
    "disciplines": [],
    "domain_hint": "visual_art",
    "participants": [
-    "البرز کاظمی"
+    "مهران مهاجر"
    ],
-   "about_fa": "نمایشگاه انفرادی البرز کاظمی در پروژه‌های بیرون از دستان: کانون دید.",
+   "about_fa": "فتوگراف‌هایی از مهران مهاجر با روایت هنرمند، در پروژهٔ اسلایدشو به کارگردانی البرز کاظمی.",
    "source_url": "https://www.galleryinfo.ir/Event/fa/21650",
    "source_tier": 2,
-   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+   "notes": "Read from the Gallery Info event page. Statement and images not copied.",
+   "also_sources": [
+    "https://dastan.gallery/exhibitions/650/"
+   ],
+   "corroborations": 1,
+   "about_en": "Photographs by Mehran Mohajer, narrated by the artist, in Alborz Kazemi’s Slideshow series."
   },
   {
    "title_fa": "چیزهای کوچک",
@@ -822,7 +839,11 @@
    "about_fa": "نمایشگاه انفرادی احمد مرشد‌لو در گالری باوان.",
    "source_url": "https://www.galleryinfo.ir/Event/fa/21666",
    "source_tier": 2,
-   "notes": "Read from the Gallery Info event page. Statement and images not copied."
+   "notes": "Read from the Gallery Info event page. Statement and images not copied.",
+   "also_sources": [
+    "https://davvvat.ir/event/247ae6aa83/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%86%D9%82%D8%A7%D8%B4%DB%8C-%D8%AF%D9%87%D8%A7%D9%86-%D8%A8%D8%B3%D8%AA%D9%87-%D8%A7%D8%AB%D8%B1-%D8%A7%D8%AD%D9%85%D8%AF-%D9%85%D8%B1%D8%B4%D8%AF%D9%84%D9%88"
+   ],
+   "corroborations": 1
   }
  ]
 }

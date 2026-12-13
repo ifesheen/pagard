@@ -1,368 +1,406 @@
 {
-  "_comment": "Open calls and competitions. scope: iran|world. fee: free|paid|unknown. added: date we first listed it. Every deadline is from the source named in sources.",
-  "opportunities": [
+ "_comment": "Open calls and competitions. scope: iran|world. fee: free|paid|unknown. added: date we first listed it. Every deadline is from the source named in sources.",
+ "opportunities": [
+  {
+   "id": "fajr-visual-19",
+   "domain": "visual_art",
+   "disciplines": [
+    "graphic_design",
+    "painting",
+    "photography"
+   ],
+   "title_fa": "فراخوان نوزدهمین جشنواره‌ی هنرهای تجسمی فجر (طوبای زرین)",
+   "title_en": "19th Fajr Visual Arts Festival: open call",
+   "organizer_fa": "جشنواره‌ی هنرهای تجسمی فجر",
+   "organizer_en": "Fajr Visual Arts Festival",
+   "deadline": "2026-12-22T10:30:00+00:00",
+   "summary_fa": "بخش رقابتی «طوبای زرین» با دو موضوع «رنگ» و «ایران امروز». در رشته‌ی طراحی گرافیک (پوستر و نشانه) هر هنرمند تا پنج اثر می‌تواند بفرستد. خود جشنواره در بهمن ۱۴۰۵ برگزار می‌شود. آخرین مهلت اعلام‌شده ۱ دی، ساعت ۱۴ به وقت تهران است.",
+   "summary_en": "The Touba-ye Zarrin competition, on the themes Colour and Iran Today. In graphic design (posters and marks) each artist can send up to five works. The festival itself is planned for Bahman 1405 (Jan to Feb 2027). The latest deadline is 22 December at 14:00 Tehran time.",
+   "eligibility_fa": "هنرمندان ایرانی؛ شرایط کامل در متن فراخوان.",
+   "eligibility_en": "Iranian artists; full terms in the official call.",
+   "website": "https://fajrtajasomi.ir",
+   "sources": [
     {
-      "id": "fajr-visual-19",
-      "domain": "visual_art",
-      "disciplines": [
-        "graphic_design",
-        "painting",
-        "photography"
-      ],
-      "title_fa": "فراخوان نوزدهمین جشنواره‌ی هنرهای تجسمی فجر (طوبای زرین)",
-      "title_en": "19th Fajr Visual Arts Festival: open call",
-      "organizer_fa": "جشنواره‌ی هنرهای تجسمی فجر",
-      "organizer_en": "Fajr Visual Arts Festival",
-      "deadline": "2026-12-12T13:30:00+00:00",
-      "summary_fa": "بخش رقابتی «طوبای زرین» با دو موضوع «رنگ» و «ایران امروز». در رشته‌ی طراحی گرافیک (پوستر و نشانه) هر هنرمند تا پنج اثر می‌تواند بفرستد. خود جشنواره در بهمن ۱۴۰۵ برگزار می‌شود.",
-      "summary_en": "The Touba-ye Zarrin competition, on the themes Colour and Iran Today. In graphic design (posters and marks) each artist can send up to five works. The festival itself is planned for Bahman 1405 (Jan to Feb 2027).",
-      "eligibility_fa": "هنرمندان ایرانی؛ شرایط کامل در متن فراخوان.",
-      "eligibility_en": "Iranian artists; full terms in the official call.",
-      "website": "https://fajrtajasomi.ir",
-      "sources": [
-        {
-          "label": "خبرگزاری مهر",
-          "url": "https://www.mehrnews.com/news/6977771/"
-        }
-      ],
-      "scope": "iran",
-      "fee": "unknown",
-      "added": "2026-10-24"
+     "label": "تمدید مهلت تا یکم دی",
+     "url": "https://defapress.ir/fa/news/883879/تمدید-فراخوان-نوزدهمین-طوبای-زرین-تا-یک-دی"
     },
     {
-      "id": "simorgh-2",
-      "domain": "design",
-      "disciplines": [
-        "graphic_design",
-        "typography",
-        "painting",
-        "photography",
-        "calligraphy"
-      ],
-      "title_fa": "دومین دوسالانه‌ی ملی «سیمرغ ایران»",
-      "title_en": "Simorgh Iran, 2nd national biennial",
-      "organizer_fa": "ستاد جشنواره‌ی سیمرغ ایران",
-      "organizer_en": "Simorgh Iran festival office",
-      "deadline": "2026-11-11T20:29:00+00:00",
-      "summary_fa": "رشته‌ها: نقاشی و طراحی، گرافیک (پوستر، لوگو و تایپوگرافی)، خوشنویسی (نستعلیق و شکسته‌نستعلیق)، فیلم‌نامه و داستان کوتاه، و عکاسی. مهلت تا ۲۰ آبان تمدید شده است.",
-      "summary_en": "Fields: painting and drawing, graphic design (posters, logos and typography), calligraphy, short screenplays and stories, and photography. The deadline was extended to 20 Aban (11 Nov).",
-      "eligibility_fa": "نوجوانان ۱۵ تا ۱۸ سال، جوانان ۱۹ تا ۳۵ سال و هنرمندان دارای معلولیت بدون محدودیت سنی.",
-      "eligibility_en": "Teenagers 15 to 18, young people 19 to 35, and artists with disabilities at any age.",
-      "website": "https://www.simorghfestival.com",
-      "sources": [
-        {
-          "label": "خبرگزاری صداوسیما",
-          "url": "https://www.irib-news.ir/fa/news/5946829/"
-        }
-      ],
-      "scope": "iran",
-      "fee": "unknown",
-      "added": "2026-10-24"
-    },
-    {
-      "id": "honarnegar-10",
-      "domain": "visual_art",
-      "disciplines": [
-        "graphic_design",
-        "calligraphy",
-        "painting"
-      ],
-      "title_fa": "دهمین دوسالانه‌ی هنرهای تجسمی و خوشنویسی «هنرنگار»",
-      "title_en": "Honarnegar, 10th visual arts and calligraphy biennial",
-      "organizer_fa": "دوسالانه‌ی هنرنگار",
-      "organizer_en": "Honarnegar biennial",
-      "deadline": "2026-11-06T20:29:00+00:00",
-      "summary_fa": "دوسالانه‌ای در رشته‌های هنرهای تجسمی و خوشنویسی که بخش گرافیک (پوستر) هم دارد. دریافت آثار تا ۱۵ آبان ادامه دارد.",
-      "summary_en": "A visual arts and calligraphy biennial with a graphic (poster) section. Entries are accepted until 15 Aban (6 Nov).",
-      "eligibility_fa": "شرایط در متن فراخوان.",
-      "eligibility_en": "See the official call.",
-      "website": null,
-      "sources": [
-        {
-          "label": "برنا نیوز",
-          "url": "https://borna.news/fa/news/2405326/"
-        }
-      ],
-      "scope": "iran",
-      "fee": "unknown",
-      "added": "2026-10-24"
-    },
-    {
-      "id": "fajr-theater-45",
-      "domain": "theater",
-      "disciplines": [
-        "drama"
-      ],
-      "title_fa": "فراخوان چهل‌وپنجمین جشنواره‌ی بین‌المللی تئاتر فجر",
-      "title_en": "45th Fajr International Theatre Festival: call",
-      "organizer_fa": "جشنواره‌ی بین‌المللی تئاتر فجر",
-      "organizer_en": "Fajr International Theatre Festival",
-      "deadline": null,
-      "summary_fa": "ثبت‌نام بخش‌های مختلف از ۲۸ شهریور ۱۴۰۵ آغاز شده و جشنواره ۱ تا ۱۱ بهمن ۱۴۰۵ در تهران برگزار می‌شود. مهلت هر بخش را در فراخوان رسمی ببینید.",
-      "summary_en": "Registration for the sections opened on 19 Sep 2026 and the festival runs 21 to 31 Jan 2027 in Tehran. Check each section's deadline in the official call.",
-      "eligibility_fa": "گروه‌های نمایشی؛ شرایط هر بخش در فراخوان.",
-      "eligibility_en": "Theatre companies; terms vary by section.",
-      "website": null,
-      "sources": [
-        {
-          "label": "پورسون",
-          "url": "https://purson.ir/fa/content/1437706/"
-        }
-      ],
-      "scope": "iran",
-      "fee": "unknown",
-      "added": "2026-10-24"
-    },
-    {
-      "id": "innovmetal-2026",
-      "domain": "design",
-      "disciplines": [
-        "product_design"
-      ],
-      "title_fa": "مسابقه‌ی بین‌المللی طراحی صنعتی InnovMetal Award 2026",
-      "title_en": "InnovMetal Award 2026: international industrial design competition",
-      "organizer_fa": "دولت شهر یونگ‌کانگ، چین",
-      "organizer_en": "Yongkang city government, China",
-      "deadline": "2026-10-31T20:29:00+00:00",
-      "summary_fa": "مسابقه‌ی طراحی محصول در صنایع فلزی و سخت‌افزار، با دو بخش: «محصول» بدون محدودیت موضوع، و «خلاقیت» با شش موضوع مثل ظروف آشپزخانه، تجهیزات ورزش خانگی، درِ هوشمند ورودی و ماشین‌آلات کشاورزی برای زمین‌های کوهستانی. شرکت رایگان است و ارسال فقط آنلاین انجام می‌شود.",
-      "summary_en": "A product design competition for hardware and metal goods, in two tracks: Product, with no category limits, and Creativity, with six briefs such as kitchenware, home fitness gear, smart entrance doors and farm machinery for hilly land. Entry is free and online only.",
-      "eligibility_fa": "آزاد برای طراحان، دانشجویان و تیم‌ها از همه‌ی کشورها؛ تیم «محصول» تا ۵ نفر و تیم «خلاقیت» تا ۳ نفر. مهلت را از یک سایت فراخوان ایرانی گرفته‌ایم؛ پیش از ارسال، آن را در سایت رسمی ببینید.",
-      "eligibility_en": "Open worldwide to designers, students and teams; up to 5 people a team in Product and 3 in Creativity. The deadline comes from an Iranian listings site; check it on the official site before you submit.",
-      "website": "http://www.ykwjdesign.com/",
-      "sources": [
-        {
-          "label": "فستیوارت",
-          "url": "https://www.festivart.ir/%D9%81%D8%B1%D8%A7%D8%AE%D9%88%D8%A7%D9%86-%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA%DB%8C-2026-innovmetal-award/"
-        },
-        {
-          "label": "Artinfoland",
-          "url": "https://artinfoland.com/opportunities/2026-innovmetal-award-industrial-design-competition/"
-        }
-      ],
-      "scope": "world",
-      "fee": "free",
-      "added": "2026-10-24"
-    },
-    {
-      "id": "persian-garden-suite",
-      "domain": "design",
-      "disciplines": [
-        "architecture",
-        "urban_landscape"
-      ],
-      "title_fa": "مسابقه‌ی بین‌المللی معماری «سوئیت باغ ایرانی»، تورنتو",
-      "title_en": "Persian Garden Suite: international architecture competition, Toronto",
-      "organizer_fa": "انجمن معماران و هنرمندان ایرانی‌کانادایی، با همکاری راه‌شهر",
-      "organizer_en": "Iranian Canadian Architects & Artists Forum (ICAAF), with Rahshahr",
-      "deadline": "2026-11-30T20:29:00+00:00",
-      "summary_fa": "طراحی یک پاویون معاصر با الهام از باغ ایرانی برای فضای شهری تورنتو؛ ترکیبی از معماری، منظر و فضای عمومی. این مهلت برای ثبت‌نام است و آخرین مهلت ارسال طرح ۱۱ فروردین ۱۴۰۶ (۳۱ مارس ۲۰۲۷) است. به برنده جایزه‌ی نقدی و فرصت انتشار می‌دهند.",
-      "summary_en": "Design a contemporary pavilion inspired by the Persian garden for Toronto, joining architecture, landscape and public space. This deadline is for registration; designs are due 31 March 2027. The winner gets a cash prize and publication.",
-      "eligibility_fa": "آزاد برای معماران، معماران منظر، طراحان، هنرمندان و دانشجویان از همه‌ی کشورها. هزینه‌ی ثبت‌نام در منبع ذکر نشده است.",
-      "eligibility_en": "Open worldwide to architects, landscape architects, designers, artists and students. The source doesn't list a fee.",
-      "website": "https://www.icaaf.ca/competition",
-      "sources": [
-        {
-          "label": "Toronto Society of Architects",
-          "url": "https://torontosocietyofarchitects.ca/?p=185542"
-        }
-      ],
-      "scope": "world",
-      "fee": "unknown",
-      "added": "2026-10-24"
-    },
-    {
-      "id": "celsys-illustration-49",
-      "domain": "design",
-      "disciplines": [
-        "illustration"
-      ],
-      "scope": "world",
-      "fee": "free",
-      "title_fa": "چهل‌ونهمین مسابقه‌ی بین‌المللی تصویرسازی (موضوع: موجودات ترسناک)",
-      "title_en": "49th International Illustration Contest: Spooky Creatures",
-      "organizer_fa": "شرکت Celsys، سازنده‌ی Clip Studio Paint، ژاپن",
-      "organizer_en": "Celsys, makers of Clip Studio Paint, Japan",
-      "deadline": "2026-11-03T23:59:00+00:00",
-      "summary_fa": "تصویرسازی با موضوع «موجودات ترسناک»: هیولا، روح یا موجودات افسانه‌ای. اثر را عمومی در ایکس، اینستاگرام یا گروه فیسبوک مسابقه با هشتگ #cspcontest49 منتشر کنید (در اینستاگرام @clipstudioofficial را هم تگ کنید). استفاده از هوش مصنوعی مولد، حتی بخشی، ممنوع است. جایزه‌ی نفر اول ۲٬۰۰۰ دلار است.",
-      "summary_en": "Illustrate \"Spooky Creatures\": monsters, ghosts or folklore beings. Post the work publicly on X, Instagram or the contest Facebook group with #cspcontest49 (tag @clipstudioofficial on Instagram). Generative AI, even in part, is banned. First prize is $2,000.",
-      "eligibility_fa": "رایگان. محدودیت ملیت یا سنی در قوانین ذکر نشده. نتایج اوایل آذر اعلام می‌شود.",
-      "eligibility_en": "Free. No nationality or age limit is listed. Results are due in early December.",
-      "website": "https://www.clipstudio.net/en/cspcontest49",
-      "sources": [
-        {
-          "label": "فستیوارت",
-          "url": "https://www.festivart.ir/%D9%81%D8%B1%D8%A7%D8%AE%D9%88%D8%A7%D9%86-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%D8%B3%D8%A7%D8%B2%DB%8C-49th-international-illustration-contest/"
-        }
-      ],
-      "added": "2026-10-31"
-    },
-    {
-      "id": "chicago-latino-poster-43",
-      "domain": "design",
-      "disciplines": [
-        "graphic_design"
-      ],
-      "scope": "world",
-      "fee": "free",
-      "title_fa": "مسابقه‌ی پوستر چهل‌وسومین جشنواره‌ی فیلم لاتین شیکاگو",
-      "title_en": "43rd Chicago Latino Film Festival poster contest",
-      "organizer_fa": "مرکز فرهنگی لاتین شیکاگو",
-      "organizer_en": "International Latino Cultural Center of Chicago",
-      "deadline": "2026-12-02T05:59:00+00:00",
-      "summary_fa": "طراحی پوستر جشنواره (۱۵ تا ۲۶ آوریل ۲۰۲۷) با مفهوم «داستان‌های لاتین برای فیلم‌دوستان». هر شرکت‌کننده تا سه طرح می‌فرستد؛ طرح عمودی ۱۸×۲۴ اینچ، فایل JPG یا PNG. طرح کاملاً ساخته‌ی هوش مصنوعی پذیرفته نیست. جایزه ۱٬۰۰۰ دلار و تبدیل شدن طرح به تصویر رسمی جشنواره است.",
-      "summary_en": "Design the festival poster (15 to 26 April 2027) on \"Latino Stories for Movie Lovers\". Up to three designs each; vertical 18×24 in, JPG or PNG. Fully AI-generated work is not accepted. The prize is $1,000 and the winner becomes the festival image.",
-      "eligibility_fa": "رایگان و برای افراد، گروه‌ها و شرکت‌های طراحی از همه‌ی کشورها. اولویت با هنرمندان ایلینوی و غرب میانه‌ی آمریکا و هنرمندان لاتینی‌تبار است. مهلت: پایان روز ۱۰ آذر به وقت شیکاگو.",
-      "eligibility_en": "Free, open to individuals, groups and design firms worldwide. Priority goes to Illinois and Midwest artists and to Latino-origin artists. Deadline is the end of 1 December, Chicago time.",
-      "website": "https://chicagolatinofilmfestival.org/poster-contest",
-      "sources": [
-        {
-          "label": "فستیوارت",
-          "url": "https://www.festivart.ir/%D9%81%D8%B1%D8%A7%D8%AE%D9%88%D8%A7%D9%86-%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C-%D9%BE%D9%88%D8%B3%D8%AA%D8%B1-43rd-chicago-latino-film-festival-poster-contest/"
-        }
-      ],
-      "added": "2026-10-31"
-    },
-    {
-      "id": "marca-corona-2027",
-      "domain": "design",
-      "disciplines": [
-        "ceramics_craft"
-      ],
-      "scope": "world",
-      "fee": "free",
-      "title_fa": "جایزه‌ی Marca Corona 2027 برای هنرمندان و طراحان زیر ۳۵ سال",
-      "title_en": "Marca Corona Award 2027 for artists and designers under 35",
-      "organizer_fa": "Marca Corona (سرامیک)، ایتالیا",
-      "organizer_en": "Marca Corona (ceramics), Italy",
-      "deadline": "2027-01-11T20:29:00+00:00",
-      "summary_fa": "پنجمین دوره با موضوع «نشانه‌های مشترک»: پیوند و همکاری انسان‌ها، بیان‌شده با هنر سرامیک. داوران پنج فینالیست انتخاب می‌کنند. برنده جایزه‌ی نقدی (۱٬۵۰۰ یورو طبق متن جایزه) و دوره‌ی اقامت هنری در کارخانه می‌گیرد و اثرش ساخته و وارد مجموعه‌ی شرکت می‌شود. برنده ۵ فوریه‌ی ۲۰۲۷ در بولونیا اعلام می‌شود.",
-      "summary_en": "Fifth edition on \"Shared Signs\": human connection and collaboration, expressed through ceramics. A jury picks five finalists. The winner gets a cash prize (€1,500 per the award text) and a residency at the factory, and the work is made and joins the company collection. Winner announced 5 February 2027 in Bologna.",
-      "eligibility_fa": "رایگان، برای هنرمندان و طراحان نوظهور ۱۸ تا ۳۵ ساله. شرط ملیت در منبع نیامده؛ پیش از ثبت‌نام قوانین رسمی را درباره‌ی شرکت از ایران و دریافت جایزه بخوانید.",
-      "eligibility_en": "Free, for emerging artists and designers aged 18 to 35. The source lists no nationality limit; read the official rules on entering from Iran and on receiving a prize before you register.",
-      "website": "https://www.galleriamarcacorona.com/en/marca-corona-2026-2027-award/",
-      "sources": [
-        {
-          "label": "Designboom",
-          "url": "https://www.designboom.com/competition/marca-corona-award-2027-contest-for-artists-and-designers-under-35/"
-        }
-      ],
-      "added": "2026-10-31"
-    },
-    {
-      "id": "ifda-2027",
-      "domain": "design",
-      "disciplines": [
-        "furniture_design"
-      ],
-      "scope": "world",
-      "fee": "paid",
-      "title_fa": "مسابقه‌ی بین‌المللی طراحی مبلمان آساهیکاوا (IFDA) 2027، موضوع «ریشه»",
-      "title_en": "International Furniture Design Competition Asahikawa (IFDA) 2027: Origin",
-      "organizer_fa": "کمیته‌ی برگزاری IFDA، ژاپن",
-      "organizer_en": "IFDA Organizing Committee, Japan",
-      "deadline": "2026-12-11T20:29:00+00:00",
-      "summary_fa": "طرح تازه و منتشرنشده‌ی مبلمان چوبی که رابطه‌ی مبلمان را با ماده، دست‌ساز، فناوری و طراحی بررسی کند. جایزه‌ی اول ۳ میلیون ین، دوم ۵۰۰ هزار ین و سوم ۳۰۰ هزار ین است.",
-      "summary_en": "A new, unpublished wooden furniture design exploring how furniture relates to material, craft, technology and design. First prize is JPY 3,000,000, second 500,000 and third 300,000.",
-      "eligibility_fa": "هزینه‌ی ثبت‌نام ۱۰٬۰۰۰ ین برای هر اثر. در منبع آمده که در دوره‌های قبل از ۷۹ کشور شرکت‌کننده بوده، ولی شرط فعلی ملیت صراحتاً نیامده؛ قوانین رسمی را بخوانید.",
-      "eligibility_en": "Entry costs JPY 10,000 per work. Past editions drew entries from 79 countries, but the current rules on nationality are not stated; read the official rules.",
-      "website": "https://ifda.jp/en/",
-      "sources": [
-        {
-          "label": "Designboom",
-          "url": "https://www.designboom.com/competition/international-furniture-design-competition-asahikawa-ifda/"
-        }
-      ],
-      "added": "2026-10-31"
-    },
-    {
-      "id": "uxda-spring-2027",
-      "domain": "design",
-      "disciplines": [
-        "ux_digital"
-      ],
-      "scope": "world",
-      "fee": "paid",
-      "title_fa": "جایزه‌ی UX Design Awards، دوره‌ی بهار ۲۰۲۷",
-      "title_en": "UX Design Awards, Spring 2027",
-      "organizer_fa": "International Design Zentrum Berlin (IDZ)",
-      "organizer_en": "International Design Zentrum Berlin (IDZ)",
-      "deadline": "2026-11-17T22:59:00+00:00",
-      "summary_fa": "جایزه‌ی بین‌المللی تجربه‌ی کاربری برای محصول و خدمت دیجیتال. ثبت اثر از ۱ سپتامبر تا ۱۷ نوامبر ۲۰۲۶ ساعت ۲۳:۵۹ به وقت اروپای مرکزی باز است.",
-      "summary_en": "An international award for digital product and service experience. Submissions run from 1 September to 17 November 2026, 23:59 CET.",
-      "eligibility_fa": "هزینه دارد. در صفحه‌ی مهلت‌ها هزینه نیامده؛ در دوره‌های قبل ۳۲۰ یورو برای حرفه‌ای‌ها و ۷۰ یورو برای تازه‌کارها بوده. صفحه‌ی رسمی را ببینید. Designboom مهلت را ۱۵ نوامبر نوشته و سایت رسمی ۱۷ نوامبر؛ سایت رسمی ملاک است.",
-      "eligibility_en": "Paid. The dates page does not list the fee; in earlier cycles it was €320 for professionals and €70 for New Talents. Check the official site. Designboom says 15 November while the official site says 17 November; the official site is used.",
-      "website": "https://ux-design-awards.com/enter",
-      "sources": [
-        {
-          "label": "سایت رسمی",
-          "url": "https://ux-design-awards.com/enter/dates"
-        },
-        {
-          "label": "Designboom",
-          "url": "https://www.designboom.com/competition/call-for-entries-ux-design-awards-spring-2027/"
-        }
-      ],
-      "added": "2026-10-31"
-    },
-    {
-      "id": "bolu-poster-7",
-      "domain": "design",
-      "disciplines": [
-        "graphic_design"
-      ],
-      "scope": "world",
-      "fee": "free",
-      "title_fa": "هفتمین مسابقه‌ی بین‌المللی طراحی پوستر بولو، موضوع «فراتر از افق: طراحی آینده‌ای پایدار»",
-      "title_en": "7th Bolu International Poster Design Competition: Beyond Horizons",
-      "organizer_fa": "بولو، ترکیه",
-      "organizer_en": "Bolu, Türkiye",
-      "deadline": "2026-11-01T20:29:00+00:00",
-      "summary_fa": "پوستر با موضوع آینده‌ی پایدار. فایل A3 عمودی، RGB و JPG. محدودیتی برای تعداد پوستر نیست. مهلت فردا تمام می‌شود.",
-      "summary_en": "A poster on a sustainable future. A3 vertical, RGB, JPG. No limit on the number of posters. It closes tomorrow.",
-      "eligibility_fa": "رایگان. تاریخ مهلت را فقط از فهرست‌های تجمیعی گرفته‌ایم و در سایت رسمی پیدا نکردیم؛ پیش از ارسال تأیید کنید.",
-      "eligibility_en": "Free. The deadline comes only from listing sites and was not found on the official site; confirm before you submit.",
-      "website": "https://m.graphiccompetitions.com/graphic-design/7th-bolu-international-poster-design-competition",
-      "sources": [
-        {
-          "label": "Artinfoland",
-          "url": "https://artinfoland.com/opportunities/7th-bolu-international-poster-design-competition/"
-        },
-        {
-          "label": "Graphic Competitions",
-          "url": "https://m.graphiccompetitions.com/graphic-design/7th-bolu-international-poster-design-competition"
-        }
-      ],
-      "added": "2026-10-31"
-    },
-    {
-      "id": "animayo-poster-2027",
-      "domain": "design",
-      "disciplines": [
-        "graphic_design"
-      ],
-      "scope": "world",
-      "fee": "free",
-      "title_fa": "مسابقه‌ی بین‌المللی پوستر جشنواره‌ی Animayo 2027 (گران‌کاناریا)",
-      "title_en": "Animayo 2027 International Poster Contest (Gran Canaria)",
-      "organizer_fa": "جشنواره‌ی Animayo، اسپانیا",
-      "organizer_en": "Animayo festival, Spain",
-      "deadline": "2026-12-31T20:29:00+00:00",
-      "summary_fa": "طراحی پوستر رسمی جشنواره‌ی انیمیشن، جلوه‌های ویژه و بازی (۵ تا ۸ مه ۲۰۲۷). جایزه طبق یک فهرست ۵۰۰ یورو است.",
-      "summary_en": "Design the official poster of the animation, VFX and games festival (5 to 8 May 2027). A listing gives the prize as €500.",
-      "eligibility_fa": "رایگان و بین‌المللی. مهلت و جایزه را فقط از فهرست‌های تجمیعی گرفته‌ایم؛ در دوره‌های قبل حداقل سن ۱۶ سال بوده. قوانین رسمی را ببینید.",
-      "eligibility_en": "Free and international. Deadline and prize come only from listing sites; earlier editions required age 16 or older. Check the official rules.",
-      "website": "https://www.animayo.com",
-      "sources": [
-        {
-          "label": "Artinfoland",
-          "url": "https://artinfoland.com/opportunities/animayo-gran-canaria-2027/"
-        },
-        {
-          "label": "For9a",
-          "url": "https://www.for9a.com/en/opportunity/animayo-international-poster-design-competition"
-        }
-      ],
-      "added": "2026-10-31"
+     "label": "خبرگزاری مهر",
+     "url": "https://www.mehrnews.com/news/6977771/"
     }
-  ]
+   ],
+   "scope": "iran",
+   "fee": "unknown",
+   "added": "2026-10-24"
+  },
+  {
+   "id": "simorgh-2",
+   "domain": "design",
+   "disciplines": [
+    "graphic_design",
+    "typography",
+    "painting",
+    "photography",
+    "calligraphy"
+   ],
+   "title_fa": "دومین دوسالانه‌ی ملی «سیمرغ ایران»",
+   "title_en": "Simorgh Iran, 2nd national biennial",
+   "organizer_fa": "ستاد جشنواره‌ی سیمرغ ایران",
+   "organizer_en": "Simorgh Iran festival office",
+   "deadline": "2026-11-11T20:29:00+00:00",
+   "summary_fa": "رشته‌ها: نقاشی و طراحی، گرافیک (پوستر، لوگو و تایپوگرافی)، خوشنویسی (نستعلیق و شکسته‌نستعلیق)، فیلم‌نامه و داستان کوتاه، و عکاسی. مهلت تا ۲۰ آبان تمدید شده است.",
+   "summary_en": "Fields: painting and drawing, graphic design (posters, logos and typography), calligraphy, short screenplays and stories, and photography. The deadline was extended to 20 Aban (11 Nov).",
+   "eligibility_fa": "نوجوانان ۱۵ تا ۱۸ سال، جوانان ۱۹ تا ۳۵ سال و هنرمندان دارای معلولیت بدون محدودیت سنی.",
+   "eligibility_en": "Teenagers 15 to 18, young people 19 to 35, and artists with disabilities at any age.",
+   "website": "https://www.simorghfestival.com",
+   "sources": [
+    {
+     "label": "خبرگزاری صداوسیما",
+     "url": "https://www.irib-news.ir/fa/news/5946829/"
+    }
+   ],
+   "scope": "iran",
+   "fee": "unknown",
+   "added": "2026-10-24"
+  },
+  {
+   "id": "honarnegar-10",
+   "domain": "visual_art",
+   "disciplines": [
+    "graphic_design",
+    "calligraphy",
+    "painting"
+   ],
+   "title_fa": "دهمین دوسالانه‌ی هنرهای تجسمی و خوشنویسی «هنرنگار»",
+   "title_en": "Honarnegar, 10th visual arts and calligraphy biennial",
+   "organizer_fa": "دوسالانه‌ی هنرنگار",
+   "organizer_en": "Honarnegar biennial",
+   "deadline": "2026-11-06T20:29:00+00:00",
+   "summary_fa": "دوسالانه‌ای در رشته‌های هنرهای تجسمی و خوشنویسی که بخش گرافیک (پوستر) هم دارد. دریافت آثار تا ۱۵ آبان ادامه دارد.",
+   "summary_en": "A visual arts and calligraphy biennial with a graphic (poster) section. Entries are accepted until 15 Aban (6 Nov).",
+   "eligibility_fa": "شرایط در متن فراخوان.",
+   "eligibility_en": "See the official call.",
+   "website": null,
+   "sources": [
+    {
+     "label": "برنا نیوز",
+     "url": "https://borna.news/fa/news/2405326/"
+    }
+   ],
+   "scope": "iran",
+   "fee": "unknown",
+   "added": "2026-10-24"
+  },
+  {
+   "id": "fajr-theater-45",
+   "domain": "theater",
+   "disciplines": [
+    "drama"
+   ],
+   "title_fa": "فراخوان چهل‌وپنجمین جشنواره‌ی بین‌المللی تئاتر فجر",
+   "title_en": "45th Fajr International Theatre Festival: call",
+   "organizer_fa": "جشنواره‌ی بین‌المللی تئاتر فجر",
+   "organizer_en": "Fajr International Theatre Festival",
+   "deadline": null,
+   "summary_fa": "ثبت‌نام بخش‌های مختلف از ۲۸ شهریور ۱۴۰۵ آغاز شده و جشنواره ۱ تا ۱۱ بهمن ۱۴۰۵ در تهران برگزار می‌شود. مهلت هر بخش را در فراخوان رسمی ببینید.",
+   "summary_en": "Registration for the sections opened on 19 Sep 2026 and the festival runs 21 to 31 Jan 2027 in Tehran. Check each section's deadline in the official call.",
+   "eligibility_fa": "گروه‌های نمایشی؛ شرایط هر بخش در فراخوان.",
+   "eligibility_en": "Theatre companies; terms vary by section.",
+   "website": null,
+   "sources": [
+    {
+     "label": "پورسون",
+     "url": "https://purson.ir/fa/content/1437706/"
+    }
+   ],
+   "scope": "iran",
+   "fee": "unknown",
+   "added": "2026-10-24"
+  },
+  {
+   "id": "innovmetal-2026",
+   "domain": "design",
+   "disciplines": [
+    "product_design"
+   ],
+   "title_fa": "مسابقه‌ی بین‌المللی طراحی صنعتی InnovMetal Award 2026",
+   "title_en": "InnovMetal Award 2026: international industrial design competition",
+   "organizer_fa": "دولت شهر یونگ‌کانگ، چین",
+   "organizer_en": "Yongkang city government, China",
+   "deadline": "2026-10-31T20:29:00+00:00",
+   "summary_fa": "مسابقه‌ی طراحی محصول در صنایع فلزی و سخت‌افزار، با دو بخش: «محصول» بدون محدودیت موضوع، و «خلاقیت» با شش موضوع مثل ظروف آشپزخانه، تجهیزات ورزش خانگی، درِ هوشمند ورودی و ماشین‌آلات کشاورزی برای زمین‌های کوهستانی. شرکت رایگان است و ارسال فقط آنلاین انجام می‌شود.",
+   "summary_en": "A product design competition for hardware and metal goods, in two tracks: Product, with no category limits, and Creativity, with six briefs such as kitchenware, home fitness gear, smart entrance doors and farm machinery for hilly land. Entry is free and online only.",
+   "eligibility_fa": "آزاد برای طراحان، دانشجویان و تیم‌ها از همه‌ی کشورها؛ تیم «محصول» تا ۵ نفر و تیم «خلاقیت» تا ۳ نفر. مهلت را از یک سایت فراخوان ایرانی گرفته‌ایم؛ پیش از ارسال، آن را در سایت رسمی ببینید.",
+   "eligibility_en": "Open worldwide to designers, students and teams; up to 5 people a team in Product and 3 in Creativity. The deadline comes from an Iranian listings site; check it on the official site before you submit.",
+   "website": "http://www.ykwjdesign.com/",
+   "sources": [
+    {
+     "label": "فستیوارت",
+     "url": "https://www.festivart.ir/%D9%81%D8%B1%D8%A7%D8%AE%D9%88%D8%A7%D9%86-%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA%DB%8C-2026-innovmetal-award/"
+    },
+    {
+     "label": "Artinfoland",
+     "url": "https://artinfoland.com/opportunities/2026-innovmetal-award-industrial-design-competition/"
+    }
+   ],
+   "scope": "world",
+   "fee": "free",
+   "added": "2026-10-24"
+  },
+  {
+   "id": "persian-garden-suite",
+   "domain": "design",
+   "disciplines": [
+    "architecture",
+    "urban_landscape"
+   ],
+   "title_fa": "مسابقه‌ی بین‌المللی معماری «سوئیت باغ ایرانی»، تورنتو",
+   "title_en": "Persian Garden Suite: international architecture competition, Toronto",
+   "organizer_fa": "انجمن معماران و هنرمندان ایرانی‌کانادایی، با همکاری راه‌شهر",
+   "organizer_en": "Iranian Canadian Architects & Artists Forum (ICAAF), with Rahshahr",
+   "deadline": "2026-11-30T20:29:00+00:00",
+   "summary_fa": "طراحی یک پاویون معاصر با الهام از باغ ایرانی برای فضای شهری تورنتو؛ ترکیبی از معماری، منظر و فضای عمومی. این مهلت برای ثبت‌نام است و آخرین مهلت ارسال طرح ۱۱ فروردین ۱۴۰۶ (۳۱ مارس ۲۰۲۷) است. به برنده جایزه‌ی نقدی و فرصت انتشار می‌دهند.",
+   "summary_en": "Design a contemporary pavilion inspired by the Persian garden for Toronto, joining architecture, landscape and public space. This deadline is for registration; designs are due 31 March 2027. The winner gets a cash prize and publication.",
+   "eligibility_fa": "آزاد برای معماران، معماران منظر، طراحان، هنرمندان و دانشجویان از همه‌ی کشورها. هزینه‌ی ثبت‌نام در منبع ذکر نشده است.",
+   "eligibility_en": "Open worldwide to architects, landscape architects, designers, artists and students. The source doesn't list a fee.",
+   "website": "https://www.icaaf.ca/competition",
+   "sources": [
+    {
+     "label": "Toronto Society of Architects",
+     "url": "https://torontosocietyofarchitects.ca/?p=185542"
+    }
+   ],
+   "scope": "world",
+   "fee": "unknown",
+   "added": "2026-10-24"
+  },
+  {
+   "id": "celsys-illustration-49",
+   "domain": "design",
+   "disciplines": [
+    "illustration"
+   ],
+   "scope": "world",
+   "fee": "free",
+   "title_fa": "چهل‌ونهمین مسابقه‌ی بین‌المللی تصویرسازی (موضوع: موجودات ترسناک)",
+   "title_en": "49th International Illustration Contest: Spooky Creatures",
+   "organizer_fa": "شرکت Celsys، سازنده‌ی Clip Studio Paint، ژاپن",
+   "organizer_en": "Celsys, makers of Clip Studio Paint, Japan",
+   "deadline": "2026-11-03T23:59:00+00:00",
+   "summary_fa": "تصویرسازی با موضوع «موجودات ترسناک»: هیولا، روح یا موجودات افسانه‌ای. اثر را عمومی در ایکس، اینستاگرام یا گروه فیسبوک مسابقه با هشتگ #cspcontest49 منتشر کنید (در اینستاگرام @clipstudioofficial را هم تگ کنید). استفاده از هوش مصنوعی مولد، حتی بخشی، ممنوع است. جایزه‌ی نفر اول ۲٬۰۰۰ دلار است.",
+   "summary_en": "Illustrate \"Spooky Creatures\": monsters, ghosts or folklore beings. Post the work publicly on X, Instagram or the contest Facebook group with #cspcontest49 (tag @clipstudioofficial on Instagram). Generative AI, even in part, is banned. First prize is $2,000.",
+   "eligibility_fa": "رایگان. محدودیت ملیت یا سنی در قوانین ذکر نشده. نتایج اوایل آذر اعلام می‌شود.",
+   "eligibility_en": "Free. No nationality or age limit is listed. Results are due in early December.",
+   "website": "https://www.clipstudio.net/en/cspcontest49",
+   "sources": [
+    {
+     "label": "فستیوارت",
+     "url": "https://www.festivart.ir/%D9%81%D8%B1%D8%A7%D8%AE%D9%88%D8%A7%D9%86-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%D8%B3%D8%A7%D8%B2%DB%8C-49th-international-illustration-contest/"
+    }
+   ],
+   "added": "2026-10-31"
+  },
+  {
+   "id": "chicago-latino-poster-43",
+   "domain": "design",
+   "disciplines": [
+    "graphic_design"
+   ],
+   "scope": "world",
+   "fee": "free",
+   "title_fa": "مسابقه‌ی پوستر چهل‌وسومین جشنواره‌ی فیلم لاتین شیکاگو",
+   "title_en": "43rd Chicago Latino Film Festival poster contest",
+   "organizer_fa": "مرکز فرهنگی لاتین شیکاگو",
+   "organizer_en": "International Latino Cultural Center of Chicago",
+   "deadline": "2026-12-02T05:59:00+00:00",
+   "summary_fa": "طراحی پوستر جشنواره (۱۵ تا ۲۶ آوریل ۲۰۲۷) با مفهوم «داستان‌های لاتین برای فیلم‌دوستان». هر شرکت‌کننده تا سه طرح می‌فرستد؛ طرح عمودی ۱۸×۲۴ اینچ، فایل JPG یا PNG. طرح کاملاً ساخته‌ی هوش مصنوعی پذیرفته نیست. جایزه ۱٬۰۰۰ دلار و تبدیل شدن طرح به تصویر رسمی جشنواره است.",
+   "summary_en": "Design the festival poster (15 to 26 April 2027) on \"Latino Stories for Movie Lovers\". Up to three designs each; vertical 18×24 in, JPG or PNG. Fully AI-generated work is not accepted. The prize is $1,000 and the winner becomes the festival image.",
+   "eligibility_fa": "رایگان و برای افراد، گروه‌ها و شرکت‌های طراحی از همه‌ی کشورها. اولویت با هنرمندان ایلینوی و غرب میانه‌ی آمریکا و هنرمندان لاتینی‌تبار است. مهلت: پایان روز ۱۰ آذر به وقت شیکاگو.",
+   "eligibility_en": "Free, open to individuals, groups and design firms worldwide. Priority goes to Illinois and Midwest artists and to Latino-origin artists. Deadline is the end of 1 December, Chicago time.",
+   "website": "https://chicagolatinofilmfestival.org/poster-contest",
+   "sources": [
+    {
+     "label": "فستیوارت",
+     "url": "https://www.festivart.ir/%D9%81%D8%B1%D8%A7%D8%AE%D9%88%D8%A7%D9%86-%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C-%D9%BE%D9%88%D8%B3%D8%AA%D8%B1-43rd-chicago-latino-film-festival-poster-contest/"
+    }
+   ],
+   "added": "2026-10-31"
+  },
+  {
+   "id": "marca-corona-2027",
+   "domain": "design",
+   "disciplines": [
+    "ceramics_craft"
+   ],
+   "scope": "world",
+   "fee": "free",
+   "title_fa": "جایزه‌ی Marca Corona 2027 برای هنرمندان و طراحان زیر ۳۵ سال",
+   "title_en": "Marca Corona Award 2027 for artists and designers under 35",
+   "organizer_fa": "Marca Corona (سرامیک)، ایتالیا",
+   "organizer_en": "Marca Corona (ceramics), Italy",
+   "deadline": "2027-01-11T22:59:00+00:00",
+   "summary_fa": "پنجمین دوره با موضوع «نشانه‌های مشترک»: پیوند و همکاری انسان‌ها، بیان‌شده با هنر سرامیک. داوران پنج فینالیست انتخاب می‌کنند. برنده جایزه‌ی نقدی (۱٬۵۰۰ یورو طبق متن جایزه) و دوره‌ی اقامت هنری در کارخانه می‌گیرد و اثرش ساخته و وارد مجموعه‌ی شرکت می‌شود. برنده ۵ فوریه‌ی ۲۰۲۷ در بولونیا اعلام می‌شود.",
+   "summary_en": "Fifth edition on \"Shared Signs\": human connection and collaboration, expressed through ceramics. A jury picks five finalists. The winner gets a cash prize (€1,500 per the award text) and a residency at the factory, and the work is made and joins the company collection. Winner announced 5 February 2027 in Bologna.",
+   "eligibility_fa": "رایگان، برای هنرمندان و طراحان نوظهور ۱۸ تا ۳۵ ساله. شرط ملیت در منبع نیامده؛ پیش از ثبت‌نام قوانین رسمی را درباره‌ی شرکت از ایران و دریافت جایزه بخوانید.",
+   "eligibility_en": "Free, for emerging artists and designers aged 18 to 35. The source lists no nationality limit; read the official rules on entering from Iran and on receiving a prize before you register.",
+   "website": "https://www.galleriamarcacorona.com/en/marca-corona-2026-2027-award/",
+   "sources": [
+    {
+     "label": "گاه‌شمار رسمی جایزه",
+     "url": "https://www.galleriamarcacorona.com/premio-marca-corona-2026-2027/"
+    },
+    {
+     "label": "Designboom",
+     "url": "https://www.designboom.com/competition/marca-corona-award-2027-contest-for-artists-and-designers-under-35/"
+    }
+   ],
+   "added": "2026-10-31"
+  },
+  {
+   "id": "ifda-2027",
+   "domain": "design",
+   "disciplines": [
+    "furniture_design"
+   ],
+   "scope": "world",
+   "fee": "paid",
+   "title_fa": "مسابقه‌ی بین‌المللی طراحی مبلمان آساهیکاوا (IFDA) 2027، موضوع «ریشه»",
+   "title_en": "International Furniture Design Competition Asahikawa (IFDA) 2027: Origin",
+   "organizer_fa": "کمیته‌ی برگزاری IFDA، ژاپن",
+   "organizer_en": "IFDA Organizing Committee, Japan",
+   "deadline": "2026-12-11T20:29:00+00:00",
+   "summary_fa": "طرح تازه و منتشرنشده‌ی مبلمان چوبی که رابطه‌ی مبلمان را با ماده، دست‌ساز، فناوری و طراحی بررسی کند. جایزه‌ی اول ۳ میلیون ین، دوم ۵۰۰ هزار ین و سوم ۳۰۰ هزار ین است.",
+   "summary_en": "A new, unpublished wooden furniture design exploring how furniture relates to material, craft, technology and design. First prize is JPY 3,000,000, second 500,000 and third 300,000.",
+   "eligibility_fa": "هزینه‌ی ثبت‌نام ۱۰٬۰۰۰ ین برای هر اثر. در منبع آمده که در دوره‌های قبل از ۷۹ کشور شرکت‌کننده بوده، ولی شرط فعلی ملیت صراحتاً نیامده؛ قوانین رسمی را بخوانید.",
+   "eligibility_en": "Entry costs JPY 10,000 per work. Past editions drew entries from 79 countries, but the current rules on nationality are not stated; read the official rules.",
+   "website": "https://ifda.jp/en/",
+   "sources": [
+    {
+     "label": "Designboom",
+     "url": "https://www.designboom.com/competition/international-furniture-design-competition-asahikawa-ifda/"
+    }
+   ],
+   "added": "2026-10-31"
+  },
+  {
+   "id": "uxda-spring-2027",
+   "domain": "design",
+   "disciplines": [
+    "ux_digital"
+   ],
+   "scope": "world",
+   "fee": "paid",
+   "title_fa": "جایزه‌ی UX Design Awards، دوره‌ی بهار ۲۰۲۷",
+   "title_en": "UX Design Awards, Spring 2027",
+   "organizer_fa": "International Design Zentrum Berlin (IDZ)",
+   "organizer_en": "International Design Zentrum Berlin (IDZ)",
+   "deadline": "2026-11-17T22:59:00+00:00",
+   "summary_fa": "جایزه‌ی بین‌المللی تجربه‌ی کاربری برای محصول و خدمت دیجیتال. ثبت اثر از ۱ سپتامبر تا ۱۷ نوامبر ۲۰۲۶ ساعت ۲۳:۵۹ به وقت اروپای مرکزی باز است.",
+   "summary_en": "An international award for digital product and service experience. Submissions run from 1 September to 17 November 2026, 23:59 CET.",
+   "eligibility_fa": "هزینه دارد. در صفحه‌ی مهلت‌ها هزینه نیامده؛ در دوره‌های قبل ۳۲۰ یورو برای حرفه‌ای‌ها و ۷۰ یورو برای تازه‌کارها بوده. صفحه‌ی رسمی را ببینید. Designboom مهلت را ۱۵ نوامبر نوشته و سایت رسمی ۱۷ نوامبر؛ سایت رسمی ملاک است.",
+   "eligibility_en": "Paid. The dates page does not list the fee; in earlier cycles it was €320 for professionals and €70 for New Talents. Check the official site. Designboom says 15 November while the official site says 17 November; the official site is used.",
+   "website": "https://ux-design-awards.com/enter",
+   "sources": [
+    {
+     "label": "سایت رسمی",
+     "url": "https://ux-design-awards.com/enter/dates"
+    },
+    {
+     "label": "Designboom",
+     "url": "https://www.designboom.com/competition/call-for-entries-ux-design-awards-spring-2027/"
+    }
+   ],
+   "added": "2026-10-31"
+  },
+  {
+   "id": "bolu-poster-7",
+   "domain": "design",
+   "disciplines": [
+    "graphic_design"
+   ],
+   "scope": "world",
+   "fee": "free",
+   "title_fa": "هفتمین مسابقه‌ی بین‌المللی طراحی پوستر بولو، موضوع «فراتر از افق: طراحی آینده‌ای پایدار»",
+   "title_en": "7th Bolu International Poster Design Competition: Beyond Horizons",
+   "organizer_fa": "بولو، ترکیه",
+   "organizer_en": "Bolu, Türkiye",
+   "deadline": "2026-11-01T20:29:00+00:00",
+   "summary_fa": "پوستر با موضوع آینده‌ی پایدار. فایل A3 عمودی، RGB و JPG. محدودیتی برای تعداد پوستر نیست. مهلت فردا تمام می‌شود.",
+   "summary_en": "A poster on a sustainable future. A3 vertical, RGB, JPG. No limit on the number of posters. It closes tomorrow.",
+   "eligibility_fa": "رایگان. تاریخ مهلت را فقط از فهرست‌های تجمیعی گرفته‌ایم و در سایت رسمی پیدا نکردیم؛ پیش از ارسال تأیید کنید.",
+   "eligibility_en": "Free. The deadline comes only from listing sites and was not found on the official site; confirm before you submit.",
+   "website": "https://m.graphiccompetitions.com/graphic-design/7th-bolu-international-poster-design-competition",
+   "sources": [
+    {
+     "label": "Artinfoland",
+     "url": "https://artinfoland.com/opportunities/7th-bolu-international-poster-design-competition/"
+    },
+    {
+     "label": "Graphic Competitions",
+     "url": "https://m.graphiccompetitions.com/graphic-design/7th-bolu-international-poster-design-competition"
+    }
+   ],
+   "added": "2026-10-31"
+  },
+  {
+   "id": "animayo-poster-2027",
+   "domain": "design",
+   "disciplines": [
+    "graphic_design"
+   ],
+   "scope": "world",
+   "fee": "free",
+   "title_fa": "مسابقه‌ی بین‌المللی پوستر جشنواره‌ی Animayo 2027 (گران‌کاناریا)",
+   "title_en": "Animayo 2027 International Poster Contest (Gran Canaria)",
+   "organizer_fa": "جشنواره‌ی Animayo، اسپانیا",
+   "organizer_en": "Animayo festival, Spain",
+   "deadline": "2026-12-31T23:59:00+00:00",
+   "summary_fa": "طراحی پوستر رسمی جشنواره‌ی انیمیشن، جلوه‌های ویژه و بازی (۵ تا ۸ مه ۲۰۲۷). جایزه طبق یک فهرست ۵۰۰ یورو است.",
+   "summary_en": "Design the official poster of the animation, VFX and games festival (5 to 8 May 2027). A listing gives the prize as €500.",
+   "eligibility_fa": "رایگان و بین‌المللی. مهلت و جایزه را فقط از فهرست‌های تجمیعی گرفته‌ایم؛ در دوره‌های قبل حداقل سن ۱۶ سال بوده. قوانین رسمی را ببینید.",
+   "eligibility_en": "Free and international. Deadline and prize come only from listing sites; earlier editions required age 16 or older. Check the official rules.",
+   "website": "https://www.animayo.com",
+   "sources": [
+    {
+     "label": "آیین‌نامه رسمی مسابقه",
+     "url": "https://www.animayo.com/?accion=concurso_carteles&lang=es"
+    },
+    {
+     "label": "Artinfoland",
+     "url": "https://artinfoland.com/opportunities/animayo-gran-canaria-2027/"
+    },
+    {
+     "label": "For9a",
+     "url": "https://www.for9a.com/en/opportunity/animayo-international-poster-design-competition"
+    }
+   ],
+   "added": "2026-10-31"
+  },
+  {
+   "id": "gusan-children-1405",
+   "domain": "visual_art",
+   "disciplines": [
+    "painting"
+   ],
+   "title_fa": "اگر می‌توانستم دنیای خود را بسازم…",
+   "title_en": "If I could build my own world…",
+   "organizer_fa": "خانه هنر گوسان",
+   "organizer_en": "Gusan Art House",
+   "deadline": "2027-01-05T20:29:00+00:00",
+   "summary_fa": "فراخوان نقاشی برای یک نمایشگاه گروهی کودک و نوجوان.",
+   "summary_en": "Open call for a group painting exhibition by children and teenagers.",
+   "eligibility_fa": "۷ تا ۱۴ سال. شرایط و فرم ارسال اثر در صفحهٔ فراخوان آمده است.",
+   "eligibility_en": "Ages 7–14. See the organiser’s page for rules and the submission form.",
+   "website": "https://gusanarthouse.com/festivals/if-i-could",
+   "sources": [
+    {
+     "label": "خانه هنر گوسان",
+     "url": "https://gusanarthouse.com/festivals/if-i-could"
+    }
+   ],
+   "scope": "iran",
+   "fee": "unknown",
+   "added": "2026-12-13"
+  }
+ ]
 }

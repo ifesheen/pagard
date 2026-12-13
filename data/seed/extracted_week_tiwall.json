@@ -38,7 +38,11 @@
    ],
    "source_url": "https://www.tiwall.com/p/ostad.lolo3",
    "source_tier": 2,
-   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so.",
+   "also_sources": [
+    "https://davvvat.ir/events/tehran/performance"
+   ],
+   "corroborations": 1
   },
   {
    "title_fa": "جنگ شاد سگ‌های نگهبان با حضور رومی",
@@ -71,24 +75,6 @@
     "شایان بهمنی"
    ],
    "source_url": "https://www.tiwall.com/p/harrypotter3",
-   "source_tier": 2,
-   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
-  },
-  {
-   "title_fa": "خانواده لیان شامپو ۲",
-   "type": "other",
-   "venue_name_fa": "سالن ابراهیم مرادی - انزلی",
-   "venue_address": "انزلی، میدان مالا، خیابان معلم، اداره فرهنگ و ارشاد اسلامی، سالن زنده یاد ابراهیم مرادی",
-   "date_start_iso": "2026-12-04",
-   "date_end_iso": "2026-12-11",
-   "disciplines": [
-    "drama"
-   ],
-   "domain_hint": "theater",
-   "participants": [
-    "مجتبی دهقان"
-   ],
-   "source_url": "https://www.tiwall.com/p/lianshampo4",
    "source_tier": 2,
    "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
   },
@@ -201,24 +187,6 @@
    "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
   },
   {
-   "title_fa": "چایخونه غمبر",
-   "type": "other",
-   "venue_name_fa": "تماشاخانه آن - نجف آباد",
-   "venue_address": "نجف آباد، امام خمینی غربی، بین باستانی و ریاضی، نرسیده به کلینیک خانواده جنب کلینیک مهسا، مجموعه تئاتر آن",
-   "date_start_iso": "2026-11-25",
-   "date_end_iso": "2026-12-05",
-   "disciplines": [
-    "drama"
-   ],
-   "domain_hint": "theater",
-   "participants": [
-    "رامین خرمک"
-   ],
-   "source_url": "https://www.tiwall.com/p/chaykhaneh",
-   "source_tier": 2,
-   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
-  },
-  {
    "title_fa": "آخرین لایه‌های لاستیکی",
    "type": "other",
    "venue_name_fa": "بوتیک هنر ایران - سالن ۶",
@@ -309,24 +277,6 @@
    "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
   },
   {
-   "title_fa": "رفته بودیم فرود را نبینیم، برگردیم",
-   "type": "other",
-   "venue_name_fa": "سالن اجتماعات باشگاه کارمندی نفت - گچساران",
-   "venue_address": "گچساران، رو به روی جاده سلامت، سالن باشگاه فرهنگی نفت گچساران",
-   "date_start_iso": "2026-11-25",
-   "date_end_iso": "2026-12-01",
-   "disciplines": [
-    "drama"
-   ],
-   "domain_hint": "theater",
-   "participants": [
-    "مهرداد علی پور"
-   ],
-   "source_url": "https://www.tiwall.com/p/foroud2",
-   "source_tier": 2,
-   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
-  },
-  {
    "title_fa": "مه",
    "type": "other",
    "venue_name_fa": "تئاتر هامون - سالن ۱",
@@ -363,24 +313,6 @@
    "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
   },
   {
-   "title_fa": "چکامه چهل هزار چلچله",
-   "type": "other",
-   "venue_name_fa": "اداره فرهنگ و ارشاد اسلامی - سیرجان",
-   "venue_address": "سیرجان، بلوار نماز، خیابان ارشادنو، سالن آمفى تئاتر غدیر، اداره فرهنگ و ارشاد اسلامی",
-   "date_start_iso": "2026-11-14",
-   "date_end_iso": "2026-12-04",
-   "disciplines": [
-    "drama"
-   ],
-   "domain_hint": "theater",
-   "participants": [
-    "مازیار رفعتی"
-   ],
-   "source_url": "https://www.tiwall.com/p/chelchele",
-   "source_tier": 2,
-   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
-  },
-  {
    "title_fa": "افسانه‌های تبای",
    "type": "other",
    "venue_name_fa": "خانه نمایش مهرگان - سالن ۱",
@@ -413,24 +345,6 @@
     "رضا تیشکو حیدری"
    ],
    "source_url": "https://www.tiwall.com/p/bekhabam",
-   "source_tier": 2,
-   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
-  },
-  {
-   "title_fa": "آنومی",
-   "type": "other",
-   "venue_name_fa": "تالار اندیشه اداره فرهنگ و ارشاد اسلامی - گلپایگان",
-   "venue_address": "گلپایگان، بلوار سلمان فارسی، کوچه ۸، پارک هفده تن",
-   "date_start_iso": "2026-11-19",
-   "date_end_iso": "2026-12-11",
-   "disciplines": [
-    "drama"
-   ],
-   "domain_hint": "theater",
-   "participants": [
-    "مهدی صبوحی"
-   ],
-   "source_url": "https://www.tiwall.com/p/anomie",
    "source_tier": 2,
    "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
   },
@@ -575,24 +489,6 @@
     "بهزاد عبدی"
    ],
    "source_url": "https://www.tiwall.com/p/amirkabir7",
-   "source_tier": 2,
-   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
-  },
-  {
-   "title_fa": "کروکودیل",
-   "type": "other",
-   "venue_name_fa": "اداره فرهنگ و ارشاد دلیجان- سالن بلک باکس",
-   "venue_address": "دلیجان، بلوار امام خمینی، بلوار مطهری، اداره فرهنگ و ارشاد اسلامی دلیجان",
-   "date_start_iso": "2026-11-15",
-   "date_end_iso": "2026-12-21",
-   "disciplines": [
-    "drama"
-   ],
-   "domain_hint": "theater",
-   "participants": [
-    "کتایون هاشمی"
-   ],
-   "source_url": "https://www.tiwall.com/p/korokodil9",
    "source_tier": 2,
    "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
   },
@@ -868,7 +764,13 @@
    ],
    "source_url": "https://www.tiwall.com/p/naghsh.ab",
    "source_tier": 2,
-   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so.",
+   "also_sources": [
+    "https://qazieh.com/review/tehran-theatre-azar-1405/"
+   ],
+   "corroborations": 1,
+   "about_fa": "ساعت اعلام‌شده ۱۹:۰۰ است. سانس همان روز را در صفحهٔ بلیت بررسی کنید.",
+   "about_en": "Published start time is 19:00. Check the ticket page for individual dates."
   },
   {
    "title_fa": "شام با خون آشام",
@@ -903,24 +805,6 @@
     "شکوفه عزیزی"
    ],
    "source_url": "https://www.tiwall.com/p/emshab8",
-   "source_tier": 2,
-   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
-  },
-  {
-   "title_fa": "قرار ملاقات",
-   "type": "other",
-   "venue_name_fa": "مجتمع فرهنگی هنری قلم نسیم شهر",
-   "venue_address": "نسیم شهر (شهرک بهارستان)، میدان هفت تیر،‌ ابتدای بلوار امام خمینی، روبروی بوستان استاد شهریار",
-   "date_start_iso": "2026-11-21",
-   "date_end_iso": "2026-12-21",
-   "disciplines": [
-    "drama"
-   ],
-   "domain_hint": "theater",
-   "participants": [
-    "احسان هاشمی"
-   ],
-   "source_url": "https://www.tiwall.com/p/molaghat7",
    "source_tier": 2,
    "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
   },
@@ -1015,48 +899,12 @@
    "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
   },
   {
-   "title_fa": "کنسک",
-   "type": "other",
-   "venue_name_fa": "مجتمع فرهنگی هنری اسرار - پلاتو امیرشاهی - سبزوار",
-   "venue_address": "سبزوار، میدان لاله، مجتمع فرهنگی هنری اسرار",
-   "date_start_iso": "2026-11-25",
-   "date_end_iso": "2026-12-16",
-   "disciplines": [
-    "drama"
-   ],
-   "domain_hint": "theater",
-   "participants": [
-    "حامد مجیدی"
-   ],
-   "source_url": "https://www.tiwall.com/p/kanesk",
-   "source_tier": 2,
-   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
-  },
-  {
-   "title_fa": "شکلات تلخ",
-   "type": "other",
-   "venue_name_fa": "تماشاخانه روزنه آبی - صومعه سرا",
-   "venue_address": "صومعه‌سرا، عربان صیقلان، بعد از کوچه ساجدی، آموزشگاه هنرهای نمایشی روزنه آبی",
-   "date_start_iso": "2026-11-26",
-   "date_end_iso": "2026-12-18",
-   "disciplines": [
-    "drama"
-   ],
-   "domain_hint": "theater",
-   "participants": [
-    "مهدی مهربان"
-   ],
-   "source_url": "https://www.tiwall.com/p/chocolate2",
-   "source_tier": 2,
-   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
-  },
-  {
    "title_fa": "هم دست",
    "type": "other",
    "venue_name_fa": "عمارت نوفل‌لوشاتو",
    "venue_address": "خیابان حافظ، خیابان نوفل لوشاتو، نبش تقاطع رازی، پلاک ۱۸، عمارت نوفل‌لوشاتو",
    "date_start_iso": "2026-11-15",
-   "date_end_iso": "2026-12-20",
+   "date_end_iso": "2026-12-18",
    "disciplines": [
     "drama"
    ],
@@ -1066,7 +914,13 @@
    ],
    "source_url": "https://www.tiwall.com/p/helpmates2",
    "source_tier": 2,
-   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so.",
+   "also_sources": [
+    "https://qazieh.com/review/tehran-theatre-azar-1405/"
+   ],
+   "corroborations": 1,
+   "about_fa": "سانس‌های ۲۲ تا ۲۷ آذر برای ساعت ۱۹:۳۰ اعلام شده‌اند.",
+   "about_en": "Reported performances for 13 to 18 December start at 19:30."
   },
   {
    "title_fa": "تن لش",
@@ -1214,7 +1068,13 @@
    ],
    "source_url": "https://www.tiwall.com/p/helsinki",
    "source_tier": 2,
-   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so.",
+   "also_sources": [
+    "https://davvvat.ir/events/tehran/performance"
+   ],
+   "corroborations": 1,
+   "about_fa": "ساعت اعلام‌شده ۲۰:۳۰.",
+   "about_en": "Published start time: 20:30."
   },
   {
    "title_fa": "ویران تَن",
@@ -1501,24 +1361,6 @@
     "حسین نصیری"
    ],
    "source_url": "https://www.tiwall.com/p/suicidestore17",
-   "source_tier": 2,
-   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
-  },
-  {
-   "title_fa": "مرصع کاری قبای ماهوت",
-   "type": "other",
-   "venue_name_fa": "اداره فرهنگ گچساران - پلاتو شهید مندنی‌زاده",
-   "venue_address": "گچساران، مجتمع اداره فرهنگ و ارشاد اسلامی پلاتو شهید مندنی‌زاده",
-   "date_start_iso": "2026-11-26",
-   "date_end_iso": "2026-11-30",
-   "disciplines": [
-    "drama"
-   ],
-   "domain_hint": "theater",
-   "participants": [
-    "سید مرتضی یزدانخواه، محمد پورفریحی"
-   ],
-   "source_url": "https://www.tiwall.com/p/mahot",
    "source_tier": 2,
    "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
   },
@@ -1899,42 +1741,6 @@
    "domain_hint": "theater",
    "participants": [],
    "source_url": "https://www.tiwall.com/p/eshgh6",
-   "source_tier": 2,
-   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
-  },
-  {
-   "title_fa": "تاریکی در حصار جمجمه",
-   "type": "other",
-   "venue_name_fa": "فرهنگسرای مهر - تماشاخانه هفت رنگ - شاهرود",
-   "venue_address": "شاهرود، خیابان کمربندی، جنب فرمانداری، فرهنگسرای مهر، تماشاخانه هفت رنگ",
-   "date_start_iso": "2026-11-26",
-   "date_end_iso": "2026-12-11",
-   "disciplines": [
-    "drama"
-   ],
-   "domain_hint": "theater",
-   "participants": [
-    "علی عباسی"
-   ],
-   "source_url": "https://www.tiwall.com/p/tariki9",
-   "source_tier": 2,
-   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
-  },
-  {
-   "title_fa": "دیگر مرا صدا نزن مادر",
-   "type": "other",
-   "venue_name_fa": "سالن شماره ۱ انجمن نمایش - تالار مرکزی قم",
-   "venue_address": "انتهای بلوار امام موسی صدر (خاک فرج) میدان نواب صفوی، تالار فرهنگ و هنر استان قم",
-   "date_start_iso": "2026-11-27",
-   "date_end_iso": "2026-12-01",
-   "disciplines": [
-    "drama"
-   ],
-   "domain_hint": "theater",
-   "participants": [
-    "مراد اسکندری"
-   ],
-   "source_url": "https://www.tiwall.com/p/mother26",
    "source_tier": 2,
    "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
   },
@@ -2418,7 +2224,13 @@
    ],
    "source_url": "https://www.tiwall.com/p/medea36",
    "source_tier": 2,
-   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so.",
+   "also_sources": [
+    "https://qazieh.com/review/tehran-theatre-azar-1405/"
+   ],
+   "corroborations": 1,
+   "about_fa": "ساعت اعلام‌شده ۱۹:۰۰ است. فروش سانس مشخص هنوز تأیید نشده است.",
+   "about_en": "The published time is 19:00. Ticket availability for individual dates is unconfirmed."
   },
   {
    "title_fa": "جشن تولد",
@@ -2482,7 +2294,13 @@
    "participants": [],
    "source_url": "https://www.tiwall.com/p/hasanzirak",
    "source_tier": 2,
-   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
+   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so.",
+   "also_sources": [
+    "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/"
+   ],
+   "corroborations": 1,
+   "about_fa": "در برنامهٔ این هفته برای ۲۶ و ۲۷ آذر در رزمال اعلام شده است.",
+   "about_en": "The weekly programme lists performances at Rose Mall on 17 and 18 December."
   },
   {
    "title_fa": "سه‌نوازی حسام اینانلو | مازیار یونسی | روزبه فدوی",
@@ -2705,20 +2523,6 @@
    "domain_hint": "music",
    "participants": [],
    "source_url": "https://www.tiwall.com/p/r.sdg217",
-   "source_tier": 2,
-   "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
-  },
-  {
-   "title_fa": "محمد علیزاده",
-   "type": "other",
-   "venue_name_fa": "آرش مال - منطقه آزاد انزلی",
-   "venue_address": "جاده رشت، انزلی، جاده زیبا کنار، منطقه آزاد انزلی، فاز تجارت و گردشگری",
-   "date_start_iso": "2026-12-04",
-   "date_end_iso": "2026-12-05",
-   "disciplines": [],
-   "domain_hint": "music",
-   "participants": [],
-   "source_url": "https://www.tiwall.com/p/m.aliz114",
    "source_tier": 2,
    "notes": "Read from the Tiwall show page. Show times load by script and are not read; the app says so."
   },

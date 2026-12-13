@@ -1,395 +1,693 @@
 {
-  "_comment": "Gallery directory. Intros are written from the cited sources; galleries without an intro show only facts from their listings. Photos are Wikimedia Commons images under CC BY-SA, credited in app/media/credits.json.",
-  "galleries": [
-    {
-      "id": "tmoca",
-      "name_fa": "موزه‌ی هنرهای معاصر تهران",
-      "name_en": "Tehran Museum of Contemporary Art",
-      "match": [],
-      "area_fa": "پارک لاله",
-      "area_en": "Laleh Park",
-      "intro_fa": "موزه‌ای که در مهر ۱۳۵۶ در پارک لاله افتتاح شد، با طراحی کامران دیبا. بیشتر فضای آن زیر زمین است و مسیری مارپیچ گالری‌ها را به هم وصل می‌کند. مجموعه‌ی آن بیش از ۳۰۰۰ اثر دارد، از جمله یکی از مهم‌ترین مجموعه‌های هنر مدرن غرب در بیرون از اروپا و آمریکا و مجموعه‌ای بزرگ از هنر مدرن و معاصر ایران.",
-      "intro_en": "Opened in October 1977 in Laleh Park and designed by Kamran Diba. Most of the building is underground, with a spiral walkway linking the galleries. The collection holds more than 3,000 works, including one of the most important collections of modern Western art outside Europe and North America and a large body of modern and contemporary Iranian art.",
-      "kind": "museum",
-      "image": "tmoca",
-      "website": "https://tmoca.com",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Tehran_Museum_of_Contemporary_Art"
-      ],
-      "geo": {
-        "lat": 35.71146,
-        "lon": 51.39043,
-        "precision": "exact",
-        "via": "OpenStreetMap"
-      }
-    },
-    {
-      "id": "artists-house",
-      "name_fa": "خانه‌ی هنرمندان ایران",
-      "name_en": "Iranian Artists Forum",
-      "match": [],
-      "area_fa": "پارک هنرمندان",
-      "area_en": "Honarmandan Park",
-      "intro_fa": "مجموعه‌ای فرهنگی در پارک هنرمندان در مرکز تهران با چند گالری و سالن. افتتاحیه‌ی «ماه هنر تهران» در مرداد ۱۴۰۵ در همین‌جا برگزار شد و در سال‌های گذشته برنامه‌های هفته‌ی گرافیک هم این‌جا میزبانی شده است.",
-      "intro_en": "A cultural complex in Honarmandan Park in central Tehran with several galleries and halls. Tehran Art Month opened here in August 2026, and Graphic Week programmes have been hosted here in past years.",
-      "kind": "center",
-      "image": "artists-house",
-      "sources": [
-        "https://mizehonari.ir/"
-      ],
-      "geo": {
-        "lat": 35.70933,
-        "lon": 51.42084,
-        "precision": "exact",
-        "via": "OpenStreetMap"
-      }
-    },
-    {
-      "id": "niavaran",
-      "name_fa": "فرهنگسرای نیاوران",
-      "name_en": "Niavaran Cultural Center",
-      "match": [],
-      "area_fa": "نیاوران",
-      "area_en": "Niavaran",
-      "intro_fa": "مجموعه‌ی فرهنگی در شمال تهران با چند گالری که نمایشگاه‌های هنرهای تجسمی و خوشنویسی برگزار می‌کند.",
-      "intro_en": "A cultural centre in northern Tehran whose galleries host visual art and calligraphy shows.",
-      "kind": "center",
-      "image": "niavaran",
-      "geo": {
-        "lat": 35.80812,
-        "lon": 51.4695,
-        "precision": "exact",
-        "via": "OpenStreetMap"
-      }
-    },
-    {
-      "id": "golestan-center",
-      "name_fa": "فرهنگسرای گلستان",
-      "name_en": "Golestan Cultural Center",
-      "match": [
-        "Golestan Cultural Center"
-      ],
-      "area_fa": "نارمک",
-      "area_en": "Narmak",
-      "intro_fa": "",
-      "intro_en": "",
-      "kind": "center",
-      "geo": {
-        "lat": 35.72876,
-        "lon": 51.48356,
-        "precision": "exact",
-        "via": "OpenStreetMap"
-      }
-    },
-    {
-      "id": "itcube",
-      "name_fa": "گالری ایت‌کیوب",
-      "name_en": "ITCube Gallery",
-      "match": [
-        "ITCube Gallery"
-      ],
-      "area_fa": "اقدسیه",
-      "area_en": "Aghdasiyeh",
-      "intro_fa": "",
-      "intro_en": "",
-      "kind": "gallery",
-      "geo": {
-        "lat": 35.8049,
-        "lon": 51.47655,
-        "precision": "street",
-        "via": "OpenStreetMap"
-      }
-    },
-    {
-      "id": "shirin",
-      "name_fa": "گالری شیرین",
-      "name_en": "Shirin Gallery",
-      "match": [
-        "Shirin Gallery"
-      ],
-      "area_fa": "کریم‌خان",
-      "area_en": "Karim Khan",
-      "intro_fa": "",
-      "intro_en": "",
-      "kind": "gallery",
-      "geo": {
-        "lat": 35.7199,
-        "lon": 51.41835,
-        "precision": "exact",
-        "via": "OpenStreetMap"
-      }
-    },
-    {
-      "id": "homa",
-      "name_fa": "گالری هما",
-      "name_en": "Homa Gallery",
-      "match": [
-        "Homa Gallery"
-      ],
-      "area_fa": "کریم‌خان",
-      "area_en": "Karim Khan",
-      "intro_fa": "",
-      "intro_en": "",
-      "kind": "gallery",
-      "geo": {
-        "lat": 35.711,
-        "lon": 51.417,
-        "precision": "area",
-        "via": "estimate"
-      }
-    },
-    {
-      "id": "saless",
-      "name_fa": "گالری ثالث",
-      "name_en": "Saless Gallery",
-      "match": [
-        "Saless Gallery"
-      ],
-      "area_fa": "کریم‌خان",
-      "area_en": "Karim Khan",
-      "intro_fa": "",
-      "intro_en": "",
-      "kind": "gallery",
-      "geo": {
-        "lat": 35.712,
-        "lon": 51.421,
-        "precision": "area",
-        "via": "estimate"
-      },
-      "name_fa_guess": true
-    },
-    {
-      "id": "iranshahr",
-      "name_fa": "گالری ایرانشهر",
-      "name_en": "Iranshahr Gallery",
-      "match": [
-        "Iranshahr Gallery"
-      ],
-      "area_fa": "ایرانشهر",
-      "area_en": "Iranshahr",
-      "intro_fa": "",
-      "intro_en": "",
-      "kind": "gallery",
-      "geo": {
-        "lat": 35.71,
-        "lon": 51.423,
-        "precision": "area",
-        "via": "estimate"
-      },
-      "image": "iranshahr-gallery",
-      "name_fa_guess": true
-    },
-    {
-      "id": "bostan",
-      "name_fa": "گالری بستان",
-      "name_en": "Bostan Gallery",
-      "match": [
-        "Bostan Gallery"
-      ],
-      "area_fa": "مطهری",
-      "area_en": "Motahhari",
-      "intro_fa": "",
-      "intro_en": "",
-      "kind": "gallery",
-      "geo": {
-        "lat": 35.725,
-        "lon": 51.425,
-        "precision": "area",
-        "via": "estimate"
-      }
-    },
-    {
-      "id": "asr",
-      "name_fa": "گالری عصر",
-      "name_en": "Asr Gallery",
-      "match": [
-        "Asr Gallery"
-      ],
-      "area_fa": "میرزای شیرازی",
-      "area_en": "Mirza-ye Shirazi",
-      "intro_fa": "",
-      "intro_en": "",
-      "kind": "gallery",
-      "geo": {
-        "lat": 35.722,
-        "lon": 51.413,
-        "precision": "area",
-        "via": "estimate"
-      },
-      "name_fa_guess": true
-    },
-    {
-      "id": "national-museum",
-      "name_fa": "موزه‌ی ملی ایران",
-      "name_en": "National Museum of Iran",
-      "match": [],
-      "area_fa": "خیابان سی تیر",
-      "area_en": "Si-ye Tir St",
-      "intro_fa": "غنی‌ترین مجموعه‌ی آثار باستانی ایران با بیش از سه میلیون شیء، در دو بخش: موزه‌ی ایران باستان و موزه‌ی دوران اسلامی.",
-      "intro_en": "The richest collection of Iranian antiquities, with more than three million objects, in two parts: the Museum of Ancient Iran and the Museum of the Islamic Era.",
-      "kind": "museum",
-      "image": "national-museum",
-      "sources": [
-        "https://en.wikipedia.org/wiki/National_Museum_of_Iran"
-      ],
-      "geo": {
-        "lat": 35.687,
-        "lon": 51.414,
-        "precision": "area",
-        "via": "estimate"
-      }
-    },
-    {
-      "id": "golestan",
-      "name_fa": "کاخ گلستان",
-      "name_en": "Golestan Palace",
-      "match": [],
-      "area_fa": "ارگ، مرکز تهران",
-      "area_en": "Arg, central Tehran",
-      "intro_fa": "مجموعه‌ی کاخ‌های سلطنتی قاجار و از قدیمی‌ترین بناهای تهران، ثبت‌شده در فهرست میراث جهانی یونسکو. هشت بنای آن امروز بیشتر موزه‌اند.",
-      "intro_en": "The former Qajar royal complex and one of Tehran's oldest monuments, a UNESCO World Heritage Site. Its eight palace buildings are now mostly museums.",
-      "kind": "museum",
-      "image": "golestan",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Golestan_Palace"
-      ],
-      "geo": {
-        "lat": 35.68042,
-        "lon": 51.42061,
-        "precision": "exact",
-        "via": "OpenStreetMap"
-      }
-    },
-    {
-      "id": "carpet-museum",
-      "name_fa": "موزه‌ی فرش ایران",
-      "name_en": "Carpet Museum of Iran",
-      "match": [],
-      "area_fa": "پارک لاله",
-      "area_en": "Laleh Park",
-      "intro_fa": "در کنار پارک لاله؛ در سال ۱۳۵۵ برای نمایش فرش‌های ایرانی از سراسر کشور تأسیس شد. برای دیزاینرهای پارچه و نقش، مرجعی زنده است.",
-      "intro_en": "Beside Laleh Park, founded in 1976 to show Persian carpets from across Iran. A living reference for textile and pattern designers.",
-      "kind": "museum",
-      "image": "carpet-museum",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Carpet_Museum_of_Iran"
-      ],
-      "geo": {
-        "lat": 35.71396,
-        "lon": 51.39067,
-        "precision": "exact",
-        "via": "OpenStreetMap"
-      }
-    },
-    {
-      "id": "reza-abbasi",
-      "name_fa": "موزه‌ی رضا عباسی",
-      "name_en": "Reza Abbasi Museum",
-      "match": [],
-      "area_fa": "سیدخندان",
-      "area_en": "Seyed Khandan",
-      "intro_fa": "به نام نگارگر دوره‌ی صفوی؛ مجموعه‌ای از هنر ایرانی از هزاره‌ی دوم پیش از میلاد تا دوران اسلامی.",
-      "intro_en": "Named after the Safavid painter, with Persian art from the second millennium BC through the Islamic era.",
-      "kind": "museum",
-      "image": "reza-abbasi",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Reza_Abbasi_Museum"
-      ],
-      "geo": {
-        "lat": 35.74092,
-        "lon": 51.44642,
-        "precision": "exact",
-        "via": "OpenStreetMap"
-      }
-    },
-    {
-      "id": "niavaran-complex",
-      "name_fa": "مجموعه‌ی کاخ نیاوران",
-      "name_en": "Niavaran Palace Complex",
-      "match": [],
-      "area_fa": "نیاوران",
-      "area_en": "Niavaran",
-      "intro_fa": "مجموعه‌ای از کاخ‌ها و بناهای دوره‌ی قاجار و پهلوی در شمیران.",
-      "intro_en": "A group of Qajar and Pahlavi era palaces and buildings in Shemiran.",
-      "kind": "museum",
-      "image": "niavaran-complex",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Niavaran_Complex"
-      ],
-      "geo": {
-        "lat": 35.812,
-        "lon": 51.472,
-        "precision": "area",
-        "via": "estimate"
-      }
-    },
-    {
-      "id": "city-theater",
-      "name_fa": "تئاتر شهر",
-      "name_en": "City Theater",
-      "match": [
-        "City Theater, Main Hall",
-        "City Theater, Chaharsou Hall",
-        "City Theater, Ghashghaei Hall",
-        "City Theater, Sayeh Hall",
-        "City Theater, Performance Workshop"
-      ],
-      "area_fa": "چهارراه ولیعصر",
-      "area_en": "Valiasr Crossroads",
-      "intro_fa": "شاخص‌ترین مجموعه‌ی نمایشی تهران با پنج تالار: اصلی، چهارسو، قشقایی، سایه و کارگاه نمایش. برنامه‌ی هر فصل را از پیش اعلام می‌کند.",
-      "intro_en": "Tehran's best-known theatre complex, with five halls: Main, Chaharsou, Ghashghaei, Sayeh and the Performance Workshop. It announces each season's programme in advance.",
-      "kind": "hall",
-      "image": "city-theater",
-      "sources": [
-        "https://en.wikipedia.org/wiki/City_Theater_of_Tehran"
-      ],
-      "geo": {
-        "lat": 35.70013,
-        "lon": 51.40561,
-        "precision": "exact",
-        "via": "OpenStreetMap"
-      }
-    },
-    {
-      "id": "vahdat-hall",
-      "name_fa": "تالار وحدت",
-      "name_en": "Vahdat Hall",
-      "match": [],
-      "area_fa": "خیابان حافظ",
-      "area_en": "Hafez St",
-      "intro_fa": "مجموعه‌ی هنرهای نمایشی تهران که پیش‌تر تالار رودکی نام داشت؛ خانه‌ی ارکستر سمفونیک تهران و محل اجرای بسیاری از کنسرت‌ها.",
-      "intro_en": "Tehran's performing arts hall, formerly called Roudaki Hall; home of the Tehran Symphony Orchestra and many concerts.",
-      "kind": "hall",
-      "image": "vahdat-hall",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Vahdat_Hall"
-      ],
-      "geo": {
-        "lat": 35.6994,
-        "lon": 51.41102,
-        "precision": "exact",
-        "via": "OpenStreetMap"
-      }
-    },
-    {
-      "id": "rudaki-hall",
-      "name_fa": "تالار رودکی",
-      "name_en": "Rudaki Hall",
-      "match": [
-        "Rudaki Hall"
-      ],
-      "area_fa": "تهران",
-      "area_en": "Tehran",
-      "intro_fa": "سالن کنسرتی که بنیاد رودکی برنامه‌های «طرز تازه» را در آن برگزار می‌کند.",
-      "intro_en": "A concert hall where the Roudaki Foundation runs its Tarz-e Tazeh series.",
-      "kind": "hall",
-      "geo": {
-        "lat": 35.6994,
-        "lon": 51.41102,
-        "precision": "street",
-        "via": "OpenStreetMap"
-      }
-    }
-  ],
-  "_note": "Removed 12 places that came only from news roundups with transliterated names and estimated positions. Galleries are now read from Gallery Info, with real Persian names and exact coordinates."
+ "_comment": "Gallery directory. Intros are written from the cited sources; galleries without an intro show only facts from their listings. Photos are Wikimedia Commons images under CC BY-SA, credited in app/media/credits.json.",
+ "galleries": [
+  {
+   "id": "tmoca",
+   "name_fa": "موزه‌ی هنرهای معاصر تهران",
+   "name_en": "Tehran Museum of Contemporary Art",
+   "match": [],
+   "area_fa": "پارک لاله",
+   "area_en": "Laleh Park",
+   "intro_fa": "موزه‌ای که در مهر ۱۳۵۶ در پارک لاله افتتاح شد، با طراحی کامران دیبا. بیشتر فضای آن زیر زمین است و مسیری مارپیچ گالری‌ها را به هم وصل می‌کند. مجموعه‌ی آن بیش از ۳۰۰۰ اثر دارد، از جمله یکی از مهم‌ترین مجموعه‌های هنر مدرن غرب در بیرون از اروپا و آمریکا و مجموعه‌ای بزرگ از هنر مدرن و معاصر ایران.",
+   "intro_en": "Opened in October 1977 in Laleh Park and designed by Kamran Diba. Most of the building is underground, with a spiral walkway linking the galleries. The collection holds more than 3,000 works, including one of the most important collections of modern Western art outside Europe and North America and a large body of modern and contemporary Iranian art.",
+   "kind": "museum",
+   "image": "tmoca",
+   "website": "https://tmoca.com",
+   "sources": [
+    "https://t.me/mirasbashi/21887",
+    "https://en.wikipedia.org/wiki/Tehran_Museum_of_Contemporary_Art"
+   ],
+   "geo": {
+    "lat": 35.71146,
+    "lon": 51.39043,
+    "precision": "exact",
+    "via": "OpenStreetMap"
+   },
+   "address": "تهران، خیابان کارگر شمالی، ضلع غربی پارک لاله",
+   "visit_note_fa": "نمایشگاه «جست‌وجوی ایران» تا ۳۰ آذر تمدید شده است.",
+   "visit_note_en": "The In Search of Iran exhibition runs through 21 December.",
+   "visit_checked": "2026-12-13"
+  },
+  {
+   "id": "artists-house",
+   "name_fa": "خانه‌ی هنرمندان ایران",
+   "name_en": "Iranian Artists Forum",
+   "match": [],
+   "area_fa": "پارک هنرمندان",
+   "area_en": "Honarmandan Park",
+   "intro_fa": "مجموعه‌ای فرهنگی در پارک هنرمندان در مرکز تهران با چند گالری و سالن. افتتاحیه‌ی «ماه هنر تهران» در مرداد ۱۴۰۵ در همین‌جا برگزار شد و در سال‌های گذشته برنامه‌های هفته‌ی گرافیک هم این‌جا میزبانی شده است.",
+   "intro_en": "A cultural complex in Honarmandan Park in central Tehran with several galleries and halls. Tehran Art Month opened here in August 2026, and Graphic Week programmes have been hosted here in past years.",
+   "kind": "center",
+   "image": "artists-house",
+   "sources": [
+    "https://mizehonari.ir/"
+   ],
+   "geo": {
+    "lat": 35.70933,
+    "lon": 51.42084,
+    "precision": "exact",
+    "via": "OpenStreetMap"
+   }
+  },
+  {
+   "id": "niavaran",
+   "name_fa": "فرهنگسرای نیاوران",
+   "name_en": "Niavaran Cultural Center",
+   "match": [],
+   "area_fa": "نیاوران",
+   "area_en": "Niavaran",
+   "intro_fa": "مجموعه‌ی فرهنگی در شمال تهران با چند گالری که نمایشگاه‌های هنرهای تجسمی و خوشنویسی برگزار می‌کند.",
+   "intro_en": "A cultural centre in northern Tehran whose galleries host visual art and calligraphy shows.",
+   "kind": "center",
+   "image": "niavaran",
+   "geo": {
+    "lat": 35.80812,
+    "lon": 51.4695,
+    "precision": "exact",
+    "via": "OpenStreetMap"
+   }
+  },
+  {
+   "id": "golestan-center",
+   "name_fa": "فرهنگسرای گلستان",
+   "name_en": "Golestan Cultural Center",
+   "match": [
+    "Golestan Cultural Center"
+   ],
+   "area_fa": "نارمک",
+   "area_en": "Narmak",
+   "intro_fa": "",
+   "intro_en": "",
+   "kind": "center",
+   "geo": {
+    "lat": 35.72876,
+    "lon": 51.48356,
+    "precision": "exact",
+    "via": "OpenStreetMap"
+   }
+  },
+  {
+   "id": "itcube",
+   "name_fa": "گالری ایت‌کیوب",
+   "name_en": "ITCube Gallery",
+   "match": [
+    "ITCube Gallery"
+   ],
+   "area_fa": "اقدسیه",
+   "area_en": "Aghdasiyeh",
+   "intro_fa": "",
+   "intro_en": "",
+   "kind": "gallery",
+   "geo": {
+    "lat": 35.8049,
+    "lon": 51.47655,
+    "precision": "street",
+    "via": "OpenStreetMap"
+   }
+  },
+  {
+   "id": "shirin",
+   "name_fa": "گالری شیرین",
+   "name_en": "Shirin Gallery",
+   "match": [
+    "Shirin Gallery"
+   ],
+   "area_fa": "کریم‌خان",
+   "area_en": "Karim Khan",
+   "intro_fa": "",
+   "intro_en": "",
+   "kind": "gallery",
+   "geo": {
+    "lat": 35.7199,
+    "lon": 51.41835,
+    "precision": "exact",
+    "via": "OpenStreetMap"
+   }
+  },
+  {
+   "id": "homa",
+   "name_fa": "گالری هما",
+   "name_en": "Homa Gallery",
+   "match": [
+    "Homa Gallery"
+   ],
+   "area_fa": "کریم‌خان",
+   "area_en": "Karim Khan",
+   "intro_fa": "",
+   "intro_en": "",
+   "kind": "gallery",
+   "geo": {
+    "lat": 35.711,
+    "lon": 51.417,
+    "precision": "area",
+    "via": "estimate"
+   }
+  },
+  {
+   "id": "saless",
+   "name_fa": "گالری ثالث",
+   "name_en": "Saless Gallery",
+   "match": [
+    "Saless Gallery"
+   ],
+   "area_fa": "کریم‌خان",
+   "area_en": "Karim Khan",
+   "intro_fa": "",
+   "intro_en": "",
+   "kind": "gallery",
+   "geo": {
+    "lat": 35.712,
+    "lon": 51.421,
+    "precision": "area",
+    "via": "estimate"
+   },
+   "name_fa_guess": true
+  },
+  {
+   "id": "iranshahr",
+   "name_fa": "گالری ایرانشهر",
+   "name_en": "Iranshahr Gallery",
+   "match": [
+    "Iranshahr Gallery"
+   ],
+   "area_fa": "ایرانشهر",
+   "area_en": "Iranshahr",
+   "intro_fa": "",
+   "intro_en": "",
+   "kind": "gallery",
+   "geo": {
+    "lat": 35.71,
+    "lon": 51.423,
+    "precision": "area",
+    "via": "estimate"
+   },
+   "image": "iranshahr-gallery",
+   "name_fa_guess": true
+  },
+  {
+   "id": "bostan",
+   "name_fa": "گالری بستان",
+   "name_en": "Bostan Gallery",
+   "match": [
+    "Bostan Gallery"
+   ],
+   "area_fa": "مطهری",
+   "area_en": "Motahhari",
+   "intro_fa": "",
+   "intro_en": "",
+   "kind": "gallery",
+   "geo": {
+    "lat": 35.725,
+    "lon": 51.425,
+    "precision": "area",
+    "via": "estimate"
+   }
+  },
+  {
+   "id": "asr",
+   "name_fa": "گالری عصر",
+   "name_en": "Asr Gallery",
+   "match": [
+    "Asr Gallery"
+   ],
+   "area_fa": "میرزای شیرازی",
+   "area_en": "Mirza-ye Shirazi",
+   "intro_fa": "",
+   "intro_en": "",
+   "kind": "gallery",
+   "geo": {
+    "lat": 35.722,
+    "lon": 51.413,
+    "precision": "area",
+    "via": "estimate"
+   },
+   "name_fa_guess": true
+  },
+  {
+   "id": "national-museum",
+   "name_fa": "موزه‌ی ملی ایران",
+   "name_en": "National Museum of Iran",
+   "match": [],
+   "area_fa": "خیابان سی تیر",
+   "area_en": "Si-ye Tir St",
+   "intro_fa": "غنی‌ترین مجموعه‌ی آثار باستانی ایران با بیش از سه میلیون شیء، در دو بخش: موزه‌ی ایران باستان و موزه‌ی دوران اسلامی.",
+   "intro_en": "The richest collection of Iranian antiquities, with more than three million objects, in two parts: the Museum of Ancient Iran and the Museum of the Islamic Era.",
+   "kind": "museum",
+   "image": "national-museum",
+   "sources": [
+    "https://irannationalmuseum.ir/fa/%D9%86%D9%85%D8%A7%DB%8C-%D9%85%D9%88%D8%B2%D9%87/",
+    "https://en.wikipedia.org/wiki/National_Museum_of_Iran"
+   ],
+   "geo": {
+    "lat": 35.687,
+    "lon": 51.414,
+    "precision": "area",
+    "via": "estimate"
+   },
+   "address": "تهران، ابتدای خیابان سی‌تیر، خیابان پروفسور رولن، شمارهٔ ۱",
+   "visit_note_fa": "ساعت اعلام‌شده در سایت موزه: شنبه تا چهارشنبه ۹ تا ۱۷، پنجشنبه و جمعه ۹ تا ۱۸. ساعت و وضعیت بازدید روز را از موزه بپرسید.",
+   "visit_note_en": "Published hours are 09:00–17:00 Saturday to Wednesday and 09:00–18:00 Thursday and Friday. Check directly with the museum for current opening hours and access.",
+   "visit_checked": "2026-12-13",
+   "website": "https://irannationalmuseum.ir/fa/"
+  },
+  {
+   "id": "golestan",
+   "name_fa": "کاخ گلستان",
+   "name_en": "Golestan Palace",
+   "match": [],
+   "area_fa": "ارگ، مرکز تهران",
+   "area_en": "Arg, central Tehran",
+   "intro_fa": "مجموعه‌ی کاخ‌های سلطنتی قاجار و از قدیمی‌ترین بناهای تهران، ثبت‌شده در فهرست میراث جهانی یونسکو. هشت بنای آن امروز بیشتر موزه‌اند.",
+   "intro_en": "The former Qajar royal complex and one of Tehran's oldest monuments, a UNESCO World Heritage Site. Its eight palace buildings are now mostly museums.",
+   "kind": "museum",
+   "image": "golestan",
+   "sources": [
+    "https://www.mysafar.com/mag/iran-tourism/tehran/golestan-palace/",
+    "https://en.wikipedia.org/wiki/Golestan_Palace"
+   ],
+   "geo": {
+    "lat": 35.68042,
+    "lon": 51.42061,
+    "precision": "exact",
+    "via": "OpenStreetMap"
+   },
+   "address": "تهران، خیابان پانزده خرداد، ضلع شمالی میدان ارگ",
+   "visit_note_fa": "طبق آخرین گزارش در دسترس، بازدید عمومی تا اطلاع بعدی متوقف است.",
+   "visit_note_en": "The latest available report says public visits are suspended until further notice.",
+   "visit_checked": "2026-12-13"
+  },
+  {
+   "id": "carpet-museum",
+   "name_fa": "موزه‌ی فرش ایران",
+   "name_en": "Carpet Museum of Iran",
+   "match": [],
+   "area_fa": "پارک لاله",
+   "area_en": "Laleh Park",
+   "intro_fa": "در کنار پارک لاله؛ در سال ۱۳۵۵ برای نمایش فرش‌های ایرانی از سراسر کشور تأسیس شد. برای دیزاینرهای پارچه و نقش، مرجعی زنده است.",
+   "intro_en": "Beside Laleh Park, founded in 1976 to show Persian carpets from across Iran. A living reference for textile and pattern designers.",
+   "kind": "museum",
+   "image": "carpet-museum",
+   "sources": [
+    "https://payamema.ir/payam/177688/میراث-پشت-درهای-بسته/",
+    "https://en.wikipedia.org/wiki/Carpet_Museum_of_Iran",
+    "https://visitiran.ir/attraction/carpet-museum"
+   ],
+   "geo": {
+    "lat": 35.71396,
+    "lon": 51.39067,
+    "precision": "exact",
+    "via": "OpenStreetMap"
+   },
+   "address": "تهران، خیابان کارگر شمالی، نبش خیابان دکتر فاطمی، ضلع شمال‌غربی پارک لاله",
+   "visit_note_fa": "طبق گزارش ۹ آذر، موزه پذیرای بازدیدکننده نیست.",
+   "visit_note_en": "The 30 November report says the museum is closed to visitors.",
+   "visit_checked": "2026-12-13"
+  },
+  {
+   "id": "reza-abbasi",
+   "name_fa": "موزه‌ی رضا عباسی",
+   "name_en": "Reza Abbasi Museum",
+   "match": [],
+   "area_fa": "سیدخندان",
+   "area_en": "Seyed Khandan",
+   "intro_fa": "به نام نگارگر دوره‌ی صفوی؛ مجموعه‌ای از هنر ایرانی از هزاره‌ی دوم پیش از میلاد تا دوران اسلامی.",
+   "intro_en": "Named after the Safavid painter, with Persian art from the second millennium BC through the Islamic era.",
+   "kind": "museum",
+   "image": "reza-abbasi",
+   "sources": [
+    "https://visitiran.ir/fa/attraction/%D9%85%D9%88%D8%B2%D9%87%E2%80%8C-%D8%B1%D8%B6%D8%A7-%D8%B9%D8%A8%D8%A7%D8%B3%DB%8C",
+    "https://en.wikipedia.org/wiki/Reza_Abbasi_Museum"
+   ],
+   "geo": {
+    "lat": 35.74092,
+    "lon": 51.44642,
+    "precision": "exact",
+    "via": "OpenStreetMap"
+   },
+   "address": "تهران، خیابان شریعتی، روبه‌روی دانشکدهٔ برق دانشگاه خواجه نصیرالدین طوسی",
+   "visit_note_fa": "ساعت و وضعیت بازدید روز را از موزه بپرسید.",
+   "visit_note_en": "Check directly with the museum for current opening hours and access.",
+   "visit_checked": "2026-12-13"
+  },
+  {
+   "id": "niavaran-complex",
+   "name_fa": "مجموعه‌ی کاخ نیاوران",
+   "name_en": "Niavaran Palace Complex",
+   "match": [],
+   "area_fa": "نیاوران",
+   "area_en": "Niavaran",
+   "intro_fa": "مجموعه‌ای از کاخ‌ها و بناهای دوره‌ی قاجار و پهلوی در شمیران.",
+   "intro_en": "A group of Qajar and Pahlavi era palaces and buildings in Shemiran.",
+   "kind": "museum",
+   "image": "niavaran-complex",
+   "sources": [
+    "https://payamema.ir/payam/177688/میراث-پشت-درهای-بسته/",
+    "https://en.wikipedia.org/wiki/Niavaran_Complex",
+    "https://www.mysafar.com/mag/iran-tourism/tehran/niavaran-palace/"
+   ],
+   "geo": {
+    "lat": 35.812,
+    "lon": 51.472,
+    "precision": "area",
+    "via": "estimate"
+   },
+   "address": "تهران، میدان شهید باهنر (نیاوران)، مجموعهٔ فرهنگی‌تاریخی نیاوران",
+   "visit_note_fa": "طبق گزارش ۹ آذر، بازگشایی کاخ‌موزه‌ها هنوز اعلام نشده است.",
+   "visit_note_en": "The 30 November report says reopening of the palace museums is still pending.",
+   "visit_checked": "2026-12-13"
+  },
+  {
+   "id": "city-theater",
+   "name_fa": "تئاتر شهر",
+   "name_en": "City Theater",
+   "match": [
+    "City Theater, Main Hall",
+    "City Theater, Chaharsou Hall",
+    "City Theater, Ghashghaei Hall",
+    "City Theater, Sayeh Hall",
+    "City Theater, Performance Workshop"
+   ],
+   "area_fa": "چهارراه ولیعصر",
+   "area_en": "Valiasr Crossroads",
+   "intro_fa": "شاخص‌ترین مجموعه‌ی نمایشی تهران با پنج تالار: اصلی، چهارسو، قشقایی، سایه و کارگاه نمایش. برنامه‌ی هر فصل را از پیش اعلام می‌کند.",
+   "intro_en": "Tehran's best-known theatre complex, with five halls: Main, Chaharsou, Ghashghaei, Sayeh and the Performance Workshop. It announces each season's programme in advance.",
+   "kind": "hall",
+   "image": "city-theater",
+   "sources": [
+    "https://en.wikipedia.org/wiki/City_Theater_of_Tehran"
+   ],
+   "geo": {
+    "lat": 35.70013,
+    "lon": 51.40561,
+    "precision": "exact",
+    "via": "OpenStreetMap"
+   }
+  },
+  {
+   "id": "vahdat-hall",
+   "name_fa": "تالار وحدت",
+   "name_en": "Vahdat Hall",
+   "match": [],
+   "area_fa": "خیابان حافظ",
+   "area_en": "Hafez St",
+   "intro_fa": "مجموعه‌ی هنرهای نمایشی تهران که پیش‌تر تالار رودکی نام داشت؛ خانه‌ی ارکستر سمفونیک تهران و محل اجرای بسیاری از کنسرت‌ها.",
+   "intro_en": "Tehran's performing arts hall, formerly called Roudaki Hall; home of the Tehran Symphony Orchestra and many concerts.",
+   "kind": "hall",
+   "image": "vahdat-hall",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vahdat_Hall"
+   ],
+   "geo": {
+    "lat": 35.6994,
+    "lon": 51.41102,
+    "precision": "exact",
+    "via": "OpenStreetMap"
+   }
+  },
+  {
+   "id": "rudaki-hall",
+   "name_fa": "تالار رودکی",
+   "name_en": "Rudaki Hall",
+   "match": [
+    "Rudaki Hall"
+   ],
+   "area_fa": "تهران",
+   "area_en": "Tehran",
+   "intro_fa": "سالن کنسرتی که بنیاد رودکی برنامه‌های «طرز تازه» را در آن برگزار می‌کند.",
+   "intro_en": "A concert hall where the Roudaki Foundation runs its Tarz-e Tazeh series.",
+   "kind": "hall",
+   "geo": {
+    "lat": 35.6994,
+    "lon": 51.41102,
+    "precision": "street",
+    "via": "OpenStreetMap"
+   }
+  },
+  {
+   "id": "gusan",
+   "name_fa": "خانه هنر گوسان",
+   "name_en": "Gusan Art House",
+   "kind": "gallery",
+   "area_fa": "ستارخان",
+   "area_en": null,
+   "address": "تهران، خیابان ستارخان، بعد از خیابان نیایش، بن‌بست ستارخان، پلاک ۱۰",
+   "sources": [
+    "https://gusanarthouse.com/exhibitions/parizadegan/",
+    "https://gusanarthouse.com/"
+   ],
+   "match": [],
+   "visit_note_fa": "برای نمایشگاه «پری‌زادگان»: پنجشنبه و جمعه ۱۶ تا ۱۹، سایر روزها ۱۰ تا ۱۸. یکشنبه تعطیل.",
+   "visit_note_en": "For Parizadegan: 16:00–19:00 Thursday and Friday, 10:00–18:00 on other days, closed Sunday.",
+   "visit_checked": "2026-12-13",
+   "website": "https://gusanarthouse.com/"
+  },
+  {
+   "id": "vista",
+   "name_fa": "گالری ویستا",
+   "name_en": null,
+   "kind": "gallery",
+   "area_fa": "مطهری",
+   "area_en": null,
+   "address": "تهران، خیابان مطهری، خیابان میرعماد، کوچه دوازدهم، پلاک ۱۱",
+   "sources": [
+    "https://davvvat.ir/event/49031e2a8b/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%85%D8%AC%D8%B3%D9%85%D9%87-%D9%87%D8%B2%D8%A7%D8%B1-%D8%A7%D9%81%D8%B3%D8%A7%D9%86"
+   ],
+   "match": []
+  },
+  {
+   "id": "javid",
+   "name_fa": "گالری جاوید",
+   "name_en": null,
+   "kind": "gallery",
+   "area_fa": "میدان فاطمی",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/events/tehran/gallery"
+   ],
+   "match": []
+  },
+  {
+   "id": "bashgah",
+   "name_fa": "گالری باشگاه",
+   "name_en": null,
+   "kind": "gallery",
+   "area_fa": "کریمخان",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/event/4557ab19c1/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%DA%AF%D8%B1%D9%88%D9%87%DB%8C-%D8%A8%D8%A7%D9%82%DB%8C%D9%85%D8%A7%D9%86%D8%AF%D9%87-%DB%8C%DA%A9-%D8%B1%D9%88%D8%B2"
+   ],
+   "match": []
+  },
+  {
+   "id": "khat-sefid",
+   "name_fa": "گالری خط سفید",
+   "name_en": null,
+   "kind": "gallery",
+   "area_fa": "جردن",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/events/tehran/gallery"
+   ],
+   "match": []
+  },
+  {
+   "id": "artibition",
+   "name_fa": "گالری آرتیبیشن",
+   "name_en": null,
+   "kind": "gallery",
+   "area_fa": "محمودیه",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/event/6fa8e7f52c/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%AA%D9%88%D9%86%D8%A7%D9%84%DB%8C%D8%AA%D9%87-%D9%85%D8%B4%D8%AA"
+   ],
+   "match": []
+  },
+  {
+   "id": "mojdeh",
+   "name_fa": "گالری مژده",
+   "name_en": null,
+   "kind": "gallery",
+   "area_fa": "سعادت‌آباد",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/event/d329ae269a/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%82%D8%B7%D8%B9%D9%87%D9%87%D8%A7%DB%8C-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%B1"
+   ],
+   "match": []
+  },
+  {
+   "id": "afrand",
+   "name_fa": "گالری افرند",
+   "name_en": null,
+   "kind": "gallery",
+   "area_fa": "یوسف‌آباد",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/events/tehran/gallery"
+   ],
+   "match": []
+  },
+  {
+   "id": "hoor",
+   "name_fa": "نگارخانه هور",
+   "name_en": null,
+   "kind": "gallery",
+   "area_fa": "مطهری",
+   "area_en": null,
+   "address": "تهران، خیابان مطهری، خیابان میرزای شیرازی شمالی، کوچه نعیمی، پلاک ۱۲",
+   "sources": [
+    "https://telemetr.io/ru/channels/1950768462-tehrart/posts?cursor=ICg%3D"
+   ],
+   "match": []
+  },
+  {
+   "id": "maher",
+   "name_fa": "نگارخانه و موزه ماهر",
+   "name_en": null,
+   "kind": "museum",
+   "area_fa": "ایران‌مال",
+   "area_en": null,
+   "address": "تهران، ایران‌مال، طبقه G2، باغ دیدار، تیمچه",
+   "sources": [
+    "https://telemetr.io/ru/channels/1950768462-tehrart/posts?cursor=ICg%3D"
+   ],
+   "match": []
+  },
+  {
+   "id": "art-museum-iran",
+   "name_fa": "موزه هنر ایران",
+   "name_en": null,
+   "kind": "museum",
+   "area_fa": "ولیعصر",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/event/5f0d3f7868/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%B7%D8%B1%D8%AD%D9%87%D8%A7%DB%8C-%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9%DB%8C-%D9%87%D9%86%D8%B1%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D9%87%D9%86%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%86%D9%88%D8%B1"
+   ],
+   "match": []
+  },
+  {
+   "id": "rooberoo",
+   "name_fa": "عمارت روبرو",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "چهارراه ولیعصر",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/event/93a5625753/%D8%B1%D9%88%DB%8C%D8%AF%D8%A7%D8%AF-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%DA%86%D9%87-%D9%87%D9%86%D8%B1%DB%8C-%D8%A2%D8%B0%D8%B1-%D8%AF%D8%B1-%D8%B9%D9%85%D8%A7%D8%B1%D8%AA-%D8%B1%D9%88%D8%A8%D8%B1%D9%88"
+   ],
+   "match": []
+  },
+  {
+   "id": "iranmall-expo",
+   "name_fa": "مرکز نمایشگاه و همایش بین‌المللی ایران‌مال",
+   "name_en": null,
+   "kind": "hall",
+   "area_fa": "ایران‌مال",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://tehrandesignw.com/"
+   ],
+   "match": []
+  },
+  {
+   "id": "bahman",
+   "name_fa": "فرهنگسرای بهمن",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "تهران",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/"
+   ],
+   "match": []
+  },
+  {
+   "id": "arekeh",
+   "name_fa": "سالن اریکه ایرانیان",
+   "name_en": null,
+   "kind": "hall",
+   "area_fa": "تهران",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/"
+   ],
+   "match": []
+  },
+  {
+   "id": "ketab-manzarieh",
+   "name_fa": "شهرکتاب منظریه",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "تهران",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/event/afadcd1bc9/%D9%88%D8%B1%DA%A9%D8%B4%D8%A7%D9%BE-%D8%B4%D9%85%D8%B9%D8%B3%D8%A7%D8%B2%DB%8C-%DB%8C%D9%84%D8%AF%D8%A7%DB%8C%DB%8C"
+   ],
+   "match": []
+  },
+  {
+   "id": "eyeheym",
+   "name_fa": "کمپانی تئاتر دیهیم",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "الهیه",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/event/834367dd58/%DA%A9%D8%A7%D8%B1%DA%AF%D8%A7%D9%87-%D8%B3%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D8%A8%D8%AF%D9%86-%D9%85%D9%88%D8%B3%DB%8C%D9%82%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7-%D9%85%D8%A7%D8%B2%DB%8C%D8%A7%D8%B1-%DB%8C%D9%88%D9%86%D8%B3%DB%8C"
+   ],
+   "match": []
+  },
+  {
+   "id": "rajai-cultural-center",
+   "name_fa": "کانون فرهنگی هنری شهید رجایی",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "نازی‌آباد",
+   "area_en": null,
+   "address": "تهران، نازی‌آباد، خیابان تولایی، پلاک ۸",
+   "sources": [
+    "https://www.evand.com/events/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%86%D9%82%D8%A7%D8%B4%DB%8C-%D8%B1%D9%88%DB%8C-%D8%B3%D9%81%D8%A7%D9%84-%D8%AF%D8%B1-4-%D8%B3%D8%A7%D8%B9%D8%AA-%D9%88%DB%8C%DA%98%D9%87-%D8%B4%D8%A8-%DB%8C%D9%84%D8%AF%D8%A7-3223214"
+   ],
+   "match": []
+  },
+  {
+   "id": "decker",
+   "name_fa": "پردیس تئاتر و موسیقی دکر",
+   "name_en": null,
+   "kind": "hall",
+   "area_fa": "منطقهٔ ۳ تهران",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/events/tehran/performance"
+   ],
+   "match": []
+  },
+  {
+   "id": "alborz-hall",
+   "name_fa": "سالن البرز",
+   "name_en": null,
+   "kind": "hall",
+   "area_fa": "تهران",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/"
+   ],
+   "match": []
+  }
+ ],
+ "_note": "Removed 12 places that came only from news roundups with transliterated names and estimated positions. Galleries are now read from Gallery Info, with real Persian names and exact coordinates."
 }

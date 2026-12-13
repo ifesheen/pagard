@@ -77,12 +77,16 @@
    "kind": "museum",
    "area_fa": "تهران",
    "area_en": "Tehran",
-   "address": null,
+   "address": "تهران، میدان تجریش، خیابان شهید دربندی (مقصودبیک)، خیابان موزه",
    "geo": null,
    "sources": [
+    "https://fa.tripyar.com/iran/%D8%AA%D9%87%D8%B1%D8%A7%D9%86/%D8%AA%D9%87%D8%B1%D8%A7%D9%86/%DA%AF%D8%B1%D8%AF%D8%B4%DA%AF%D8%B1%DB%8C/%D8%A8%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%DB%8C-%D9%88-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C/%D9%85%D9%88%D8%B2%D9%87-%D9%87%D8%A7/%D9%85%D9%88%D8%B2%D9%87-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86.html",
     "https://shahraranews.ir/fa/news/456166/%DA%A9%D9%86%D8%B3%D8%B1%D8%AA-%D9%87%D8%A7%DB%8C-%D9%87%D9%81%D8%AA%D9%87-%D8%AF%D9%88%D9%85-%D8%A2%D8%A8%D8%A7%D9%86-1405-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA"
    ],
-   "match": []
+   "match": [],
+   "visit_note_fa": "ساعت و وضعیت بازدید روز را از موزه بپرسید.",
+   "visit_note_en": "Check directly with the museum for current opening hours and access.",
+   "visit_checked": "2026-12-13"
   }
  ]
 }

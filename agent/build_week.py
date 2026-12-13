@@ -26,16 +26,18 @@ OTHER_CITIES = ["رشت", "اصفهان", "شیراز", "مشهد", "تبریز"
                 "بجنورد", "ایلام", "خرم‌آباد", "سمنان", "شهرکرد", "بیرجند", "زاهدان", "یاسوج", "اردبیل", "ورامین",
                 "جهرم", "فیروزآباد", "ملایر", "گنبد", "تنکابن", "دزفول", "رضوانشهر", "خمینی شهر", "خمینی‌شهر",
                 "نجف‌آباد", "کاشان", "رفسنجان", "بوشهر", "قشم", "کیش", "مراغه", "خوی", "ساوه", "نوشهر", "چالوس",
-                "بروجرد", "اسلام‌شهر", "شهریار", "پردیس", "نظرآباد", "دماوند", "بهارستان"]
+                "بروجرد", "اسلام‌شهر", "شهریار", "پردیس", "نظرآباد", "دماوند", "بهارستان",
+                "انزلی", "نجف آباد", "نجف‌آباد", "گچساران", "سیرجان", "گلپایگان", "دلیجان",
+                "نسیم شهر", "سبزوار", "صومعه سرا", "صومعه‌سرا", "شاهرود"]
 
 
 def is_tehran(venue, address):
     """Tiwall lists the whole country. Keep a show unless the venue or address names another city."""
     parts = [p.strip() for p in venue.split(" - ")]
-    if any(p in OTHER_CITIES for p in parts[1:]):
+    if any(p == city or p.endswith(" " + city) for p in parts[1:] for city in OTHER_CITIES):
         return False
     first = re.split(r"[،,]", (address or "").strip())[0].strip()
-    if first in OTHER_CITIES:
+    if first in OTHER_CITIES or any(first.startswith(c + " (") for c in OTHER_CITIES):
         return False
     return not any(c in venue.replace("تئاتر شهر", "").replace("تئاترشهر", "") for c in OTHER_CITIES if len(c) >= 3)
 

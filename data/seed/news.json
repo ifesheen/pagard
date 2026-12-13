@@ -267,6 +267,82 @@
    ],
    "image": null,
    "galleries": []
+  },
+  {
+   "id": "azar-recap-1405",
+   "date": "2026-12-13",
+   "kind": "recap",
+   "title_fa": "آنچه گذشت: نمایشگاه‌های دستان در آذر",
+   "title_en": "Recently closed: Dastan’s Azar exhibitions",
+   "lead_fa": "مروری بر نمایش‌های گالری دستان که ۲۰ آذر به پایان رسیدند.",
+   "lead_en": "A look back at exhibitions at Dastan that closed on 11 December.",
+   "body_fa": [
+    "در فضای ۲+ فرشته، دو ارائه با عنوان «احضار قندریز» برگزار شد. یکی انفرادی بود و دیگری آثاری از منصور قندریز، سهراب سپهری و ابوالقاسم سعیدی را کنار هم قرار داد.",
+    "زیرزمین دستان میزبان نمایشگاه انفرادی کیا‌رش علیمی با عنوان «نور و نبود آن» بود."
+   ],
+   "body_en": [
+    "+2 Fereshteh presented two exhibitions titled Summoning Ghandriz. One was a solo show and the other brought together works by Mansour Ghandriz, Sohrab Sepehri and Abolghassem Saidi.",
+    "Dastan’s Basement presented Light and the Lack Thereof, a solo exhibition by Kiarash Alimi."
+   ],
+   "sources": [
+    {
+     "label": "آرشیو رسمی گالری دستان",
+     "url": "https://dastan.gallery/exhibitions"
+    }
+   ],
+   "image": null,
+   "galleries": [
+    "gi-1023",
+    "gi-28"
+   ]
+  },
+  {
+   "id": "tmoca-search-iran-extension-1405",
+   "date": "2026-12-13",
+   "kind": "visual_art",
+   "title_fa": "«جست‌وجوی ایران» تا ۳۰ آذر تمدید شد",
+   "title_en": "In Search of Iran extended to 21 December",
+   "lead_fa": "تمدید نمایشگاهی از گنجینهٔ موزه هنرهای معاصر تهران.",
+   "lead_en": "An exhibition from the Tehran Museum of Contemporary Art collection has been extended.",
+   "body_fa": [
+    "نمایشگاه آثاری از گنجینهٔ موزه را با تمرکز بر بازنمایی ایران گردآوری کرده است."
+   ],
+   "body_en": [
+    "The exhibition brings together works from the museum’s collection that depict or reflect on Iran."
+   ],
+   "sources": [
+    {
+     "label": "میراث‌باشی، گزارش تمدید",
+     "url": "https://t.me/mirasbashi/21887"
+    }
+   ],
+   "image": "tmoca",
+   "galleries": [
+    "tmoca"
+   ]
+  },
+  {
+   "id": "fajr-visual-deadline-1405",
+   "date": "2026-12-07",
+   "kind": "visual_art",
+   "title_fa": "مهلت ارسال آثار طوبای زرین تا ۱ دی تمدید شد",
+   "title_en": "Golden Touba entries extended to 22 December",
+   "lead_fa": "دبیرخانهٔ نوزدهمین جشنوارهٔ هنرهای تجسمی فجر تاریخ پایان فراخوان را تغییر داد.",
+   "lead_en": "The 19th Fajr Visual Arts Festival revised its submission deadline.",
+   "body_fa": [
+    "متن فراخوان و شرایط ثبت‌نام در صفحهٔ جشنواره در دسترس است."
+   ],
+   "body_en": [
+    "The festival publishes the submission rules and registration details on its website."
+   ],
+   "sources": [
+    {
+     "label": "گزارش تمدید",
+     "url": "https://defapress.ir/fa/news/883879/تمدید-فراخوان-نوزدهمین-طوبای-زرین-تا-یک-دی"
+    }
+   ],
+   "image": null,
+   "galleries": []
   }
  ]
 }

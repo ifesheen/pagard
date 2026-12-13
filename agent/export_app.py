@@ -141,7 +141,11 @@ def gallery_for(venue, by_en, by_fa, by_id):
 
 
 def main():
-    events = [public_event(i) for i in load("events.json")]
+    events_by_id = {}
+    for item in load("events.json"):
+        event = public_event(item)
+        events_by_id.setdefault(event["id"], event)
+    events = list(events_by_id.values())
     with open(os.path.join(ROOT, "app", "media", "credits.json"), encoding="utf-8") as f:
         credits = json.load(f)
     galleries = merge_places(load("galleries.json")["galleries"])

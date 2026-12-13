@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T22:21:25+00:00",
+ "generated_at": "2026-12-13T12:52:36+00:00",
  "domains": [
   {
    "slug": "experience",
@@ -320,6 +320,1599 @@
   }
  ],
  "events": [
+  {
+   "id": "f02ca190fd",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [],
+   "title_fa": "جست‌وجوی ایران در گنجینهٔ موزه هنرهای معاصر تهران",
+   "title_en": "In Search of Iran: from the TMoCA collection",
+   "venue": {
+    "name_fa": "موزه‌ی هنرهای معاصر تهران",
+    "name_en": "Tehran Museum of Contemporary Art",
+    "address": "تهران، خیابان کارگر شمالی، ضلع غربی پارک لاله"
+   },
+   "starts_at": "2026-10-30T20:30:00+00:00",
+   "ends_at": "2026-12-21T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://t.me/mirasbashi/21887",
+   "also_sources": [
+    "https://s4.soumashop.ir/news/6996651/%D8%AC%D8%B3%D8%AA%D8%AC%D9%88%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%B4%D8%AF-%D8%A8%D8%A7%D8%B2%D8%AE%D9%88%D8%A7%D9%86%DB%8C-%D8%B1%DB%8C%D8%B4%D9%87-%D9%87%D8%A7%DB%8C-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D9%87%D9%88%DB%8C%D8%AA-%D9%88-%DA%AF%D8%B3%D8%B3%D8%AA"
+   ],
+   "source_published": null,
+   "review": "auto_verified",
+   "confidence": 0.85,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "tmoca",
+   "image": {
+    "src": "media/tmoca.jpg",
+    "credit": "Farid.R, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tehran_Museum_of_Contemporary_Art-1.jpg",
+    "kind": "venue",
+    "label_fa": null,
+    "label_en": null
+   }
+  },
+  {
+   "id": "830ca0e2a6",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [
+    "painting"
+   ],
+   "title_fa": "پری‌زادگان",
+   "title_en": null,
+   "venue": {
+    "name_fa": "خانه هنر گوسان",
+    "name_en": "Gusan Art House",
+    "address": "تهران، خیابان ستارخان، بعد از خیابان نیایش، بن‌بست ستارخان، پلاک ۱۰"
+   },
+   "starts_at": "2026-12-03T20:30:00+00:00",
+   "ends_at": "2026-12-18T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [
+    1
+   ],
+   "participants": [
+    "شهلا کوهستانی"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://gusanarthouse.com/exhibitions/parizadegan/",
+   "also_sources": [],
+   "source_published": null,
+   "review": "auto_verified",
+   "confidence": 0.95,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": "پنجشنبه و جمعه ۱۶ تا ۱۹، سایر روزهای بازدید ۱۰ تا ۱۸.",
+   "about_en": "Open Thursday and Friday 16:00–19:00, other visiting days 10:00–18:00.",
+   "gallery_id": "gusan",
+   "image": null
+  },
+  {
+   "id": "5a0967412a",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [],
+   "title_fa": "طرح‌های گرافیکی هنرجویان هنرستان نور",
+   "title_en": null,
+   "venue": {
+    "name_fa": "موزه هنر ایران",
+    "name_en": null,
+    "address": null
+   },
+   "starts_at": "2026-11-29T20:30:00+00:00",
+   "ends_at": "2026-12-14T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/event/5f0d3f7868/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%B7%D8%B1%D8%AD%D9%87%D8%A7%DB%8C-%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9%DB%8C-%D9%87%D9%86%D8%B1%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D9%87%D9%86%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%86%D9%88%D8%B1",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": "برای بازدید، کارت شناسایی معتبر لازم است.",
+   "about_en": "Visitors must bring valid identification.",
+   "gallery_id": "art-museum-iran",
+   "image": null
+  },
+  {
+   "id": "27d7582b51",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [
+    "sculpture"
+   ],
+   "title_fa": "هزار افسان",
+   "title_en": null,
+   "venue": {
+    "name_fa": "گالری ویستا",
+    "name_en": null,
+    "address": "تهران، خیابان مطهری، خیابان میرعماد، کوچه دوازدهم، پلاک ۱۱"
+   },
+   "starts_at": "2026-12-03T20:30:00+00:00",
+   "ends_at": "2026-12-14T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "سمیرا رحبانی"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/event/49031e2a8b/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%85%D8%AC%D8%B3%D9%85%D9%87-%D9%87%D8%B2%D8%A7%D8%B1-%D8%A7%D9%81%D8%B3%D8%A7%D9%86",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.65,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "vista",
+   "image": null
+  },
+  {
+   "id": "73f0e7f589",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [],
+   "title_fa": "منظره",
+   "title_en": null,
+   "venue": {
+    "name_fa": "گالری جاوید",
+    "name_en": null,
+    "address": null
+   },
+   "starts_at": "2026-12-03T20:30:00+00:00",
+   "ends_at": "2026-12-14T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "مهری سراج"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/events/tehran/gallery",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "javid",
+   "image": null
+  },
+  {
+   "id": "e6b8dc2adb",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [],
+   "title_fa": "واخوانی",
+   "title_en": null,
+   "venue": {
+    "name_fa": "گالری جاوید",
+    "name_en": null,
+    "address": null
+   },
+   "starts_at": "2026-12-03T20:30:00+00:00",
+   "ends_at": "2026-12-14T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "نرگس شیخی"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/events/tehran/gallery",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "javid",
+   "image": null
+  },
+  {
+   "id": "1a9d50b6ac",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [],
+   "title_fa": "صندلی‌بازی",
+   "title_en": null,
+   "venue": {
+    "name_fa": "گالری میرانا",
+    "name_en": null,
+    "address": "جردن خیابان دریابندری (ارمغان غربی)، پلاک ۱۳"
+   },
+   "starts_at": "2026-12-03T20:30:00+00:00",
+   "ends_at": "2026-12-14T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/event/3e700727a4/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%B5%D9%86%D8%AF%D9%84%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.65,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "gi-1008",
+   "image": null
+  },
+  {
+   "id": "3d46f956a2",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [],
+   "title_fa": "باقیماندهٔ یک روز",
+   "title_en": null,
+   "venue": {
+    "name_fa": "گالری باشگاه",
+    "name_en": null,
+    "address": null
+   },
+   "starts_at": "2026-12-03T20:30:00+00:00",
+   "ends_at": "2026-12-14T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/event/4557ab19c1/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%DA%AF%D8%B1%D9%88%D9%87%DB%8C-%D8%A8%D8%A7%D9%82%DB%8C%D9%85%D8%A7%D9%86%D8%AF%D9%87-%DB%8C%DA%A9-%D8%B1%D9%88%D8%B2",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "bashgah",
+   "image": null
+  },
+  {
+   "id": "35cc7fc504",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [
+    "painting"
+   ],
+   "title_fa": "در غیاب خدایان",
+   "title_en": null,
+   "venue": {
+    "name_fa": "گالری خط سفید",
+    "name_en": null,
+    "address": null
+   },
+   "starts_at": "2026-12-03T20:30:00+00:00",
+   "ends_at": "2026-12-14T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "هدیه سروری"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/events/tehran/gallery",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "khat-sefid",
+   "image": null
+  },
+  {
+   "id": "3b1434a2e3",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [
+    "painting"
+   ],
+   "title_fa": "آب ما را خواهد برد",
+   "title_en": null,
+   "venue": {
+    "name_fa": "گالری هما",
+    "name_en": "Homa Gallery",
+    "address": null
+   },
+   "starts_at": "2026-12-03T20:30:00+00:00",
+   "ends_at": "2026-12-15T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "شقایق ترابی"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/event/d3ffea7952/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%86%D9%82%D8%A7%D8%B4%DB%8C-%D8%A2%D8%A8-%D9%85%D8%A7-%D8%B1%D8%A7-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A8%D8%B1%D8%AF",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "homa",
+   "image": {
+    "src": "media/area-karimkhan.jpg",
+    "credit": "Radosław Botev, CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Karim_Khan_Zand_Boulevard_Tehran.jpg",
+    "kind": "area",
+    "label_fa": "عکس محله: کریم‌خان",
+    "label_en": "Neighbourhood: Karim Khan"
+   }
+  },
+  {
+   "id": "7f69190a27",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [],
+   "title_fa": "تن‌کاش",
+   "title_en": null,
+   "venue": {
+    "name_fa": "گالری اُ",
+    "name_en": null,
+    "address": "خیابان سنایی، خیابان شاهین (خدری)، پلاک ۱۸، طبقه ی اول"
+   },
+   "starts_at": "2026-12-03T20:30:00+00:00",
+   "ends_at": "2026-12-15T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "آنا رنجبر"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/event/8330daa1e8/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%AA%D9%86%DA%A9%D8%A7%D8%B4-%D8%A7%D8%AB%D8%B1-%D8%A2%D9%86%D8%A7-%D8%B1%D9%86%D8%AC%D8%A8%D8%B1",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.65,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "gi-65",
+   "image": {
+    "src": "media/area-karimkhan.jpg",
+    "credit": "Radosław Botev, CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Karim_Khan_Zand_Boulevard_Tehran.jpg",
+    "kind": "area",
+    "label_fa": "عکس محله: کریم‌خان",
+    "label_en": "Neighbourhood: Karim Khan"
+   }
+  },
+  {
+   "id": "c5018847fc",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [],
+   "title_fa": "در امتداد شکل‌گیری",
+   "title_en": null,
+   "venue": {
+    "name_fa": "گالری اُ",
+    "name_en": null,
+    "address": "خیابان سنایی، خیابان شاهین (خدری)، پلاک ۱۸، طبقه ی اول"
+   },
+   "starts_at": "2026-12-03T20:30:00+00:00",
+   "ends_at": "2026-12-15T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "هدیه صادقی"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/event/ac66be7f94/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%A7%D9%85%D8%AA%D8%AF%D8%A7%D8%AF-%D8%B4%DA%A9%D9%84%DA%AF%DB%8C%D8%B1%DB%8C-%D9%87%D8%AF%DB%8C%D9%87-%D8%B5%D8%A7%D8%AF%D9%82%DB%8C",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.65,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "gi-65",
+   "image": {
+    "src": "media/area-karimkhan.jpg",
+    "credit": "Radosław Botev, CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Karim_Khan_Zand_Boulevard_Tehran.jpg",
+    "kind": "area",
+    "label_fa": "عکس محله: کریم‌خان",
+    "label_en": "Neighbourhood: Karim Khan"
+   }
+  },
+  {
+   "id": "0e495ff197",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [
+    "photography"
+   ],
+   "title_fa": "ما هیچه",
+   "title_en": null,
+   "venue": {
+    "name_fa": "پروژه‌های ۰۰۹۸۲۱",
+    "name_en": null,
+    "address": "خیابان کریمخان زند، خیابان خردمند، کوچه ۱۸، پلاک ۲۵"
+   },
+   "starts_at": "2026-12-03T20:30:00+00:00",
+   "ends_at": "2026-12-15T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "پیمان هوشمندزاده"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/event/192d4745c4/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%B9%DA%A9%D8%B3-%D9%85%D8%A7-%D9%87%DB%8C%DA%86%D9%87-%D9%BE%DB%8C%D9%85%D8%A7%D9%86-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF%D8%B2%D8%A7%D8%AF%D9%87",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.65,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "gi-406",
+   "image": null
+  },
+  {
+   "id": "0129bf1b3a",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [
+    "painting"
+   ],
+   "title_fa": "در آغاز خط بود…",
+   "title_en": null,
+   "venue": {
+    "name_fa": "گالری دنا",
+    "name_en": null,
+    "address": "خیابان سپهبد قرنی، بعد از چهار راه طالقانی، کوچه سوسن، پلاک۴، زنگ۲"
+   },
+   "starts_at": "2026-12-03T20:30:00+00:00",
+   "ends_at": "2026-12-15T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "محمد فدایی"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/event/92f6f25e2b/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%AE%D8%B7-%D8%A8%D9%88%D8%AF",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.65,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "gi-120",
+   "image": null
+  },
+  {
+   "id": "c079326aa4",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [],
+   "title_fa": "جهان دیگری",
+   "title_en": null,
+   "venue": {
+    "name_fa": "گالری بستان",
+    "name_en": "Bostan Gallery",
+    "address": null
+   },
+   "starts_at": "2026-12-03T20:30:00+00:00",
+   "ends_at": "2026-12-15T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "کیانا خزچین"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/events/tehran/gallery",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "bostan",
+   "image": null
+  },
+  {
+   "id": "0baa6fbdad",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [],
+   "title_fa": "تماشا؛ ۱۵ دقیقه و ۵۴ ثانیه",
+   "title_en": null,
+   "venue": {
+    "name_fa": "گالری ایرانشهر",
+    "name_en": "Iranshahr Gallery",
+    "address": null
+   },
+   "starts_at": "2026-12-03T20:30:00+00:00",
+   "ends_at": "2026-12-15T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "رضا بهاروند"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/event/5eb8849b92/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%AA%D9%85%D8%A7%D8%B4%D8%A7%D8%9B-%DB%B1%DB%B5-%D8%AF%D9%82%DB%8C%D9%82%D9%87-%D9%88-%DB%B5%DB%B4-%D8%AB%D8%A7%D9%86%DB%8C%D9%87",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "iranshahr",
+   "image": {
+    "src": "media/iranshahr-gallery.jpg",
+    "credit": "Aminfakharzadeh, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Morteza_Khosravi_in_His_Exhibition_on_Iranshahr_Gallery.jpg",
+    "kind": "venue",
+    "label_fa": null,
+    "label_en": null
+   }
+  },
+  {
+   "id": "2dc1f3d1ed",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [
+    "painting"
+   ],
+   "title_fa": "میرزا لیزا",
+   "title_en": null,
+   "venue": {
+    "name_fa": "گالری آتبین",
+    "name_en": null,
+    "address": "خیابان ولی عصر قبل از چهارراه پارک وی کوچه خاکزاد پلاک ۴۲"
+   },
+   "starts_at": "2026-12-03T20:30:00+00:00",
+   "ends_at": "2026-12-15T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "ایلگار رحیمی"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/event/416127118c/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%86%D9%82%D8%A7%D8%B4%DB%8C-%D9%85%DB%8C%D8%B1%D8%B2%D8%A7-%D9%84%DB%8C%D8%B2%D8%A7-%D8%A7%D8%AB%D8%B1-%D8%A7%DB%8C%D9%84%DA%AF%D8%A7%D8%B1-%D8%B1%D8%AD%DB%8C%D9%85%DB%8C",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.65,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "gi-5",
+   "image": null
+  },
+  {
+   "id": "5ef225025b",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [
+    "drawing"
+   ],
+   "title_fa": "تونالیتهٔ مشت",
+   "title_en": null,
+   "venue": {
+    "name_fa": "گالری آرتیبیشن",
+    "name_en": null,
+    "address": null
+   },
+   "starts_at": "2026-12-03T20:30:00+00:00",
+   "ends_at": "2026-12-18T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "حسین طادی"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/event/6fa8e7f52c/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%AA%D9%88%D9%86%D8%A7%D9%84%DB%8C%D8%AA%D9%87-%D9%85%D8%B4%D8%AA",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "artibition",
+   "image": null
+  },
+  {
+   "id": "e420ca8e48",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [],
+   "title_fa": "قطعه‌های اضطرار",
+   "title_en": null,
+   "venue": {
+    "name_fa": "گالری مژده",
+    "name_en": null,
+    "address": null
+   },
+   "starts_at": "2026-12-03T20:30:00+00:00",
+   "ends_at": "2026-12-18T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "روزبه دبیری"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/event/d329ae269a/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%82%D8%B7%D8%B9%D9%87%D9%87%D8%A7%DB%8C-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%B1",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "mojdeh",
+   "image": null
+  },
+  {
+   "id": "0be029e51a",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [],
+   "title_fa": "دفترچهٔ پنجم",
+   "title_en": null,
+   "venue": {
+    "name_fa": "گالری افرند",
+    "name_en": null,
+    "address": null
+   },
+   "starts_at": "2026-12-03T20:30:00+00:00",
+   "ends_at": "2026-12-18T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/events/tehran/gallery",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "afrand",
+   "image": null
+  },
+  {
+   "id": "1ea51663f0",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [
+    "painting"
+   ],
+   "title_fa": "جهان‌های تراژیک و بی‌زمان",
+   "title_en": null,
+   "venue": {
+    "name_fa": "نگارخانه هور",
+    "name_en": null,
+    "address": "تهران، خیابان مطهری، خیابان میرزای شیرازی شمالی، کوچه نعیمی، پلاک ۱۲"
+   },
+   "starts_at": "2026-11-27T11:30:00+00:00",
+   "ends_at": "2026-12-21T16:30:00+00:00",
+   "opening_at": null,
+   "daily_hours": {
+    "from": "15:00",
+    "to": "20:00"
+   },
+   "closed_weekdays": [
+    0
+   ],
+   "participants": [
+    "مهدی حسینی"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://telemetr.io/ru/channels/1950768462-tehrart/posts?cursor=ICg%3D",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.7,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "hoor",
+   "image": null
+  },
+  {
+   "id": "ca7017f73f",
+   "type": "exhibition",
+   "domain": "visual_art",
+   "disciplines": [
+    "drawing"
+   ],
+   "title_fa": "تبار یک نگاه",
+   "title_en": null,
+   "venue": {
+    "name_fa": "نگارخانه و موزه ماهر",
+    "name_en": null,
+    "address": "تهران، ایران‌مال، طبقه G2، باغ دیدار، تیمچه"
+   },
+   "starts_at": null,
+   "ends_at": "2026-12-21T16:30:00+00:00",
+   "opening_at": null,
+   "daily_hours": {
+    "from": "16:00",
+    "to": "20:00"
+   },
+   "closed_weekdays": [],
+   "participants": [
+    "حسین محجوبی"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://telemetr.io/ru/channels/1950768462-tehrart/posts?cursor=ICg%3D",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "maher",
+   "image": null
+  },
+  {
+   "id": "43afa8b8a2",
+   "type": "other",
+   "domain": "design",
+   "disciplines": [],
+   "title_fa": "بازارچهٔ هنری آذر عمارت روبرو",
+   "title_en": null,
+   "venue": {
+    "name_fa": "عمارت روبرو",
+    "name_en": null,
+    "address": null
+   },
+   "starts_at": "2026-12-15T10:30:00+00:00",
+   "ends_at": "2026-12-18T18:30:00+00:00",
+   "opening_at": null,
+   "daily_hours": {
+    "from": "14:00",
+    "to": "22:00"
+   },
+   "closed_weekdays": [],
+   "participants": [],
+   "organizer": null,
+   "price": "free",
+   "source_url": "https://davvvat.ir/event/93a5625753/%D8%B1%D9%88%DB%8C%D8%AF%D8%A7%D8%AF-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%DA%86%D9%87-%D9%87%D9%86%D8%B1%DB%8C-%D8%A2%D8%B0%D8%B1-%D8%AF%D8%B1-%D8%B9%D9%85%D8%A7%D8%B1%D8%AA-%D8%B1%D9%88%D8%A8%D8%B1%D9%88",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.65,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "rooberoo",
+   "image": null
+  },
+  {
+   "id": "2eff292a81",
+   "type": "other",
+   "domain": "design",
+   "disciplines": [],
+   "title_fa": "بخش نمایشگاهی هفتهٔ دیزاین تهران",
+   "title_en": "Tehran Design Week exhibition",
+   "venue": {
+    "name_fa": "مرکز نمایشگاه و همایش بین‌المللی ایران‌مال",
+    "name_en": null,
+    "address": null
+   },
+   "starts_at": "2027-01-25T20:30:00+00:00",
+   "ends_at": "2027-01-29T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://tehrandesignw.com/",
+   "also_sources": [],
+   "source_published": null,
+   "review": "auto_verified",
+   "confidence": 0.9,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": "برنامهٔ شهری تا ۱۲ بهمن در سطح تهران ادامه دارد.",
+   "about_en": "The city programme continues through 1 February.",
+   "gallery_id": "iranmall-expo",
+   "image": null
+  },
+  {
+   "id": "a93d9133cc",
+   "type": "workshop",
+   "domain": "experience",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "title_fa": "ورکشاپ شمع‌سازی یلدایی",
+   "title_en": null,
+   "venue": {
+    "name_fa": "شهرکتاب منظریه",
+    "name_en": null,
+    "address": null
+   },
+   "starts_at": "2026-12-16T20:30:00+00:00",
+   "ends_at": "2026-12-17T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [],
+   "organizer": "شمع نور، شهرکتاب منظریه و من‌بوک‌کافه",
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/event/afadcd1bc9/%D9%88%D8%B1%DA%A9%D8%B4%D8%A7%D9%BE-%D8%B4%D9%85%D8%B9%D8%B3%D8%A7%D8%B2%DB%8C-%DB%8C%D9%84%D8%AF%D8%A7%DB%8C%DB%8C",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "ketab-manzarieh",
+   "image": null
+  },
+  {
+   "id": "6ea5658c42",
+   "type": "workshop",
+   "domain": "experience",
+   "disciplines": [
+    "performing_class"
+   ],
+   "title_fa": "سرایش و بدن موسیقایی",
+   "title_en": null,
+   "venue": {
+    "name_fa": "کمپانی تئاتر دیهیم",
+    "name_en": null,
+    "address": null
+   },
+   "starts_at": "2026-12-14T20:30:00+00:00",
+   "ends_at": "2026-12-18T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "مازیار یونسی"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/event/834367dd58/%DA%A9%D8%A7%D8%B1%DA%AF%D8%A7%D9%87-%D8%B3%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D8%A8%D8%AF%D9%86-%D9%85%D9%88%D8%B3%DB%8C%D9%82%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7-%D9%85%D8%A7%D8%B2%DB%8C%D8%A7%D8%B1-%DB%8C%D9%88%D9%86%D8%B3%DB%8C",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": "کارگاه دو روزه است. روز و ساعت هر جلسه در صفحهٔ برنامه آمده است.",
+   "about_en": "A two-session workshop. See the event page for individual sessions.",
+   "gallery_id": "eyeheym",
+   "image": null
+  },
+  {
+   "id": "8886c5b919",
+   "type": "workshop",
+   "domain": "experience",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "title_fa": "نقاشی روی سفال ویژهٔ شب یلدا",
+   "title_en": null,
+   "venue": {
+    "name_fa": "کانون فرهنگی هنری شهید رجایی",
+    "name_en": null,
+    "address": "تهران، نازی‌آباد، خیابان تولایی، پلاک ۸"
+   },
+   "starts_at": "2026-12-14T20:30:00+00:00",
+   "ends_at": "2026-12-15T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://www.evand.com/events/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%86%D9%82%D8%A7%D8%B4%DB%8C-%D8%B1%D9%88%DB%8C-%D8%B3%D9%81%D8%A7%D9%84-%D8%AF%D8%B1-4-%D8%B3%D8%A7%D8%B9%D8%AA-%D9%88%DB%8C%DA%98%D9%87-%D8%B4%D8%A8-%DB%8C%D9%84%D8%AF%D8%A7-3223214",
+   "also_sources": [],
+   "source_published": null,
+   "review": "auto_verified",
+   "confidence": 0.95,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "rajai-cultural-center",
+   "image": null
+  },
+  {
+   "id": "fd93d845dc",
+   "type": "other",
+   "domain": "theater",
+   "disciplines": [],
+   "title_fa": "میکروچیپ",
+   "title_en": null,
+   "venue": {
+    "name_fa": "پردیس تئاتر و موسیقی دکر",
+    "name_en": null,
+    "address": null
+   },
+   "starts_at": "2026-12-02T15:00:00+00:00",
+   "ends_at": "2026-12-21T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "عطا عمرانی"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://davvvat.ir/events/tehran/performance",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": "18:30",
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "decker",
+   "image": null
+  },
+  {
+   "id": "ffd6eb19d9",
+   "type": "other",
+   "domain": "theater",
+   "disciplines": [],
+   "title_fa": "کتاب جادو",
+   "title_en": null,
+   "venue": {
+    "name_fa": "تماشاخانه همای سعادت",
+    "name_en": null,
+    "address": "میدان ولیعصر، بلوار کشاورز، خیابان کبکانیان، نبش مرتضی زاده، پلاک۱۲، طبقه دوم، تماشاخانه همای سعادت"
+   },
+   "starts_at": "2026-12-16T15:00:00+00:00",
+   "ends_at": "2026-12-17T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://qazieh.com/review/tehran-theatre-azar-1405/",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.65,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": "18:30",
+   "about_fa": "دو سانس اعلام‌شده برای ۲۵ و ۲۶ آذر، هر دو ساعت ۱۸:۳۰.",
+   "about_en": "Published showtimes: 16 and 17 December, both at 18:30.",
+   "gallery_id": "tw-تماشاخانه-همای-سعادت",
+   "image": null
+  },
+  {
+   "id": "68e94a6f86",
+   "type": "other",
+   "domain": "music",
+   "disciplines": [],
+   "title_fa": "کنسرت گروه لیان",
+   "title_en": null,
+   "venue": {
+    "name_fa": "سالن میلاد نمایشگاه بین المللی",
+    "name_en": null,
+    "address": "بزرگراه چمران شمال، خیابان سئول، درب جنوب غربی نمایشگاه بین المللی تهران"
+   },
+   "starts_at": "2026-12-12T20:30:00+00:00",
+   "ends_at": "2026-12-13T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "محسن شریفیان"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.65,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": "سانس‌های اعلام‌شده: ۱۸:۳۰ و ۲۱:۳۰.",
+   "about_en": "Published showtimes: 18:30 and 21:30.",
+   "gallery_id": "tw-سالن-میلاد-نمایشگاه-بین-المللی",
+   "image": null
+  },
+  {
+   "id": "162473342f",
+   "type": "other",
+   "domain": "music",
+   "disciplines": [
+    "orchestral"
+   ],
+   "title_fa": "کنسرت ارکستر میترا",
+   "title_en": null,
+   "venue": {
+    "name_fa": "تالار وحدت",
+    "name_en": "Vahdat Hall",
+    "address": null
+   },
+   "starts_at": "2026-12-12T20:30:00+00:00",
+   "ends_at": "2026-12-13T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "vahdat-hall",
+   "image": {
+    "src": "media/vahdat-hall.jpg",
+    "credit": "Hassan Aslani, CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Online_concert_of_Homayoun_Shajarian_139903050631205920482154.jpg",
+    "kind": "venue",
+    "label_fa": null,
+    "label_en": null
+   }
+  },
+  {
+   "id": "dee45fa6b8",
+   "type": "other",
+   "domain": "music",
+   "disciplines": [],
+   "title_fa": "کنسرت محمدرضا منصوری",
+   "title_en": null,
+   "venue": {
+    "name_fa": "هتل اسپیناس پالاس",
+    "name_en": "Espinas Palace Hotel",
+    "address": null
+   },
+   "starts_at": "2026-12-13T20:30:00+00:00",
+   "ends_at": "2026-12-15T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "spinas",
+   "image": null
+  },
+  {
+   "id": "6200195c50",
+   "type": "other",
+   "domain": "music",
+   "disciplines": [
+    "pop"
+   ],
+   "title_fa": "کنسرت آرمین زارعی",
+   "title_en": null,
+   "venue": {
+    "name_fa": "سالن میلاد نمایشگاه بین المللی",
+    "name_en": null,
+    "address": "بزرگراه چمران شمال، خیابان سئول، درب جنوب غربی نمایشگاه بین المللی تهران"
+   },
+   "starts_at": "2026-12-14T20:30:00+00:00",
+   "ends_at": "2026-12-15T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.65,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "tw-سالن-میلاد-نمایشگاه-بین-المللی",
+   "image": null
+  },
+  {
+   "id": "2c38a73044",
+   "type": "other",
+   "domain": "music",
+   "disciplines": [],
+   "title_fa": "کنسرت شهریار خیرخواه",
+   "title_en": null,
+   "venue": {
+    "name_fa": "سالن اریکه ایرانیان",
+    "name_en": null,
+    "address": null
+   },
+   "starts_at": "2026-12-14T20:30:00+00:00",
+   "ends_at": "2026-12-15T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "arekeh",
+   "image": null
+  },
+  {
+   "id": "9bf9b8a84e",
+   "type": "other",
+   "domain": "music",
+   "disciplines": [],
+   "title_fa": "کنسرت موسیقی لرستان",
+   "title_en": null,
+   "venue": {
+    "name_fa": "تالار وحدت",
+    "name_en": "Vahdat Hall",
+    "address": null
+   },
+   "starts_at": "2026-12-15T20:30:00+00:00",
+   "ends_at": "2026-12-16T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "بهمن فریادرس",
+    "احسان عبدی‌پور"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "vahdat-hall",
+   "image": {
+    "src": "media/vahdat-hall.jpg",
+    "credit": "Hassan Aslani, CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Online_concert_of_Homayoun_Shajarian_139903050631205920482154.jpg",
+    "kind": "venue",
+    "label_fa": null,
+    "label_en": null
+   }
+  },
+  {
+   "id": "40f0410110",
+   "type": "other",
+   "domain": "music",
+   "disciplines": [],
+   "title_fa": "کنسرت هم‌نوازان سایه",
+   "title_en": null,
+   "venue": {
+    "name_fa": "فرهنگسرای نیاوران",
+    "name_en": "Niavaran Cultural Center",
+    "address": null
+   },
+   "starts_at": "2026-12-15T20:30:00+00:00",
+   "ends_at": "2026-12-16T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "niavaran",
+   "image": {
+    "src": "media/niavaran.jpg",
+    "credit": "Ahangarha, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Niavaran_Cultural_Center.jpg",
+    "kind": "venue",
+    "label_fa": null,
+    "label_en": null
+   }
+  },
+  {
+   "id": "f2824d9474",
+   "type": "other",
+   "domain": "music",
+   "disciplines": [
+    "pop"
+   ],
+   "title_fa": "کنسرت بهنام بانی",
+   "title_en": null,
+   "venue": {
+    "name_fa": "هتل اسپیناس پالاس",
+    "name_en": "Espinas Palace Hotel",
+    "address": null
+   },
+   "starts_at": "2026-12-15T20:30:00+00:00",
+   "ends_at": "2026-12-18T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/",
+   "also_sources": [
+    "https://www.pixnoy.com/post/6713361524422010262871/"
+   ],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.75,
+   "conflict": false,
+   "corroborated": true,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "spinas",
+   "image": null
+  },
+  {
+   "id": "c0ef683947",
+   "type": "other",
+   "domain": "music",
+   "disciplines": [],
+   "title_fa": "کنسرت آوای صحرا",
+   "title_en": null,
+   "venue": {
+    "name_fa": "فرهنگسرای نیاوران",
+    "name_en": "Niavaran Cultural Center",
+    "address": null
+   },
+   "starts_at": "2026-12-16T20:30:00+00:00",
+   "ends_at": "2026-12-17T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": "ویژهٔ بانوان، به سرپرستی الهام کریمی.",
+   "about_en": "Women-only concert led by Elham Karimi.",
+   "gallery_id": "niavaran",
+   "image": {
+    "src": "media/niavaran.jpg",
+    "credit": "Ahangarha, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Niavaran_Cultural_Center.jpg",
+    "kind": "venue",
+    "label_fa": null,
+    "label_en": null
+   }
+  },
+  {
+   "id": "57797821a9",
+   "type": "other",
+   "domain": "music",
+   "disciplines": [
+    "pop"
+   ],
+   "title_fa": "کنسرت معین زندی",
+   "title_en": null,
+   "venue": {
+    "name_fa": "سالن میلاد نمایشگاه بین المللی",
+    "name_en": null,
+    "address": "بزرگراه چمران شمال، خیابان سئول، درب جنوب غربی نمایشگاه بین المللی تهران"
+   },
+   "starts_at": "2026-12-16T20:30:00+00:00",
+   "ends_at": "2026-12-17T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.65,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "tw-سالن-میلاد-نمایشگاه-بین-المللی",
+   "image": null
+  },
+  {
+   "id": "471d3dcb16",
+   "type": "other",
+   "domain": "music",
+   "disciplines": [],
+   "title_fa": "کنسرت فرج علیپور",
+   "title_en": null,
+   "venue": {
+    "name_fa": "فرهنگسرای بهمن",
+    "name_en": null,
+    "address": null
+   },
+   "starts_at": "2026-12-17T20:30:00+00:00",
+   "ends_at": "2026-12-18T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "bahman",
+   "image": null
+  },
+  {
+   "id": "bc6e63ab71",
+   "type": "other",
+   "domain": "music",
+   "disciplines": [
+    "orchestral"
+   ],
+   "title_fa": "کنسرت ارکستر فیلارمونیک ملودیکا",
+   "title_en": null,
+   "venue": {
+    "name_fa": "سالن البرز",
+    "name_en": null,
+    "address": null
+   },
+   "starts_at": "2026-12-17T20:30:00+00:00",
+   "ends_at": "2026-12-18T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "پیمان مدنی"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/",
+   "also_sources": [],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": null,
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "alborz-hall",
+   "image": null
+  },
+  {
+   "id": "774772eed5",
+   "type": "other",
+   "domain": "music",
+   "disciplines": [],
+   "title_fa": "رسیتال پیانو فریدون ناصحی",
+   "title_en": null,
+   "venue": {
+    "name_fa": "تالار رودکی",
+    "name_en": "Rudaki Hall",
+    "address": null
+   },
+   "starts_at": "2026-12-15T16:30:00+00:00",
+   "ends_at": "2026-12-16T20:29:00+00:00",
+   "opening_at": null,
+   "daily_hours": null,
+   "closed_weekdays": [],
+   "participants": [
+    "فریدون ناصحی"
+   ],
+   "organizer": null,
+   "price": "unknown",
+   "source_url": "https://www.iranconcert.com/concert/18070/",
+   "also_sources": [
+    "https://appearat.com/fa/event/%D8%B1%D8%B3%DB%8C%D8%AA%D8%A7%D9%84-%D9%BE%DB%8C%D8%A7%D9%86%D9%88-%D9%81%D8%B1%DB%8C%D8%AF%D9%88%D9%86-%D9%86%D8%A7%D8%B5%D8%AD%DB%8C-tehran-2026-12-07"
+   ],
+   "source_published": null,
+   "review": "needs_review",
+   "confidence": 0.6,
+   "conflict": false,
+   "corroborated": false,
+   "date_precision": "day",
+   "start_time": "20:00",
+   "about_fa": null,
+   "about_en": null,
+   "gallery_id": "rudaki-hall",
+   "image": null
+  },
   {
    "id": "fd809172c9",
    "type": "exhibition",
@@ -1482,7 +3075,7 @@
    "start_time": null,
    "about_fa": "نمایشگاه انفرادی نقاشی نگار نصیری.",
    "about_en": "A solo painting show by Negar Nasiri.",
-   "gallery_id": null,
+   "gallery_id": "afrand",
    "image": null
   },
   {
@@ -1560,51 +3153,6 @@
    "about_en": "A solo painting show by Pouya Kosari, running at the same time at Bazdid Gallery.",
    "gallery_id": "gi-405",
    "image": null
-  },
-  {
-   "id": "e77f09853a",
-   "type": "other",
-   "domain": "theater",
-   "disciplines": [
-    "drama"
-   ],
-   "title_fa": "مُخَیَّلات عُلیا",
-   "title_en": null,
-   "venue": {
-    "name_fa": "تئاتر شهر، تالار اصلی",
-    "name_en": "City Theater, Main Hall",
-    "address": "Valiasr Crossroads, Daneshjoo Park, Tehran"
-   },
-   "starts_at": "2026-10-22T20:30:00+00:00",
-   "ends_at": "2026-11-21T20:29:00+00:00",
-   "opening_at": null,
-   "daily_hours": null,
-   "closed_weekdays": [],
-   "participants": [
-    "حسین کیانی"
-   ],
-   "organizer": null,
-   "price": "unknown",
-   "source_url": "https://www.khabaronline.ir/news/2281196/",
-   "also_sources": [],
-   "source_published": "7 مهر 1405",
-   "review": "needs_review",
-   "confidence": 0.5,
-   "conflict": false,
-   "corroborated": false,
-   "date_precision": "month",
-   "start_time": null,
-   "about_fa": "نمایشی به کارگردانی حسین کیانی در تالار اصلی تئاتر شهر که در آبان و آذر اجرا می‌شود.",
-   "about_en": "Directed by Hossein Kiani in the City Theater's Main Hall, running through Aban and Azar.",
-   "gallery_id": "city-theater",
-   "image": {
-    "src": "media/city-theater.jpg",
-    "credit": "A 1999 2, CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Tatershahr,_Tehran.jpg",
-    "kind": "venue",
-    "label_fa": null,
-    "label_en": null
-   }
   },
   {
    "id": "c86a15ff5a",
@@ -1686,231 +3234,6 @@
    "start_time": null,
    "about_fa": "مجموعه‌ای از سه نمایش به کارگردانی زهرا صبری در تالار قشقایی.",
    "about_en": "A set of three short plays directed by Zahra Sabri in Ghashghaei Hall.",
-   "gallery_id": "city-theater",
-   "image": {
-    "src": "media/city-theater.jpg",
-    "credit": "A 1999 2, CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Tatershahr,_Tehran.jpg",
-    "kind": "venue",
-    "label_fa": null,
-    "label_en": null
-   }
-  },
-  {
-   "id": "2198c34f3f",
-   "type": "other",
-   "domain": "theater",
-   "disciplines": [
-    "drama"
-   ],
-   "title_fa": "ساوانابای",
-   "title_en": null,
-   "venue": {
-    "name_fa": "تئاتر شهر، کارگاه نمایش",
-    "name_en": "City Theater, Performance Workshop",
-    "address": "Valiasr Crossroads, Daneshjoo Park, Tehran"
-   },
-   "starts_at": "2026-10-22T20:30:00+00:00",
-   "ends_at": "2026-11-21T20:29:00+00:00",
-   "opening_at": null,
-   "daily_hours": null,
-   "closed_weekdays": [],
-   "participants": [
-    "یاسر متاجی"
-   ],
-   "organizer": null,
-   "price": "unknown",
-   "source_url": "https://www.khabaronline.ir/news/2281196/",
-   "also_sources": [],
-   "source_published": "7 مهر 1405",
-   "review": "needs_review",
-   "confidence": 0.5,
-   "conflict": false,
-   "corroborated": false,
-   "date_precision": "month",
-   "start_time": null,
-   "about_fa": "نمایشی به کارگردانی یاسر متاجی در کارگاه نمایش.",
-   "about_en": "Directed by Yaser Motaji in the Performance Workshop.",
-   "gallery_id": "city-theater",
-   "image": {
-    "src": "media/city-theater.jpg",
-    "credit": "A 1999 2, CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Tatershahr,_Tehran.jpg",
-    "kind": "venue",
-    "label_fa": null,
-    "label_en": null
-   }
-  },
-  {
-   "id": "763b855cb2",
-   "type": "other",
-   "domain": "theater",
-   "disciplines": [
-    "drama"
-   ],
-   "title_fa": "هیچ‌کَس به ما سلامی نکرد",
-   "title_en": null,
-   "venue": {
-    "name_fa": "تئاتر شهر، تالار چهارسو",
-    "name_en": "City Theater, Chaharsou Hall",
-    "address": "Valiasr Crossroads, Daneshjoo Park, Tehran"
-   },
-   "starts_at": "2026-11-21T20:30:00+00:00",
-   "ends_at": "2026-12-21T20:29:00+00:00",
-   "opening_at": null,
-   "daily_hours": null,
-   "closed_weekdays": [],
-   "participants": [
-    "قطب‌الدین صادقی"
-   ],
-   "organizer": null,
-   "price": "unknown",
-   "source_url": "https://www.khabaronline.ir/news/2281196/",
-   "also_sources": [],
-   "source_published": "7 مهر 1405",
-   "review": "needs_review",
-   "confidence": 0.5,
-   "conflict": false,
-   "corroborated": false,
-   "date_precision": "month",
-   "start_time": null,
-   "about_fa": "نمایشی به کارگردانی قطب‌الدین صادقی که در آذر در تالار چهارسو اجرا می‌شود.",
-   "about_en": "Directed by Qotbeddin Sadeghi, in Chaharsou Hall in Azar.",
-   "gallery_id": "city-theater",
-   "image": {
-    "src": "media/city-theater.jpg",
-    "credit": "A 1999 2, CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Tatershahr,_Tehran.jpg",
-    "kind": "venue",
-    "label_fa": null,
-    "label_en": null
-   }
-  },
-  {
-   "id": "c76fbd730e",
-   "type": "other",
-   "domain": "theater",
-   "disciplines": [
-    "drama"
-   ],
-   "title_fa": "۳۹ پله",
-   "title_en": null,
-   "venue": {
-    "name_fa": "تئاتر شهر، تالار قشقایی",
-    "name_en": "City Theater, Ghashghaei Hall",
-    "address": "Valiasr Crossroads, Daneshjoo Park, Tehran"
-   },
-   "starts_at": "2026-11-21T20:30:00+00:00",
-   "ends_at": "2026-12-21T20:29:00+00:00",
-   "opening_at": null,
-   "daily_hours": null,
-   "closed_weekdays": [],
-   "participants": [
-    "Boorzhin Abdolrazaghi"
-   ],
-   "organizer": null,
-   "price": "unknown",
-   "source_url": "https://www.khabaronline.ir/news/2281196/",
-   "also_sources": [],
-   "source_published": "7 مهر 1405",
-   "review": "needs_review",
-   "confidence": 0.5,
-   "conflict": false,
-   "corroborated": false,
-   "date_precision": "month",
-   "start_time": null,
-   "about_fa": "نمایشی که در آذر در تالار قشقایی اجرا می‌شود.",
-   "about_en": "Directed by Boorzhin Abdolrazaghi, in Ghashghaei Hall in Azar.",
-   "gallery_id": "city-theater",
-   "image": {
-    "src": "media/city-theater.jpg",
-    "credit": "A 1999 2, CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Tatershahr,_Tehran.jpg",
-    "kind": "venue",
-    "label_fa": null,
-    "label_en": null
-   }
-  },
-  {
-   "id": "25d7ffc310",
-   "type": "other",
-   "domain": "theater",
-   "disciplines": [
-    "drama"
-   ],
-   "title_fa": "آژاکس؛ زنان تراخیس",
-   "title_en": null,
-   "venue": {
-    "name_fa": "تئاتر شهر، تالار سایه",
-    "name_en": "City Theater, Sayeh Hall",
-    "address": "Valiasr Crossroads, Daneshjoo Park, Tehran"
-   },
-   "starts_at": "2026-11-21T20:30:00+00:00",
-   "ends_at": "2026-12-21T20:29:00+00:00",
-   "opening_at": null,
-   "daily_hours": null,
-   "closed_weekdays": [],
-   "participants": [
-    "Nima Goudarzi"
-   ],
-   "organizer": null,
-   "price": "unknown",
-   "source_url": "https://www.khabaronline.ir/news/2281196/",
-   "also_sources": [],
-   "source_published": "7 مهر 1405",
-   "review": "needs_review",
-   "confidence": 0.5,
-   "conflict": false,
-   "corroborated": false,
-   "date_precision": "month",
-   "start_time": null,
-   "about_fa": "نمایشی که در آذر در تالار سایه اجرا می‌شود.",
-   "about_en": "Directed by Nima Goudarzi, in Sayeh Hall in Azar.",
-   "gallery_id": "city-theater",
-   "image": {
-    "src": "media/city-theater.jpg",
-    "credit": "A 1999 2, CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Tatershahr,_Tehran.jpg",
-    "kind": "venue",
-    "label_fa": null,
-    "label_en": null
-   }
-  },
-  {
-   "id": "dcc19cffe2",
-   "type": "other",
-   "domain": "theater",
-   "disciplines": [
-    "drama"
-   ],
-   "title_fa": "شعبان بی‌مخ",
-   "title_en": null,
-   "venue": {
-    "name_fa": "تئاتر شهر، کارگاه نمایش",
-    "name_en": "City Theater, Performance Workshop",
-    "address": "Valiasr Crossroads, Daneshjoo Park, Tehran"
-   },
-   "starts_at": "2026-11-21T20:30:00+00:00",
-   "ends_at": "2026-12-21T20:29:00+00:00",
-   "opening_at": null,
-   "daily_hours": null,
-   "closed_weekdays": [],
-   "participants": [
-    "Mohammadreza Azadfar"
-   ],
-   "organizer": null,
-   "price": "unknown",
-   "source_url": "https://www.khabaronline.ir/news/2281196/",
-   "also_sources": [],
-   "source_published": "7 مهر 1405",
-   "review": "needs_review",
-   "confidence": 0.5,
-   "conflict": false,
-   "corroborated": false,
-   "date_precision": "month",
-   "start_time": null,
-   "about_fa": "نمایشی که در آذر در کارگاه نمایش اجرا می‌شود.",
-   "about_en": "Directed by Mohammadreza Azadfar, in the Performance Workshop in Azar.",
    "gallery_id": "city-theater",
    "image": {
     "src": "media/city-theater.jpg",
@@ -9352,12 +10675,14 @@
    "organizer": null,
    "price": "unknown",
    "source_url": "https://www.galleryinfo.ir/Event/fa/21636",
-   "also_sources": [],
+   "also_sources": [
+    "https://davvvat.ir/events/tehran/gallery"
+   ],
    "source_published": "9 آبان 1405",
    "review": "auto_verified",
-   "confidence": 0.9,
+   "confidence": 1.0,
    "conflict": false,
-   "corroborated": false,
+   "corroborated": true,
    "date_precision": "day",
    "start_time": null,
    "about_fa": "نمایشگاه گروهی در گالری اعتماد ۱.",
@@ -9401,12 +10726,14 @@
    "organizer": null,
    "price": "unknown",
    "source_url": "https://www.galleryinfo.ir/Event/fa/21637",
-   "also_sources": [],
+   "also_sources": [
+    "https://dastan.gallery/exhibitions/646/"
+   ],
    "source_published": "9 آبان 1405",
    "review": "auto_verified",
-   "confidence": 0.9,
+   "confidence": 1.0,
    "conflict": false,
-   "corroborated": false,
+   "corroborated": true,
    "date_precision": "day",
    "start_time": null,
    "about_fa": "نمایشگاه انفرادی سپیده زمانی در مدار موازی.",
@@ -9589,12 +10916,14 @@
    "organizer": null,
    "price": "unknown",
    "source_url": "https://www.galleryinfo.ir/Event/fa/21642",
-   "also_sources": [],
+   "also_sources": [
+    "https://davvvat.ir/event/38515f69cc/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%85%D8%AC%D8%B3%D9%85%D9%87%D9%87%D8%A7%DB%8C-%D8%B5%D8%A7%D8%AF%D9%82-%D8%A7%D8%AF%D9%87%D9%85-%D8%A8%D8%A7-%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%B3%DB%8C%D8%B3%D8%B1%D8%A7"
+   ],
    "source_published": "9 آبان 1405",
    "review": "auto_verified",
-   "confidence": 0.9,
+   "confidence": 1.0,
    "conflict": false,
-   "corroborated": false,
+   "corroborated": true,
    "date_precision": "day",
    "start_time": null,
    "about_fa": "نمایشگاه انفرادی صادق ادهم در گالری آرت سنتر.",
@@ -9824,21 +11153,23 @@
     1
    ],
    "participants": [
-    "البرز کاظمی"
+    "مهران مهاجر"
    ],
    "organizer": null,
    "price": "unknown",
    "source_url": "https://www.galleryinfo.ir/Event/fa/21650",
-   "also_sources": [],
+   "also_sources": [
+    "https://dastan.gallery/exhibitions/650/"
+   ],
    "source_published": "9 آبان 1405",
    "review": "auto_verified",
-   "confidence": 0.9,
+   "confidence": 1.0,
    "conflict": false,
-   "corroborated": false,
+   "corroborated": true,
    "date_precision": "day",
    "start_time": null,
-   "about_fa": "نمایشگاه انفرادی البرز کاظمی در پروژه‌های بیرون از دستان: کانون دید.",
-   "about_en": null,
+   "about_fa": "فتوگراف‌هایی از مهران مهاجر با روایت هنرمند، در پروژهٔ اسلایدشو به کارگردانی البرز کاظمی.",
+   "about_en": "Photographs by Mehran Mohajer, narrated by the artist, in Alborz Kazemi’s Slideshow series.",
    "gallery_id": "gi-225",
    "image": {
     "src": "media/events/gi-21650.jpg",
@@ -10392,12 +11723,14 @@
    "organizer": null,
    "price": "unknown",
    "source_url": "https://www.galleryinfo.ir/Event/fa/21666",
-   "also_sources": [],
+   "also_sources": [
+    "https://davvvat.ir/event/247ae6aa83/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%86%D9%82%D8%A7%D8%B4%DB%8C-%D8%AF%D9%87%D8%A7%D9%86-%D8%A8%D8%B3%D8%AA%D9%87-%D8%A7%D8%AB%D8%B1-%D8%A7%D8%AD%D9%85%D8%AF-%D9%85%D8%B1%D8%B4%D8%AF%D9%84%D9%88"
+   ],
    "source_published": "9 آبان 1405",
    "review": "auto_verified",
-   "confidence": 0.9,
+   "confidence": 1.0,
    "conflict": false,
-   "corroborated": false,
+   "corroborated": true,
    "date_precision": "day",
    "start_time": null,
    "about_fa": "نمایشگاه انفرادی احمد مرشد‌لو در گالری باوان.",
@@ -11062,12 +12395,14 @@
    "organizer": null,
    "price": "unknown",
    "source_url": "https://www.tiwall.com/p/ostad.lolo3",
-   "also_sources": [],
+   "also_sources": [
+    "https://davvvat.ir/events/tehran/performance"
+   ],
    "source_published": "9 آبان 1405",
    "review": "auto_verified",
-   "confidence": 0.85,
+   "confidence": 1.0,
    "conflict": false,
-   "corroborated": false,
+   "corroborated": true,
    "date_precision": "day",
    "start_time": null,
    "about_fa": null,
@@ -11168,51 +12503,6 @@
     "kind": "event",
     "label_fa": "تصویر از صفحه‌ی رویداد",
     "label_en": "Image from the event page"
-   }
-  },
-  {
-   "id": "3a5442d9ae",
-   "type": "other",
-   "domain": "theater",
-   "disciplines": [
-    "drama"
-   ],
-   "title_fa": "خانواده لیان شامپو ۲",
-   "title_en": null,
-   "venue": {
-    "name_fa": "سالن ابراهیم مرادی - انزلی",
-    "name_en": null,
-    "address": "انزلی، میدان مالا، خیابان معلم، اداره فرهنگ و ارشاد اسلامی، سالن زنده یاد ابراهیم مرادی"
-   },
-   "starts_at": "2026-12-03T20:30:00+00:00",
-   "ends_at": "2026-12-11T20:29:00+00:00",
-   "opening_at": null,
-   "daily_hours": null,
-   "closed_weekdays": [],
-   "participants": [
-    "مجتبی دهقان"
-   ],
-   "organizer": null,
-   "price": "unknown",
-   "source_url": "https://www.tiwall.com/p/lianshampo4",
-   "also_sources": [],
-   "source_published": "9 آبان 1405",
-   "review": "auto_verified",
-   "confidence": 0.85,
-   "conflict": false,
-   "corroborated": false,
-   "date_precision": "day",
-   "start_time": null,
-   "about_fa": null,
-   "about_en": null,
-   "gallery_id": "tw-سالن-ابراهیم-مرادی",
-   "image": {
-    "src": "media/sample-stage.jpg",
-    "credit": "Mostafameraji, CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Alien_Theater,_by_Albert_Camus-City_Theater_of_Tehran-Canon_Photography-2016-Photo_By_Mostafa_Meraji_22.jpg",
-    "kind": "sample",
-    "label_fa": "عکس نمونه: اجرایی دیگر در تئاتر شهر",
-    "label_en": "Sample: another production at the City Theater"
    }
   },
   {
@@ -11486,51 +12776,6 @@
    }
   },
   {
-   "id": "b9cec8c990",
-   "type": "other",
-   "domain": "theater",
-   "disciplines": [
-    "drama"
-   ],
-   "title_fa": "چایخونه غمبر",
-   "title_en": null,
-   "venue": {
-    "name_fa": "تماشاخانه آن - نجف آباد",
-    "name_en": null,
-    "address": "نجف آباد، امام خمینی غربی، بین باستانی و ریاضی، نرسیده به کلینیک خانواده جنب کلینیک مهسا، مجموعه تئاتر آن"
-   },
-   "starts_at": "2026-11-24T20:30:00+00:00",
-   "ends_at": "2026-12-05T20:29:00+00:00",
-   "opening_at": null,
-   "daily_hours": null,
-   "closed_weekdays": [],
-   "participants": [
-    "رامین خرمک"
-   ],
-   "organizer": null,
-   "price": "unknown",
-   "source_url": "https://www.tiwall.com/p/chaykhaneh",
-   "also_sources": [],
-   "source_published": "9 آبان 1405",
-   "review": "auto_verified",
-   "confidence": 0.85,
-   "conflict": false,
-   "corroborated": false,
-   "date_precision": "day",
-   "start_time": null,
-   "about_fa": null,
-   "about_en": null,
-   "gallery_id": "tw-تماشاخانه-آن",
-   "image": {
-    "src": "media/sample-stage.jpg",
-    "credit": "Mostafameraji, CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Alien_Theater,_by_Albert_Camus-City_Theater_of_Tehran-Canon_Photography-2016-Photo_By_Mostafa_Meraji_22.jpg",
-    "kind": "sample",
-    "label_fa": "عکس نمونه: اجرایی دیگر در تئاتر شهر",
-    "label_en": "Sample: another production at the City Theater"
-   }
-  },
-  {
    "id": "c5ab5383b3",
    "type": "other",
    "domain": "theater",
@@ -11756,51 +13001,6 @@
    }
   },
   {
-   "id": "37ea510ef0",
-   "type": "other",
-   "domain": "theater",
-   "disciplines": [
-    "drama"
-   ],
-   "title_fa": "رفته بودیم فرود را نبینیم، برگردیم",
-   "title_en": null,
-   "venue": {
-    "name_fa": "سالن اجتماعات باشگاه کارمندی نفت - گچساران",
-    "name_en": null,
-    "address": "گچساران، رو به روی جاده سلامت، سالن باشگاه فرهنگی نفت گچساران"
-   },
-   "starts_at": "2026-11-24T20:30:00+00:00",
-   "ends_at": "2026-12-01T20:29:00+00:00",
-   "opening_at": null,
-   "daily_hours": null,
-   "closed_weekdays": [],
-   "participants": [
-    "مهرداد علی پور"
-   ],
-   "organizer": null,
-   "price": "unknown",
-   "source_url": "https://www.tiwall.com/p/foroud2",
-   "also_sources": [],
-   "source_published": "9 آبان 1405",
-   "review": "auto_verified",
-   "confidence": 0.85,
-   "conflict": false,
-   "corroborated": false,
-   "date_precision": "day",
-   "start_time": null,
-   "about_fa": null,
-   "about_en": null,
-   "gallery_id": "tw-سالن-اجتماعات-باشگاه-کارمندی-نفت",
-   "image": {
-    "src": "media/sample-stage.jpg",
-    "credit": "Mostafameraji, CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Alien_Theater,_by_Albert_Camus-City_Theater_of_Tehran-Canon_Photography-2016-Photo_By_Mostafa_Meraji_22.jpg",
-    "kind": "sample",
-    "label_fa": "عکس نمونه: اجرایی دیگر در تئاتر شهر",
-    "label_en": "Sample: another production at the City Theater"
-   }
-  },
-  {
    "id": "d36e0a25d2",
    "type": "other",
    "domain": "theater",
@@ -11891,51 +13091,6 @@
    }
   },
   {
-   "id": "1a1e43ad06",
-   "type": "other",
-   "domain": "theater",
-   "disciplines": [
-    "drama"
-   ],
-   "title_fa": "چکامه چهل هزار چلچله",
-   "title_en": null,
-   "venue": {
-    "name_fa": "اداره فرهنگ و ارشاد اسلامی - سیرجان",
-    "name_en": null,
-    "address": "سیرجان، بلوار نماز، خیابان ارشادنو، سالن آمفى تئاتر غدیر، اداره فرهنگ و ارشاد اسلامی"
-   },
-   "starts_at": "2026-11-13T20:30:00+00:00",
-   "ends_at": "2026-12-04T20:29:00+00:00",
-   "opening_at": null,
-   "daily_hours": null,
-   "closed_weekdays": [],
-   "participants": [
-    "مازیار رفعتی"
-   ],
-   "organizer": null,
-   "price": "unknown",
-   "source_url": "https://www.tiwall.com/p/chelchele",
-   "also_sources": [],
-   "source_published": "9 آبان 1405",
-   "review": "auto_verified",
-   "confidence": 0.85,
-   "conflict": false,
-   "corroborated": false,
-   "date_precision": "day",
-   "start_time": null,
-   "about_fa": null,
-   "about_en": null,
-   "gallery_id": "tw-اداره-فرهنگ-و-ارشاد-اسلامی",
-   "image": {
-    "src": "media/events/tw-1a1e43ad06.jpg",
-    "credit": "Tiwall (tiwall.com)",
-    "page": "https://www.tiwall.com/p/chelchele",
-    "kind": "event",
-    "label_fa": "تصویر از صفحه‌ی رویداد",
-    "label_en": "Image from the event page"
-   }
-  },
-  {
    "id": "aa8ec1f5dc",
    "type": "other",
    "domain": "theater",
@@ -12020,51 +13175,6 @@
     "src": "media/events/tw-99c04ef5a5.jpg",
     "credit": "Tiwall (tiwall.com)",
     "page": "https://www.tiwall.com/p/bekhabam",
-    "kind": "event",
-    "label_fa": "تصویر از صفحه‌ی رویداد",
-    "label_en": "Image from the event page"
-   }
-  },
-  {
-   "id": "b85eaf506f",
-   "type": "other",
-   "domain": "theater",
-   "disciplines": [
-    "drama"
-   ],
-   "title_fa": "آنومی",
-   "title_en": null,
-   "venue": {
-    "name_fa": "تالار اندیشه اداره فرهنگ و ارشاد اسلامی - گلپایگان",
-    "name_en": null,
-    "address": "گلپایگان، بلوار سلمان فارسی، کوچه ۸، پارک هفده تن"
-   },
-   "starts_at": "2026-11-18T20:30:00+00:00",
-   "ends_at": "2026-12-11T20:29:00+00:00",
-   "opening_at": null,
-   "daily_hours": null,
-   "closed_weekdays": [],
-   "participants": [
-    "مهدی صبوحی"
-   ],
-   "organizer": null,
-   "price": "unknown",
-   "source_url": "https://www.tiwall.com/p/anomie",
-   "also_sources": [],
-   "source_published": "9 آبان 1405",
-   "review": "auto_verified",
-   "confidence": 0.85,
-   "conflict": false,
-   "corroborated": false,
-   "date_precision": "day",
-   "start_time": null,
-   "about_fa": null,
-   "about_en": null,
-   "gallery_id": "tw-تالار-اندیشه-اداره-فرهنگ-و-ارشاد-اسلامی",
-   "image": {
-    "src": "media/events/tw-b85eaf506f.jpg",
-    "credit": "Tiwall (tiwall.com)",
-    "page": "https://www.tiwall.com/p/anomie",
     "kind": "event",
     "label_fa": "تصویر از صفحه‌ی رویداد",
     "label_en": "Image from the event page"
@@ -12425,51 +13535,6 @@
     "src": "media/events/tw-760007fe4c.jpg",
     "credit": "Tiwall (tiwall.com)",
     "page": "https://www.tiwall.com/p/amirkabir7",
-    "kind": "event",
-    "label_fa": "تصویر از صفحه‌ی رویداد",
-    "label_en": "Image from the event page"
-   }
-  },
-  {
-   "id": "9af8287381",
-   "type": "other",
-   "domain": "theater",
-   "disciplines": [
-    "drama"
-   ],
-   "title_fa": "کروکودیل",
-   "title_en": null,
-   "venue": {
-    "name_fa": "اداره فرهنگ و ارشاد دلیجان- سالن بلک باکس",
-    "name_en": null,
-    "address": "دلیجان، بلوار امام خمینی، بلوار مطهری، اداره فرهنگ و ارشاد اسلامی دلیجان"
-   },
-   "starts_at": "2026-11-14T20:30:00+00:00",
-   "ends_at": "2026-12-21T20:29:00+00:00",
-   "opening_at": null,
-   "daily_hours": null,
-   "closed_weekdays": [],
-   "participants": [
-    "کتایون هاشمی"
-   ],
-   "organizer": null,
-   "price": "unknown",
-   "source_url": "https://www.tiwall.com/p/korokodil9",
-   "also_sources": [],
-   "source_published": "9 آبان 1405",
-   "review": "auto_verified",
-   "confidence": 0.85,
-   "conflict": false,
-   "corroborated": false,
-   "date_precision": "day",
-   "start_time": null,
-   "about_fa": null,
-   "about_en": null,
-   "gallery_id": "tw-اداره-فرهنگ-و-ارشاد-دلیجان--سالن-بلک-باکس",
-   "image": {
-    "src": "media/events/tw-9af8287381.jpg",
-    "credit": "Tiwall (tiwall.com)",
-    "page": "https://www.tiwall.com/p/korokodil9",
     "kind": "event",
     "label_fa": "تصویر از صفحه‌ی رویداد",
     "label_en": "Image from the event page"
@@ -13132,16 +14197,18 @@
    "organizer": null,
    "price": "unknown",
    "source_url": "https://www.tiwall.com/p/naghsh.ab",
-   "also_sources": [],
+   "also_sources": [
+    "https://qazieh.com/review/tehran-theatre-azar-1405/"
+   ],
    "source_published": "9 آبان 1405",
    "review": "auto_verified",
-   "confidence": 0.85,
+   "confidence": 1.0,
    "conflict": false,
-   "corroborated": false,
+   "corroborated": true,
    "date_precision": "day",
    "start_time": null,
-   "about_fa": null,
-   "about_en": null,
+   "about_fa": "ساعت اعلام‌شده ۱۹:۰۰ است. سانس همان روز را در صفحهٔ بلیت بررسی کنید.",
+   "about_en": "Published start time is 19:00. Check the ticket page for individual dates.",
    "gallery_id": "tw-تماشاخانه-سنگلج",
    "image": {
     "src": "media/events/tw-6ec4cfb678.jpg",
@@ -13233,51 +14300,6 @@
    "about_fa": null,
    "about_en": null,
    "gallery_id": "tw-بلک-باکس-ایران-مال",
-   "image": {
-    "src": "media/sample-stage.jpg",
-    "credit": "Mostafameraji, CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Alien_Theater,_by_Albert_Camus-City_Theater_of_Tehran-Canon_Photography-2016-Photo_By_Mostafa_Meraji_22.jpg",
-    "kind": "sample",
-    "label_fa": "عکس نمونه: اجرایی دیگر در تئاتر شهر",
-    "label_en": "Sample: another production at the City Theater"
-   }
-  },
-  {
-   "id": "7049b1129c",
-   "type": "other",
-   "domain": "theater",
-   "disciplines": [
-    "drama"
-   ],
-   "title_fa": "قرار ملاقات",
-   "title_en": null,
-   "venue": {
-    "name_fa": "مجتمع فرهنگی هنری قلم نسیم شهر",
-    "name_en": null,
-    "address": "نسیم شهر (شهرک بهارستان)، میدان هفت تیر،‌ ابتدای بلوار امام خمینی، روبروی بوستان استاد شهریار"
-   },
-   "starts_at": "2026-11-20T20:30:00+00:00",
-   "ends_at": "2026-12-21T20:29:00+00:00",
-   "opening_at": null,
-   "daily_hours": null,
-   "closed_weekdays": [],
-   "participants": [
-    "احسان هاشمی"
-   ],
-   "organizer": null,
-   "price": "unknown",
-   "source_url": "https://www.tiwall.com/p/molaghat7",
-   "also_sources": [],
-   "source_published": "9 آبان 1405",
-   "review": "auto_verified",
-   "confidence": 0.85,
-   "conflict": false,
-   "corroborated": false,
-   "date_precision": "day",
-   "start_time": null,
-   "about_fa": null,
-   "about_en": null,
-   "gallery_id": "tw-مجتمع-فرهنگی-هنری-قلم-نسیم-شهر",
    "image": {
     "src": "media/sample-stage.jpg",
     "credit": "Mostafameraji, CC0",
@@ -13513,96 +14535,6 @@
    }
   },
   {
-   "id": "a84f5838e0",
-   "type": "other",
-   "domain": "theater",
-   "disciplines": [
-    "drama"
-   ],
-   "title_fa": "کنسک",
-   "title_en": null,
-   "venue": {
-    "name_fa": "مجتمع فرهنگی هنری اسرار - پلاتو امیرشاهی - سبزوار",
-    "name_en": null,
-    "address": "سبزوار، میدان لاله، مجتمع فرهنگی هنری اسرار"
-   },
-   "starts_at": "2026-11-24T20:30:00+00:00",
-   "ends_at": "2026-12-16T20:29:00+00:00",
-   "opening_at": null,
-   "daily_hours": null,
-   "closed_weekdays": [],
-   "participants": [
-    "حامد مجیدی"
-   ],
-   "organizer": null,
-   "price": "unknown",
-   "source_url": "https://www.tiwall.com/p/kanesk",
-   "also_sources": [],
-   "source_published": "9 آبان 1405",
-   "review": "auto_verified",
-   "confidence": 0.85,
-   "conflict": false,
-   "corroborated": false,
-   "date_precision": "day",
-   "start_time": null,
-   "about_fa": null,
-   "about_en": null,
-   "gallery_id": "tw-مجتمع-فرهنگی-هنری-اسرار",
-   "image": {
-    "src": "media/sample-stage.jpg",
-    "credit": "Mostafameraji, CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Alien_Theater,_by_Albert_Camus-City_Theater_of_Tehran-Canon_Photography-2016-Photo_By_Mostafa_Meraji_22.jpg",
-    "kind": "sample",
-    "label_fa": "عکس نمونه: اجرایی دیگر در تئاتر شهر",
-    "label_en": "Sample: another production at the City Theater"
-   }
-  },
-  {
-   "id": "68eebc8743",
-   "type": "other",
-   "domain": "theater",
-   "disciplines": [
-    "drama"
-   ],
-   "title_fa": "شکلات تلخ",
-   "title_en": null,
-   "venue": {
-    "name_fa": "تماشاخانه روزنه آبی - صومعه سرا",
-    "name_en": null,
-    "address": "صومعه‌سرا، عربان صیقلان، بعد از کوچه ساجدی، آموزشگاه هنرهای نمایشی روزنه آبی"
-   },
-   "starts_at": "2026-11-25T20:30:00+00:00",
-   "ends_at": "2026-12-18T20:29:00+00:00",
-   "opening_at": null,
-   "daily_hours": null,
-   "closed_weekdays": [],
-   "participants": [
-    "مهدی مهربان"
-   ],
-   "organizer": null,
-   "price": "unknown",
-   "source_url": "https://www.tiwall.com/p/chocolate2",
-   "also_sources": [],
-   "source_published": "9 آبان 1405",
-   "review": "auto_verified",
-   "confidence": 0.85,
-   "conflict": false,
-   "corroborated": false,
-   "date_precision": "day",
-   "start_time": null,
-   "about_fa": null,
-   "about_en": null,
-   "gallery_id": "tw-تماشاخانه-روزنه-آبی",
-   "image": {
-    "src": "media/events/tw-fbf6235109.jpg",
-    "credit": "Tiwall (tiwall.com)",
-    "page": "https://www.tiwall.com/p/chocolate2",
-    "kind": "event",
-    "label_fa": "تصویر از صفحه‌ی رویداد",
-    "label_en": "Image from the event page"
-   }
-  },
-  {
    "id": "14e807a2e8",
    "type": "other",
    "domain": "theater",
@@ -13617,7 +14549,7 @@
     "address": "خیابان حافظ، خیابان نوفل لوشاتو، نبش تقاطع رازی، پلاک ۱۸، عمارت نوفل‌لوشاتو"
    },
    "starts_at": "2026-11-14T20:30:00+00:00",
-   "ends_at": "2026-12-20T20:29:00+00:00",
+   "ends_at": "2026-12-18T20:29:00+00:00",
    "opening_at": null,
    "daily_hours": null,
    "closed_weekdays": [],
@@ -13627,16 +14559,18 @@
    "organizer": null,
    "price": "unknown",
    "source_url": "https://www.tiwall.com/p/helpmates2",
-   "also_sources": [],
+   "also_sources": [
+    "https://qazieh.com/review/tehran-theatre-azar-1405/"
+   ],
    "source_published": "9 آبان 1405",
    "review": "auto_verified",
-   "confidence": 0.85,
+   "confidence": 1.0,
    "conflict": false,
-   "corroborated": false,
+   "corroborated": true,
    "date_precision": "day",
    "start_time": null,
-   "about_fa": null,
-   "about_en": null,
+   "about_fa": "سانس‌های ۲۲ تا ۲۷ آذر برای ساعت ۱۹:۳۰ اعلام شده‌اند.",
+   "about_en": "Reported performances for 13 to 18 December start at 19:30.",
    "gallery_id": "tw-عمارت-نوفل‌لوشاتو",
    "image": {
     "src": "media/events/tw-14e807a2e8.jpg",
@@ -13989,16 +14923,18 @@
    "organizer": null,
    "price": "unknown",
    "source_url": "https://www.tiwall.com/p/helsinki",
-   "also_sources": [],
+   "also_sources": [
+    "https://davvvat.ir/events/tehran/performance"
+   ],
    "source_published": "9 آبان 1405",
    "review": "auto_verified",
-   "confidence": 0.85,
+   "confidence": 1.0,
    "conflict": false,
-   "corroborated": false,
+   "corroborated": true,
    "date_precision": "day",
    "start_time": null,
-   "about_fa": null,
-   "about_en": null,
+   "about_fa": "ساعت اعلام‌شده ۲۰:۳۰.",
+   "about_en": "Published start time: 20:30.",
    "gallery_id": "tw-تئاتر-هامون",
    "image": {
     "src": "media/events/tw-5bebd02209.jpg",
@@ -14727,51 +15663,6 @@
     "kind": "event",
     "label_fa": "تصویر از صفحه‌ی رویداد",
     "label_en": "Image from the event page"
-   }
-  },
-  {
-   "id": "5a1cf238cf",
-   "type": "other",
-   "domain": "theater",
-   "disciplines": [
-    "drama"
-   ],
-   "title_fa": "مرصع کاری قبای ماهوت",
-   "title_en": null,
-   "venue": {
-    "name_fa": "اداره فرهنگ گچساران - پلاتو شهید مندنی‌زاده",
-    "name_en": null,
-    "address": "گچساران، مجتمع اداره فرهنگ و ارشاد اسلامی پلاتو شهید مندنی‌زاده"
-   },
-   "starts_at": "2026-11-25T20:30:00+00:00",
-   "ends_at": "2026-11-30T20:29:00+00:00",
-   "opening_at": null,
-   "daily_hours": null,
-   "closed_weekdays": [],
-   "participants": [
-    "سید مرتضی یزدانخواه، محمد پورفریحی"
-   ],
-   "organizer": null,
-   "price": "unknown",
-   "source_url": "https://www.tiwall.com/p/mahot",
-   "also_sources": [],
-   "source_published": "9 آبان 1405",
-   "review": "auto_verified",
-   "confidence": 0.85,
-   "conflict": false,
-   "corroborated": false,
-   "date_precision": "day",
-   "start_time": null,
-   "about_fa": null,
-   "about_en": null,
-   "gallery_id": "tw-اداره-فرهنگ-گچساران",
-   "image": {
-    "src": "media/sample-stage.jpg",
-    "credit": "Mostafameraji, CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Alien_Theater,_by_Albert_Camus-City_Theater_of_Tehran-Canon_Photography-2016-Photo_By_Mostafa_Meraji_22.jpg",
-    "kind": "sample",
-    "label_fa": "عکس نمونه: اجرایی دیگر در تئاتر شهر",
-    "label_en": "Sample: another production at the City Theater"
    }
   },
   {
@@ -15717,96 +16608,6 @@
     "kind": "event",
     "label_fa": "تصویر از صفحه‌ی رویداد",
     "label_en": "Image from the event page"
-   }
-  },
-  {
-   "id": "73ecb72cd5",
-   "type": "other",
-   "domain": "theater",
-   "disciplines": [
-    "drama"
-   ],
-   "title_fa": "تاریکی در حصار جمجمه",
-   "title_en": null,
-   "venue": {
-    "name_fa": "فرهنگسرای مهر - تماشاخانه هفت رنگ - شاهرود",
-    "name_en": null,
-    "address": "شاهرود، خیابان کمربندی، جنب فرمانداری، فرهنگسرای مهر، تماشاخانه هفت رنگ"
-   },
-   "starts_at": "2026-11-25T20:30:00+00:00",
-   "ends_at": "2026-12-11T20:29:00+00:00",
-   "opening_at": null,
-   "daily_hours": null,
-   "closed_weekdays": [],
-   "participants": [
-    "علی عباسی"
-   ],
-   "organizer": null,
-   "price": "unknown",
-   "source_url": "https://www.tiwall.com/p/tariki9",
-   "also_sources": [],
-   "source_published": "9 آبان 1405",
-   "review": "auto_verified",
-   "confidence": 0.85,
-   "conflict": false,
-   "corroborated": false,
-   "date_precision": "day",
-   "start_time": null,
-   "about_fa": null,
-   "about_en": null,
-   "gallery_id": "tw-فرهنگسرای-مهر",
-   "image": {
-    "src": "media/sample-stage.jpg",
-    "credit": "Mostafameraji, CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Alien_Theater,_by_Albert_Camus-City_Theater_of_Tehran-Canon_Photography-2016-Photo_By_Mostafa_Meraji_22.jpg",
-    "kind": "sample",
-    "label_fa": "عکس نمونه: اجرایی دیگر در تئاتر شهر",
-    "label_en": "Sample: another production at the City Theater"
-   }
-  },
-  {
-   "id": "c2312491ee",
-   "type": "other",
-   "domain": "theater",
-   "disciplines": [
-    "drama"
-   ],
-   "title_fa": "دیگر مرا صدا نزن مادر",
-   "title_en": null,
-   "venue": {
-    "name_fa": "سالن شماره ۱ انجمن نمایش - تالار مرکزی قم",
-    "name_en": null,
-    "address": "انتهای بلوار امام موسی صدر (خاک فرج) میدان نواب صفوی، تالار فرهنگ و هنر استان قم"
-   },
-   "starts_at": "2026-11-26T20:30:00+00:00",
-   "ends_at": "2026-12-01T20:29:00+00:00",
-   "opening_at": null,
-   "daily_hours": null,
-   "closed_weekdays": [],
-   "participants": [
-    "مراد اسکندری"
-   ],
-   "organizer": null,
-   "price": "unknown",
-   "source_url": "https://www.tiwall.com/p/mother26",
-   "also_sources": [],
-   "source_published": "9 آبان 1405",
-   "review": "auto_verified",
-   "confidence": 0.85,
-   "conflict": false,
-   "corroborated": false,
-   "date_precision": "day",
-   "start_time": null,
-   "about_fa": null,
-   "about_en": null,
-   "gallery_id": "tw-سالن-شماره-۱-انجمن-نمایش",
-   "image": {
-    "src": "media/sample-stage.jpg",
-    "credit": "Mostafameraji, CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Alien_Theater,_by_Albert_Camus-City_Theater_of_Tehran-Canon_Photography-2016-Photo_By_Mostafa_Meraji_22.jpg",
-    "kind": "sample",
-    "label_fa": "عکس نمونه: اجرایی دیگر در تئاتر شهر",
-    "label_en": "Sample: another production at the City Theater"
    }
   },
   {
@@ -17000,16 +17801,18 @@
    "organizer": null,
    "price": "unknown",
    "source_url": "https://www.tiwall.com/p/medea36",
-   "also_sources": [],
+   "also_sources": [
+    "https://qazieh.com/review/tehran-theatre-azar-1405/"
+   ],
    "source_published": "9 آبان 1405",
    "review": "auto_verified",
-   "confidence": 0.85,
+   "confidence": 1.0,
    "conflict": false,
-   "corroborated": false,
+   "corroborated": true,
    "date_precision": "day",
    "start_time": null,
-   "about_fa": null,
-   "about_en": null,
+   "about_fa": "ساعت اعلام‌شده ۱۹:۰۰ است. فروش سانس مشخص هنوز تأیید نشده است.",
+   "about_en": "The published time is 19:00. Ticket availability for individual dates is unconfirmed.",
    "gallery_id": "tw-خانه-نمایش-مهرگان",
    "image": {
     "src": "media/sample-stage.jpg",
@@ -17165,16 +17968,18 @@
    "organizer": null,
    "price": "unknown",
    "source_url": "https://www.tiwall.com/p/hasanzirak",
-   "also_sources": [],
+   "also_sources": [
+    "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/"
+   ],
    "source_published": "9 آبان 1405",
    "review": "auto_verified",
-   "confidence": 0.85,
+   "confidence": 1.0,
    "conflict": false,
-   "corroborated": false,
+   "corroborated": true,
    "date_precision": "day",
    "start_time": null,
-   "about_fa": null,
-   "about_en": null,
+   "about_fa": "در برنامهٔ این هفته برای ۲۶ و ۲۷ آذر در رزمال اعلام شده است.",
+   "about_en": "The weekly programme lists performances at Rose Mall on 17 and 18 December.",
    "gallery_id": "tw-کنسرت-هال-رزمال",
    "image": null
   },
@@ -17751,40 +18556,6 @@
    "image": null
   },
   {
-   "id": "95534abfd6",
-   "type": "other",
-   "domain": "music",
-   "disciplines": [],
-   "title_fa": "محمد علیزاده",
-   "title_en": null,
-   "venue": {
-    "name_fa": "آرش مال - منطقه آزاد انزلی",
-    "name_en": null,
-    "address": "جاده رشت، انزلی، جاده زیبا کنار، منطقه آزاد انزلی، فاز تجارت و گردشگری"
-   },
-   "starts_at": "2026-12-03T20:30:00+00:00",
-   "ends_at": "2026-12-05T20:29:00+00:00",
-   "opening_at": null,
-   "daily_hours": null,
-   "closed_weekdays": [],
-   "participants": [],
-   "organizer": null,
-   "price": "unknown",
-   "source_url": "https://www.tiwall.com/p/m.aliz114",
-   "also_sources": [],
-   "source_published": "9 آبان 1405",
-   "review": "auto_verified",
-   "confidence": 0.85,
-   "conflict": false,
-   "corroborated": false,
-   "date_precision": "day",
-   "start_time": null,
-   "about_fa": null,
-   "about_en": null,
-   "gallery_id": "tw-آرش-مال",
-   "image": null
-  },
-  {
    "id": "a4d5aed640",
    "type": "other",
    "domain": "music",
@@ -18023,6 +18794,7 @@
    },
    "website": "https://tmoca.com",
    "sources": [
+    "https://t.me/mirasbashi/21887",
     "https://en.wikipedia.org/wiki/Tehran_Museum_of_Contemporary_Art"
    ],
    "geo": {
@@ -18030,7 +18802,11 @@
     "lon": 51.39043,
     "precision": "exact",
     "via": "OpenStreetMap"
-   }
+   },
+   "address": "تهران، خیابان کارگر شمالی، ضلع غربی پارک لاله",
+   "visit_note_fa": "نمایشگاه «جست‌وجوی ایران» تا ۳۰ آذر تمدید شده است.",
+   "visit_note_en": "The In Search of Iran exhibition runs through 21 December.",
+   "visit_checked": "2026-12-13"
   },
   {
    "id": "artists-house",
@@ -18290,6 +19066,7 @@
     "label_en": null
    },
    "sources": [
+    "https://irannationalmuseum.ir/fa/%D9%86%D9%85%D8%A7%DB%8C-%D9%85%D9%88%D8%B2%D9%87/",
     "https://en.wikipedia.org/wiki/National_Museum_of_Iran"
    ],
    "geo": {
@@ -18297,7 +19074,12 @@
     "lon": 51.414,
     "precision": "area",
     "via": "estimate"
-   }
+   },
+   "address": "تهران، ابتدای خیابان سی‌تیر، خیابان پروفسور رولن، شمارهٔ ۱",
+   "visit_note_fa": "ساعت اعلام‌شده در سایت موزه: شنبه تا چهارشنبه ۹ تا ۱۷، پنجشنبه و جمعه ۹ تا ۱۸. ساعت و وضعیت بازدید روز را از موزه بپرسید.",
+   "visit_note_en": "Published hours are 09:00–17:00 Saturday to Wednesday and 09:00–18:00 Thursday and Friday. Check directly with the museum for current opening hours and access.",
+   "visit_checked": "2026-12-13",
+   "website": "https://irannationalmuseum.ir/fa/"
   },
   {
    "id": "golestan",
@@ -18317,6 +19099,7 @@
     "label_en": null
    },
    "sources": [
+    "https://www.mysafar.com/mag/iran-tourism/tehran/golestan-palace/",
     "https://en.wikipedia.org/wiki/Golestan_Palace"
    ],
    "geo": {
@@ -18324,7 +19107,11 @@
     "lon": 51.42061,
     "precision": "exact",
     "via": "OpenStreetMap"
-   }
+   },
+   "address": "تهران، خیابان پانزده خرداد، ضلع شمالی میدان ارگ",
+   "visit_note_fa": "طبق آخرین گزارش در دسترس، بازدید عمومی تا اطلاع بعدی متوقف است.",
+   "visit_note_en": "The latest available report says public visits are suspended until further notice.",
+   "visit_checked": "2026-12-13"
   },
   {
    "id": "carpet-museum",
@@ -18344,14 +19131,20 @@
     "label_en": null
    },
    "sources": [
-    "https://en.wikipedia.org/wiki/Carpet_Museum_of_Iran"
+    "https://payamema.ir/payam/177688/میراث-پشت-درهای-بسته/",
+    "https://en.wikipedia.org/wiki/Carpet_Museum_of_Iran",
+    "https://visitiran.ir/attraction/carpet-museum"
    ],
    "geo": {
     "lat": 35.71396,
     "lon": 51.39067,
     "precision": "exact",
     "via": "OpenStreetMap"
-   }
+   },
+   "address": "تهران، خیابان کارگر شمالی، نبش خیابان دکتر فاطمی، ضلع شمال‌غربی پارک لاله",
+   "visit_note_fa": "طبق گزارش ۹ آذر، موزه پذیرای بازدیدکننده نیست.",
+   "visit_note_en": "The 30 November report says the museum is closed to visitors.",
+   "visit_checked": "2026-12-13"
   },
   {
    "id": "reza-abbasi",
@@ -18371,6 +19164,7 @@
     "label_en": null
    },
    "sources": [
+    "https://visitiran.ir/fa/attraction/%D9%85%D9%88%D8%B2%D9%87%E2%80%8C-%D8%B1%D8%B6%D8%A7-%D8%B9%D8%A8%D8%A7%D8%B3%DB%8C",
     "https://en.wikipedia.org/wiki/Reza_Abbasi_Museum"
    ],
    "geo": {
@@ -18378,7 +19172,11 @@
     "lon": 51.44642,
     "precision": "exact",
     "via": "OpenStreetMap"
-   }
+   },
+   "address": "تهران، خیابان شریعتی، روبه‌روی دانشکدهٔ برق دانشگاه خواجه نصیرالدین طوسی",
+   "visit_note_fa": "ساعت و وضعیت بازدید روز را از موزه بپرسید.",
+   "visit_note_en": "Check directly with the museum for current opening hours and access.",
+   "visit_checked": "2026-12-13"
   },
   {
    "id": "niavaran-complex",
@@ -18398,14 +19196,20 @@
     "label_en": null
    },
    "sources": [
-    "https://en.wikipedia.org/wiki/Niavaran_Complex"
+    "https://payamema.ir/payam/177688/میراث-پشت-درهای-بسته/",
+    "https://en.wikipedia.org/wiki/Niavaran_Complex",
+    "https://www.mysafar.com/mag/iran-tourism/tehran/niavaran-palace/"
    ],
    "geo": {
     "lat": 35.812,
     "lon": 51.472,
     "precision": "area",
     "via": "estimate"
-   }
+   },
+   "address": "تهران، میدان شهید باهنر (نیاوران)، مجموعهٔ فرهنگی‌تاریخی نیاوران",
+   "visit_note_fa": "طبق گزارش ۹ آذر، بازگشایی کاخ‌موزه‌ها هنوز اعلام نشده است.",
+   "visit_note_en": "The 30 November report says reopening of the palace museums is still pending.",
+   "visit_checked": "2026-12-13"
   },
   {
    "id": "city-theater",
@@ -18476,6 +19280,271 @@
     "precision": "street",
     "via": "OpenStreetMap"
    },
+   "image": null
+  },
+  {
+   "id": "gusan",
+   "name_fa": "خانه هنر گوسان",
+   "name_en": "Gusan Art House",
+   "kind": "gallery",
+   "area_fa": "ستارخان",
+   "area_en": null,
+   "address": "تهران، خیابان ستارخان، بعد از خیابان نیایش، بن‌بست ستارخان، پلاک ۱۰",
+   "sources": [
+    "https://gusanarthouse.com/exhibitions/parizadegan/",
+    "https://gusanarthouse.com/"
+   ],
+   "visit_note_fa": "برای نمایشگاه «پری‌زادگان»: پنجشنبه و جمعه ۱۶ تا ۱۹، سایر روزها ۱۰ تا ۱۸. یکشنبه تعطیل.",
+   "visit_note_en": "For Parizadegan: 16:00–19:00 Thursday and Friday, 10:00–18:00 on other days, closed Sunday.",
+   "visit_checked": "2026-12-13",
+   "website": "https://gusanarthouse.com/",
+   "image": null
+  },
+  {
+   "id": "vista",
+   "name_fa": "گالری ویستا",
+   "name_en": null,
+   "kind": "gallery",
+   "area_fa": "مطهری",
+   "area_en": null,
+   "address": "تهران، خیابان مطهری، خیابان میرعماد، کوچه دوازدهم، پلاک ۱۱",
+   "sources": [
+    "https://davvvat.ir/event/49031e2a8b/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%85%D8%AC%D8%B3%D9%85%D9%87-%D9%87%D8%B2%D8%A7%D8%B1-%D8%A7%D9%81%D8%B3%D8%A7%D9%86"
+   ],
+   "image": null
+  },
+  {
+   "id": "javid",
+   "name_fa": "گالری جاوید",
+   "name_en": null,
+   "kind": "gallery",
+   "area_fa": "میدان فاطمی",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/events/tehran/gallery"
+   ],
+   "image": null
+  },
+  {
+   "id": "bashgah",
+   "name_fa": "گالری باشگاه",
+   "name_en": null,
+   "kind": "gallery",
+   "area_fa": "کریمخان",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/event/4557ab19c1/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%DA%AF%D8%B1%D9%88%D9%87%DB%8C-%D8%A8%D8%A7%D9%82%DB%8C%D9%85%D8%A7%D9%86%D8%AF%D9%87-%DB%8C%DA%A9-%D8%B1%D9%88%D8%B2"
+   ],
+   "image": null
+  },
+  {
+   "id": "khat-sefid",
+   "name_fa": "گالری خط سفید",
+   "name_en": null,
+   "kind": "gallery",
+   "area_fa": "جردن",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/events/tehran/gallery"
+   ],
+   "image": null
+  },
+  {
+   "id": "artibition",
+   "name_fa": "گالری آرتیبیشن",
+   "name_en": null,
+   "kind": "gallery",
+   "area_fa": "محمودیه",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/event/6fa8e7f52c/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%AA%D9%88%D9%86%D8%A7%D9%84%DB%8C%D8%AA%D9%87-%D9%85%D8%B4%D8%AA"
+   ],
+   "image": null
+  },
+  {
+   "id": "mojdeh",
+   "name_fa": "گالری مژده",
+   "name_en": null,
+   "kind": "gallery",
+   "area_fa": "سعادت‌آباد",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/event/d329ae269a/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%82%D8%B7%D8%B9%D9%87%D9%87%D8%A7%DB%8C-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%B1"
+   ],
+   "image": null
+  },
+  {
+   "id": "afrand",
+   "name_fa": "گالری افرند",
+   "name_en": null,
+   "kind": "gallery",
+   "area_fa": "یوسف‌آباد",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/events/tehran/gallery"
+   ],
+   "image": null
+  },
+  {
+   "id": "hoor",
+   "name_fa": "نگارخانه هور",
+   "name_en": null,
+   "kind": "gallery",
+   "area_fa": "مطهری",
+   "area_en": null,
+   "address": "تهران، خیابان مطهری، خیابان میرزای شیرازی شمالی، کوچه نعیمی، پلاک ۱۲",
+   "sources": [
+    "https://telemetr.io/ru/channels/1950768462-tehrart/posts?cursor=ICg%3D"
+   ],
+   "image": null
+  },
+  {
+   "id": "maher",
+   "name_fa": "نگارخانه و موزه ماهر",
+   "name_en": null,
+   "kind": "museum",
+   "area_fa": "ایران‌مال",
+   "area_en": null,
+   "address": "تهران، ایران‌مال، طبقه G2، باغ دیدار، تیمچه",
+   "sources": [
+    "https://telemetr.io/ru/channels/1950768462-tehrart/posts?cursor=ICg%3D"
+   ],
+   "image": null
+  },
+  {
+   "id": "art-museum-iran",
+   "name_fa": "موزه هنر ایران",
+   "name_en": null,
+   "kind": "museum",
+   "area_fa": "ولیعصر",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/event/5f0d3f7868/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%B7%D8%B1%D8%AD%D9%87%D8%A7%DB%8C-%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9%DB%8C-%D9%87%D9%86%D8%B1%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D9%87%D9%86%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%86%D9%88%D8%B1"
+   ],
+   "image": null
+  },
+  {
+   "id": "rooberoo",
+   "name_fa": "عمارت روبرو",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "چهارراه ولیعصر",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/event/93a5625753/%D8%B1%D9%88%DB%8C%D8%AF%D8%A7%D8%AF-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%DA%86%D9%87-%D9%87%D9%86%D8%B1%DB%8C-%D8%A2%D8%B0%D8%B1-%D8%AF%D8%B1-%D8%B9%D9%85%D8%A7%D8%B1%D8%AA-%D8%B1%D9%88%D8%A8%D8%B1%D9%88"
+   ],
+   "image": null
+  },
+  {
+   "id": "iranmall-expo",
+   "name_fa": "مرکز نمایشگاه و همایش بین‌المللی ایران‌مال",
+   "name_en": null,
+   "kind": "hall",
+   "area_fa": "ایران‌مال",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://tehrandesignw.com/"
+   ],
+   "image": null
+  },
+  {
+   "id": "bahman",
+   "name_fa": "فرهنگسرای بهمن",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "تهران",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/"
+   ],
+   "image": null
+  },
+  {
+   "id": "arekeh",
+   "name_fa": "سالن اریکه ایرانیان",
+   "name_en": null,
+   "kind": "hall",
+   "area_fa": "تهران",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/"
+   ],
+   "image": null
+  },
+  {
+   "id": "ketab-manzarieh",
+   "name_fa": "شهرکتاب منظریه",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "تهران",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/event/afadcd1bc9/%D9%88%D8%B1%DA%A9%D8%B4%D8%A7%D9%BE-%D8%B4%D9%85%D8%B9%D8%B3%D8%A7%D8%B2%DB%8C-%DB%8C%D9%84%D8%AF%D8%A7%DB%8C%DB%8C"
+   ],
+   "image": null
+  },
+  {
+   "id": "eyeheym",
+   "name_fa": "کمپانی تئاتر دیهیم",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "الهیه",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/event/834367dd58/%DA%A9%D8%A7%D8%B1%DA%AF%D8%A7%D9%87-%D8%B3%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D8%A8%D8%AF%D9%86-%D9%85%D9%88%D8%B3%DB%8C%D9%82%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7-%D9%85%D8%A7%D8%B2%DB%8C%D8%A7%D8%B1-%DB%8C%D9%88%D9%86%D8%B3%DB%8C"
+   ],
+   "image": null
+  },
+  {
+   "id": "rajai-cultural-center",
+   "name_fa": "کانون فرهنگی هنری شهید رجایی",
+   "name_en": null,
+   "kind": "center",
+   "area_fa": "نازی‌آباد",
+   "area_en": null,
+   "address": "تهران، نازی‌آباد، خیابان تولایی، پلاک ۸",
+   "sources": [
+    "https://www.evand.com/events/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%86%D9%82%D8%A7%D8%B4%DB%8C-%D8%B1%D9%88%DB%8C-%D8%B3%D9%81%D8%A7%D9%84-%D8%AF%D8%B1-4-%D8%B3%D8%A7%D8%B9%D8%AA-%D9%88%DB%8C%DA%98%D9%87-%D8%B4%D8%A8-%DB%8C%D9%84%D8%AF%D8%A7-3223214"
+   ],
+   "image": null
+  },
+  {
+   "id": "decker",
+   "name_fa": "پردیس تئاتر و موسیقی دکر",
+   "name_en": null,
+   "kind": "hall",
+   "area_fa": "منطقهٔ ۳ تهران",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://davvvat.ir/events/tehran/performance"
+   ],
+   "image": null
+  },
+  {
+   "id": "alborz-hall",
+   "name_fa": "سالن البرز",
+   "name_en": null,
+   "kind": "hall",
+   "area_fa": "تهران",
+   "area_en": null,
+   "address": null,
+   "sources": [
+    "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/"
+   ],
    "image": null
   },
   {
@@ -19209,20 +20278,6 @@
    "image": null
   },
   {
-   "id": "tw-سالن-ابراهیم-مرادی",
-   "name_fa": "سالن ابراهیم مرادی",
-   "name_en": null,
-   "kind": "hall",
-   "area_fa": "انزلی",
-   "area_en": null,
-   "address": "انزلی، میدان مالا، خیابان معلم، اداره فرهنگ و ارشاد اسلامی، سالن زنده یاد ابراهیم مرادی",
-   "geo": null,
-   "sources": [
-    "https://www.tiwall.com/"
-   ],
-   "image": null
-  },
-  {
    "id": "tw-عمارت-هما",
    "name_fa": "عمارت هما",
    "name_en": null,
@@ -19258,20 +20313,6 @@
    "area_fa": "طالقانی",
    "area_en": null,
    "address": "خیابان طالقانی، بین خیابان نادری و وصال شیرازی، پلاک ۴۱۷",
-   "geo": null,
-   "sources": [
-    "https://www.tiwall.com/"
-   ],
-   "image": null
-  },
-  {
-   "id": "tw-تماشاخانه-آن",
-   "name_fa": "تماشاخانه آن",
-   "name_en": null,
-   "kind": "hall",
-   "area_fa": "نجف آباد",
-   "area_en": null,
-   "address": "نجف آباد، امام خمینی غربی، بین باستانی و ریاضی، نرسیده به کلینیک خانواده جنب کلینیک مهسا، مجموعه تئاتر آن",
    "geo": null,
    "sources": [
     "https://www.tiwall.com/"
@@ -19321,20 +20362,6 @@
    "image": null
   },
   {
-   "id": "tw-سالن-اجتماعات-باشگاه-کارمندی-نفت",
-   "name_fa": "سالن اجتماعات باشگاه کارمندی نفت",
-   "name_en": null,
-   "kind": "hall",
-   "area_fa": "گچساران",
-   "area_en": null,
-   "address": "گچساران، رو به روی جاده سلامت، سالن باشگاه فرهنگی نفت گچساران",
-   "geo": null,
-   "sources": [
-    "https://www.tiwall.com/"
-   ],
-   "image": null
-  },
-  {
    "id": "tw-تئاتر-هامون",
    "name_fa": "تئاتر هامون",
    "name_en": null,
@@ -19363,20 +20390,6 @@
    "image": null
   },
   {
-   "id": "tw-اداره-فرهنگ-و-ارشاد-اسلامی",
-   "name_fa": "اداره فرهنگ و ارشاد اسلامی",
-   "name_en": null,
-   "kind": "hall",
-   "area_fa": "سیرجان",
-   "area_en": null,
-   "address": "سیرجان، بلوار نماز، خیابان ارشادنو، سالن آمفى تئاتر غدیر، اداره فرهنگ و ارشاد اسلامی",
-   "geo": null,
-   "sources": [
-    "https://www.tiwall.com/"
-   ],
-   "image": null
-  },
-  {
    "id": "tw-کاخ-هنر",
    "name_fa": "کاخ هنر",
    "name_en": null,
@@ -19384,20 +20397,6 @@
    "area_fa": "تئاترشهر",
    "area_en": null,
    "address": "ضلع شرقی چهارراه ولیعصر (تئاترشهر)، خیابان رازی، نبش کوچه زندوکیل، پلاک ۵۰ (خیابان حافظ، خیابان نوفل‌لوشاتو، خیابان رازی، نبش کوچه زندوکیل، پلاک ۵۰)",
-   "geo": null,
-   "sources": [
-    "https://www.tiwall.com/"
-   ],
-   "image": null
-  },
-  {
-   "id": "tw-تالار-اندیشه-اداره-فرهنگ-و-ارشاد-اسلامی",
-   "name_fa": "تالار اندیشه اداره فرهنگ و ارشاد اسلامی",
-   "name_en": null,
-   "kind": "hall",
-   "area_fa": "گلپایگان",
-   "area_en": null,
-   "address": "گلپایگان، بلوار سلمان فارسی، کوچه ۸، پارک هفده تن",
    "geo": null,
    "sources": [
     "https://www.tiwall.com/"
@@ -19461,20 +20460,6 @@
    "image": null
   },
   {
-   "id": "tw-اداره-فرهنگ-و-ارشاد-دلیجان--سالن-بلک-باکس",
-   "name_fa": "اداره فرهنگ و ارشاد دلیجان- سالن بلک باکس",
-   "name_en": null,
-   "kind": "hall",
-   "area_fa": "دلیجان",
-   "area_en": null,
-   "address": "دلیجان، بلوار امام خمینی، بلوار مطهری، اداره فرهنگ و ارشاد اسلامی دلیجان",
-   "geo": null,
-   "sources": [
-    "https://www.tiwall.com/"
-   ],
-   "image": null
-  },
-  {
    "id": "tw-خانه-تئاتر-و-موسیقی-مستقل-تهران",
    "name_fa": "خانه تئاتر و موسیقی مستقل تهران",
    "name_en": null,
@@ -19531,20 +20516,6 @@
    "image": null
   },
   {
-   "id": "tw-مجتمع-فرهنگی-هنری-قلم-نسیم-شهر",
-   "name_fa": "مجتمع فرهنگی هنری قلم نسیم شهر",
-   "name_en": null,
-   "kind": "hall",
-   "area_fa": "شهرک بهارستان",
-   "area_en": null,
-   "address": "نسیم شهر (شهرک بهارستان)، میدان هفت تیر،‌ ابتدای بلوار امام خمینی، روبروی بوستان استاد شهریار",
-   "geo": null,
-   "sources": [
-    "https://www.tiwall.com/"
-   ],
-   "image": null
-  },
-  {
    "id": "tw-خانه-نمایش-دا",
    "name_fa": "خانه نمایش دا",
    "name_en": null,
@@ -19566,34 +20537,6 @@
    "area_fa": "طالقانی",
    "area_en": null,
    "address": "خیابان طالقانی، خیابان شهید موسوی شمالی، جنب خانه هنرمندان، تماشاخانه ایران‌شهر",
-   "geo": null,
-   "sources": [
-    "https://www.tiwall.com/"
-   ],
-   "image": null
-  },
-  {
-   "id": "tw-مجتمع-فرهنگی-هنری-اسرار",
-   "name_fa": "مجتمع فرهنگی هنری اسرار",
-   "name_en": null,
-   "kind": "hall",
-   "area_fa": "سبزوار",
-   "area_en": null,
-   "address": "سبزوار، میدان لاله، مجتمع فرهنگی هنری اسرار",
-   "geo": null,
-   "sources": [
-    "https://www.tiwall.com/"
-   ],
-   "image": null
-  },
-  {
-   "id": "tw-تماشاخانه-روزنه-آبی",
-   "name_fa": "تماشاخانه روزنه آبی",
-   "name_en": null,
-   "kind": "hall",
-   "area_fa": "صومعه‌سرا",
-   "area_en": null,
-   "address": "صومعه‌سرا، عربان صیقلان، بعد از کوچه ساجدی، آموزشگاه هنرهای نمایشی روزنه آبی",
    "geo": null,
    "sources": [
     "https://www.tiwall.com/"
@@ -19643,20 +20586,6 @@
    "image": null
   },
   {
-   "id": "tw-اداره-فرهنگ-گچساران",
-   "name_fa": "اداره فرهنگ گچساران",
-   "name_en": null,
-   "kind": "hall",
-   "area_fa": "گچساران",
-   "area_en": null,
-   "address": "گچساران، مجتمع اداره فرهنگ و ارشاد اسلامی پلاتو شهید مندنی‌زاده",
-   "geo": null,
-   "sources": [
-    "https://www.tiwall.com/"
-   ],
-   "image": null
-  },
-  {
    "id": "tw-خانه-تئاتر",
    "name_fa": "خانه تئاتر",
    "name_en": null,
@@ -19678,34 +20607,6 @@
    "area_fa": "ولیعصر",
    "area_en": null,
    "address": "میدان ولیعصر، بلوار کشاورز، خیابان کبکانیان، نبش مرتضی زاده، پلاک۱۲، طبقه دوم، تماشاخانه همای سعادت",
-   "geo": null,
-   "sources": [
-    "https://www.tiwall.com/"
-   ],
-   "image": null
-  },
-  {
-   "id": "tw-فرهنگسرای-مهر",
-   "name_fa": "فرهنگسرای مهر",
-   "name_en": null,
-   "kind": "hall",
-   "area_fa": "شاهرود",
-   "area_en": null,
-   "address": "شاهرود، خیابان کمربندی، جنب فرمانداری، فرهنگسرای مهر، تماشاخانه هفت رنگ",
-   "geo": null,
-   "sources": [
-    "https://www.tiwall.com/"
-   ],
-   "image": null
-  },
-  {
-   "id": "tw-سالن-شماره-۱-انجمن-نمایش",
-   "name_fa": "سالن شماره ۱ انجمن نمایش",
-   "name_en": null,
-   "kind": "hall",
-   "area_fa": "خاک فرج",
-   "area_en": null,
-   "address": "انتهای بلوار امام موسی صدر (خاک فرج) میدان نواب صفوی، تالار فرهنگ و هنر استان قم",
    "geo": null,
    "sources": [
     "https://www.tiwall.com/"
@@ -19888,20 +20789,6 @@
    "image": null
   },
   {
-   "id": "tw-آرش-مال",
-   "name_fa": "آرش مال",
-   "name_en": null,
-   "kind": "hall",
-   "area_fa": "جاده رشت",
-   "area_en": null,
-   "address": "جاده رشت، انزلی، جاده زیبا کنار، منطقه آزاد انزلی، فاز تجارت و گردشگری",
-   "geo": null,
-   "sources": [
-    "https://www.tiwall.com/"
-   ],
-   "image": null
-  },
-  {
    "id": "spinas",
    "name_fa": "هتل اسپیناس پالاس",
    "name_en": "Espinas Palace Hotel",
@@ -19978,11 +20865,15 @@
    "kind": "museum",
    "area_fa": "تهران",
    "area_en": "Tehran",
-   "address": null,
+   "address": "تهران، میدان تجریش، خیابان شهید دربندی (مقصودبیک)، خیابان موزه",
    "geo": null,
    "sources": [
+    "https://fa.tripyar.com/iran/%D8%AA%D9%87%D8%B1%D8%A7%D9%86/%D8%AA%D9%87%D8%B1%D8%A7%D9%86/%DA%AF%D8%B1%D8%AF%D8%B4%DA%AF%D8%B1%DB%8C/%D8%A8%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%DB%8C-%D9%88-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C/%D9%85%D9%88%D8%B2%D9%87-%D9%87%D8%A7/%D9%85%D9%88%D8%B2%D9%87-%D9%85%D9%88%D8%B3%DB%8C%D9%82%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86.html",
     "https://shahraranews.ir/fa/news/456166/%DA%A9%D9%86%D8%B3%D8%B1%D8%AA-%D9%87%D8%A7%DB%8C-%D9%87%D9%81%D8%AA%D9%87-%D8%AF%D9%88%D9%85-%D8%A2%D8%A8%D8%A7%D9%86-1405-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA"
    ],
+   "visit_note_fa": "ساعت و وضعیت بازدید روز را از موزه بپرسید.",
+   "visit_note_en": "Check directly with the museum for current opening hours and access.",
+   "visit_checked": "2026-12-13",
    "image": null
   },
   {
@@ -20085,6 +20976,89 @@
   }
  ],
  "news": [
+  {
+   "id": "azar-recap-1405",
+   "date": "2026-12-13",
+   "kind": "recap",
+   "title_fa": "آنچه گذشت: نمایشگاه‌های دستان در آذر",
+   "title_en": "Recently closed: Dastan’s Azar exhibitions",
+   "lead_fa": "مروری بر نمایش‌های گالری دستان که ۲۰ آذر به پایان رسیدند.",
+   "lead_en": "A look back at exhibitions at Dastan that closed on 11 December.",
+   "body_fa": [
+    "در فضای ۲+ فرشته، دو ارائه با عنوان «احضار قندریز» برگزار شد. یکی انفرادی بود و دیگری آثاری از منصور قندریز، سهراب سپهری و ابوالقاسم سعیدی را کنار هم قرار داد.",
+    "زیرزمین دستان میزبان نمایشگاه انفرادی کیا‌رش علیمی با عنوان «نور و نبود آن» بود."
+   ],
+   "body_en": [
+    "+2 Fereshteh presented two exhibitions titled Summoning Ghandriz. One was a solo show and the other brought together works by Mansour Ghandriz, Sohrab Sepehri and Abolghassem Saidi.",
+    "Dastan’s Basement presented Light and the Lack Thereof, a solo exhibition by Kiarash Alimi."
+   ],
+   "sources": [
+    {
+     "label": "آرشیو رسمی گالری دستان",
+     "url": "https://dastan.gallery/exhibitions"
+    }
+   ],
+   "image": null,
+   "galleries": [
+    "gi-1023",
+    "gi-28"
+   ]
+  },
+  {
+   "id": "tmoca-search-iran-extension-1405",
+   "date": "2026-12-13",
+   "kind": "visual_art",
+   "title_fa": "«جست‌وجوی ایران» تا ۳۰ آذر تمدید شد",
+   "title_en": "In Search of Iran extended to 21 December",
+   "lead_fa": "تمدید نمایشگاهی از گنجینهٔ موزه هنرهای معاصر تهران.",
+   "lead_en": "An exhibition from the Tehran Museum of Contemporary Art collection has been extended.",
+   "body_fa": [
+    "نمایشگاه آثاری از گنجینهٔ موزه را با تمرکز بر بازنمایی ایران گردآوری کرده است."
+   ],
+   "body_en": [
+    "The exhibition brings together works from the museum’s collection that depict or reflect on Iran."
+   ],
+   "sources": [
+    {
+     "label": "میراث‌باشی، گزارش تمدید",
+     "url": "https://t.me/mirasbashi/21887"
+    }
+   ],
+   "image": {
+    "src": "media/tmoca.jpg",
+    "credit": "Farid.R, CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tehran_Museum_of_Contemporary_Art-1.jpg",
+    "kind": "venue",
+    "label_fa": null,
+    "label_en": null
+   },
+   "galleries": [
+    "tmoca"
+   ]
+  },
+  {
+   "id": "fajr-visual-deadline-1405",
+   "date": "2026-12-07",
+   "kind": "visual_art",
+   "title_fa": "مهلت ارسال آثار طوبای زرین تا ۱ دی تمدید شد",
+   "title_en": "Golden Touba entries extended to 22 December",
+   "lead_fa": "دبیرخانهٔ نوزدهمین جشنوارهٔ هنرهای تجسمی فجر تاریخ پایان فراخوان را تغییر داد.",
+   "lead_en": "The 19th Fajr Visual Arts Festival revised its submission deadline.",
+   "body_fa": [
+    "متن فراخوان و شرایط ثبت‌نام در صفحهٔ جشنواره در دسترس است."
+   ],
+   "body_en": [
+    "The festival publishes the submission rules and registration details on its website."
+   ],
+   "sources": [
+    {
+     "label": "گزارش تمدید",
+     "url": "https://defapress.ir/fa/news/883879/تمدید-فراخوان-نوزدهمین-طوبای-زرین-تا-یک-دی"
+    }
+   ],
+   "image": null,
+   "galleries": []
+  },
   {
    "id": "design-week-1405",
    "date": "2026-11-30",
@@ -20642,13 +21616,17 @@
    "title_en": "Animayo 2027 International Poster Contest (Gran Canaria)",
    "organizer_fa": "جشنواره‌ی Animayo، اسپانیا",
    "organizer_en": "Animayo festival, Spain",
-   "deadline": "2026-12-31T20:29:00+00:00",
+   "deadline": "2026-12-31T23:59:00+00:00",
    "summary_fa": "طراحی پوستر رسمی جشنواره‌ی انیمیشن، جلوه‌های ویژه و بازی (۵ تا ۸ مه ۲۰۲۷). جایزه طبق یک فهرست ۵۰۰ یورو است.",
    "summary_en": "Design the official poster of the animation, VFX and games festival (5 to 8 May 2027). A listing gives the prize as €500.",
    "eligibility_fa": "رایگان و بین‌المللی. مهلت و جایزه را فقط از فهرست‌های تجمیعی گرفته‌ایم؛ در دوره‌های قبل حداقل سن ۱۶ سال بوده. قوانین رسمی را ببینید.",
    "eligibility_en": "Free and international. Deadline and prize come only from listing sites; earlier editions required age 16 or older. Check the official rules.",
    "website": "https://www.animayo.com",
    "sources": [
+    {
+     "label": "آیین‌نامه رسمی مسابقه",
+     "url": "https://www.animayo.com/?accion=concurso_carteles&lang=es"
+    },
     {
      "label": "Artinfoland",
      "url": "https://artinfoland.com/opportunities/animayo-gran-canaria-2027/"
@@ -20674,13 +21652,17 @@
    "title_en": "Marca Corona Award 2027 for artists and designers under 35",
    "organizer_fa": "Marca Corona (سرامیک)، ایتالیا",
    "organizer_en": "Marca Corona (ceramics), Italy",
-   "deadline": "2027-01-11T20:29:00+00:00",
+   "deadline": "2027-01-11T22:59:00+00:00",
    "summary_fa": "پنجمین دوره با موضوع «نشانه‌های مشترک»: پیوند و همکاری انسان‌ها، بیان‌شده با هنر سرامیک. داوران پنج فینالیست انتخاب می‌کنند. برنده جایزه‌ی نقدی (۱٬۵۰۰ یورو طبق متن جایزه) و دوره‌ی اقامت هنری در کارخانه می‌گیرد و اثرش ساخته و وارد مجموعه‌ی شرکت می‌شود. برنده ۵ فوریه‌ی ۲۰۲۷ در بولونیا اعلام می‌شود.",
    "summary_en": "Fifth edition on \"Shared Signs\": human connection and collaboration, expressed through ceramics. A jury picks five finalists. The winner gets a cash prize (€1,500 per the award text) and a residency at the factory, and the work is made and joins the company collection. Winner announced 5 February 2027 in Bologna.",
    "eligibility_fa": "رایگان، برای هنرمندان و طراحان نوظهور ۱۸ تا ۳۵ ساله. شرط ملیت در منبع نیامده؛ پیش از ثبت‌نام قوانین رسمی را درباره‌ی شرکت از ایران و دریافت جایزه بخوانید.",
    "eligibility_en": "Free, for emerging artists and designers aged 18 to 35. The source lists no nationality limit; read the official rules on entering from Iran and on receiving a prize before you register.",
    "website": "https://www.galleriamarcacorona.com/en/marca-corona-2026-2027-award/",
    "sources": [
+    {
+     "label": "گاه‌شمار رسمی جایزه",
+     "url": "https://www.galleriamarcacorona.com/premio-marca-corona-2026-2027/"
+    },
     {
      "label": "Designboom",
      "url": "https://www.designboom.com/competition/marca-corona-award-2027-contest-for-artists-and-designers-under-35/"
@@ -20739,13 +21721,17 @@
    "title_en": "19th Fajr Visual Arts Festival: open call",
    "organizer_fa": "جشنواره‌ی هنرهای تجسمی فجر",
    "organizer_en": "Fajr Visual Arts Festival",
-   "deadline": "2026-12-12T13:30:00+00:00",
-   "summary_fa": "بخش رقابتی «طوبای زرین» با دو موضوع «رنگ» و «ایران امروز». در رشته‌ی طراحی گرافیک (پوستر و نشانه) هر هنرمند تا پنج اثر می‌تواند بفرستد. خود جشنواره در بهمن ۱۴۰۵ برگزار می‌شود.",
-   "summary_en": "The Touba-ye Zarrin competition, on the themes Colour and Iran Today. In graphic design (posters and marks) each artist can send up to five works. The festival itself is planned for Bahman 1405 (Jan to Feb 2027).",
+   "deadline": "2026-12-22T10:30:00+00:00",
+   "summary_fa": "بخش رقابتی «طوبای زرین» با دو موضوع «رنگ» و «ایران امروز». در رشته‌ی طراحی گرافیک (پوستر و نشانه) هر هنرمند تا پنج اثر می‌تواند بفرستد. خود جشنواره در بهمن ۱۴۰۵ برگزار می‌شود. آخرین مهلت اعلام‌شده ۱ دی، ساعت ۱۴ به وقت تهران است.",
+   "summary_en": "The Touba-ye Zarrin competition, on the themes Colour and Iran Today. In graphic design (posters and marks) each artist can send up to five works. The festival itself is planned for Bahman 1405 (Jan to Feb 2027). The latest deadline is 22 December at 14:00 Tehran time.",
    "eligibility_fa": "هنرمندان ایرانی؛ شرایط کامل در متن فراخوان.",
    "eligibility_en": "Iranian artists; full terms in the official call.",
    "website": "https://fajrtajasomi.ir",
    "sources": [
+    {
+     "label": "تمدید مهلت تا یکم دی",
+     "url": "https://defapress.ir/fa/news/883879/تمدید-فراخوان-نوزدهمین-طوبای-زرین-تا-یک-دی"
+    },
     {
      "label": "خبرگزاری مهر",
      "url": "https://www.mehrnews.com/news/6977771/"
@@ -20756,6 +21742,34 @@
    "added": "2026-10-24",
    "image": null,
    "design_part": true
+  },
+  {
+   "id": "gusan-children-1405",
+   "domain": "visual_art",
+   "disciplines": [
+    "painting"
+   ],
+   "title_fa": "اگر می‌توانستم دنیای خود را بسازم…",
+   "title_en": "If I could build my own world…",
+   "organizer_fa": "خانه هنر گوسان",
+   "organizer_en": "Gusan Art House",
+   "deadline": "2027-01-05T20:29:00+00:00",
+   "summary_fa": "فراخوان نقاشی برای یک نمایشگاه گروهی کودک و نوجوان.",
+   "summary_en": "Open call for a group painting exhibition by children and teenagers.",
+   "eligibility_fa": "۷ تا ۱۴ سال. شرایط و فرم ارسال اثر در صفحهٔ فراخوان آمده است.",
+   "eligibility_en": "Ages 7–14. See the organiser’s page for rules and the submission form.",
+   "website": "https://gusanarthouse.com/festivals/if-i-could",
+   "sources": [
+    {
+     "label": "خانه هنر گوسان",
+     "url": "https://gusanarthouse.com/festivals/if-i-could"
+    }
+   ],
+   "scope": "iran",
+   "fee": "unknown",
+   "added": "2026-12-13",
+   "image": null,
+   "design_part": false
   },
   {
    "id": "fajr-theater-45",
@@ -20813,7 +21827,7 @@
    "start": "2027-01-20T20:30:00+00:00",
    "end": "2027-01-31T20:29:00+00:00",
    "status": "confirmed",
-   "source": "https://purson.ir/fa/content/1437706/"
+   "source": "https://fa.ifilmtv.ir/Iran/Content/103287/"
   },
   {
    "id": "fajr-visual",
@@ -20830,10 +21844,12 @@
    "domain": "music",
    "name_fa": "جشنواره‌ی بین‌المللی موسیقی فجر",
    "name_en": "Fajr International Music Festival",
-   "edition_fa": "",
+   "edition_fa": "دورهٔ ۴۲",
    "month": 11,
-   "status": "usual",
-   "source": null
+   "status": "confirmed",
+   "source": "https://rozanehonar.ir/?p=23898",
+   "start": "2027-02-01",
+   "end": "2027-02-07"
   },
   {
    "id": "design-week",
@@ -20936,7 +21952,7 @@
  "watchlist": [
   {
    "name_fa": "هفته‌ی دیزاین تهران ۱۴۰۵",
-   "name_en": "Tehran Design Week 2026",
+   "name_en": "Tehran Design Week 2027",
    "domain": "design",
    "status": "confirmed",
    "claim": "Official site checked 2026-11-30: exhibition 6-9 Bahman 1405 at Iran Mall, city programme 6-12 Bahman.",
@@ -20947,11 +21963,36 @@
   }
  ],
  "sources": [
+  "https://davvvat.ir/event/192d4745c4/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%B9%DA%A9%D8%B3-%D9%85%D8%A7-%D9%87%DB%8C%DA%86%D9%87-%D9%BE%DB%8C%D9%85%D8%A7%D9%86-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF%D8%B2%D8%A7%D8%AF%D9%87",
+  "https://davvvat.ir/event/3e700727a4/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%B5%D9%86%D8%AF%D9%84%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C",
+  "https://davvvat.ir/event/416127118c/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%86%D9%82%D8%A7%D8%B4%DB%8C-%D9%85%DB%8C%D8%B1%D8%B2%D8%A7-%D9%84%DB%8C%D8%B2%D8%A7-%D8%A7%D8%AB%D8%B1-%D8%A7%DB%8C%D9%84%DA%AF%D8%A7%D8%B1-%D8%B1%D8%AD%DB%8C%D9%85%DB%8C",
+  "https://davvvat.ir/event/4557ab19c1/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%DA%AF%D8%B1%D9%88%D9%87%DB%8C-%D8%A8%D8%A7%D9%82%DB%8C%D9%85%D8%A7%D9%86%D8%AF%D9%87-%DB%8C%DA%A9-%D8%B1%D9%88%D8%B2",
+  "https://davvvat.ir/event/49031e2a8b/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%85%D8%AC%D8%B3%D9%85%D9%87-%D9%87%D8%B2%D8%A7%D8%B1-%D8%A7%D9%81%D8%B3%D8%A7%D9%86",
+  "https://davvvat.ir/event/5eb8849b92/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%AA%D9%85%D8%A7%D8%B4%D8%A7%D8%9B-%DB%B1%DB%B5-%D8%AF%D9%82%DB%8C%D9%82%D9%87-%D9%88-%DB%B5%DB%B4-%D8%AB%D8%A7%D9%86%DB%8C%D9%87",
+  "https://davvvat.ir/event/5f0d3f7868/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%B7%D8%B1%D8%AD%D9%87%D8%A7%DB%8C-%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9%DB%8C-%D9%87%D9%86%D8%B1%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D9%87%D9%86%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%86%D9%88%D8%B1",
+  "https://davvvat.ir/event/6fa8e7f52c/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%AA%D9%88%D9%86%D8%A7%D9%84%DB%8C%D8%AA%D9%87-%D9%85%D8%B4%D8%AA",
+  "https://davvvat.ir/event/8330daa1e8/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%AA%D9%86%DA%A9%D8%A7%D8%B4-%D8%A7%D8%AB%D8%B1-%D8%A2%D9%86%D8%A7-%D8%B1%D9%86%D8%AC%D8%A8%D8%B1",
+  "https://davvvat.ir/event/834367dd58/%DA%A9%D8%A7%D8%B1%DA%AF%D8%A7%D9%87-%D8%B3%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D8%A8%D8%AF%D9%86-%D9%85%D9%88%D8%B3%DB%8C%D9%82%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7-%D9%85%D8%A7%D8%B2%DB%8C%D8%A7%D8%B1-%DB%8C%D9%88%D9%86%D8%B3%DB%8C",
+  "https://davvvat.ir/event/92f6f25e2b/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%AE%D8%B7-%D8%A8%D9%88%D8%AF",
+  "https://davvvat.ir/event/93a5625753/%D8%B1%D9%88%DB%8C%D8%AF%D8%A7%D8%AF-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%DA%86%D9%87-%D9%87%D9%86%D8%B1%DB%8C-%D8%A2%D8%B0%D8%B1-%D8%AF%D8%B1-%D8%B9%D9%85%D8%A7%D8%B1%D8%AA-%D8%B1%D9%88%D8%A8%D8%B1%D9%88",
+  "https://davvvat.ir/event/ac66be7f94/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%A7%D9%85%D8%AA%D8%AF%D8%A7%D8%AF-%D8%B4%DA%A9%D9%84%DA%AF%DB%8C%D8%B1%DB%8C-%D9%87%D8%AF%DB%8C%D9%87-%D8%B5%D8%A7%D8%AF%D9%82%DB%8C",
+  "https://davvvat.ir/event/afadcd1bc9/%D9%88%D8%B1%DA%A9%D8%B4%D8%A7%D9%BE-%D8%B4%D9%85%D8%B9%D8%B3%D8%A7%D8%B2%DB%8C-%DB%8C%D9%84%D8%AF%D8%A7%DB%8C%DB%8C",
+  "https://davvvat.ir/event/d329ae269a/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%82%D8%B7%D8%B9%D9%87%D9%87%D8%A7%DB%8C-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%B1",
+  "https://davvvat.ir/event/d3ffea7952/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%86%D9%82%D8%A7%D8%B4%DB%8C-%D8%A2%D8%A8-%D9%85%D8%A7-%D8%B1%D8%A7-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A8%D8%B1%D8%AF",
+  "https://davvvat.ir/events/tehran/gallery",
+  "https://davvvat.ir/events/tehran/performance",
+  "https://gusanarthouse.com/exhibitions/parizadegan/",
   "https://jamejamonline.ir/fa/news/1572051/%DA%A9%D9%86%D8%B3%D8%B1%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A2%D8%A8%D8%A7%D9%86-1405-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%A7%D8%AC%D8%B1%D8%A7%D9%87%D8%A7-%D8%AE%D9%88%D8%A7%D9%86%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D9%88-%D9%82%DB%8C%D9%85%D8%AA-%D8%A8%D9%84%DB%8C%D8%AA",
+  "https://qazieh.com/review/tehran-theatre-azar-1405/",
   "https://shahraranews.ir/fa/news/456166/%DA%A9%D9%86%D8%B3%D8%B1%D8%AA-%D9%87%D8%A7%DB%8C-%D9%87%D9%81%D8%AA%D9%87-%D8%AF%D9%88%D9%85-%D8%A2%D8%A8%D8%A7%D9%86-1405-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA",
+  "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/",
+  "https://t.me/mirasbashi/21887",
+  "https://tehrandesignw.com/",
   "https://tehrandesignw.com/en/",
+  "https://telemetr.io/ru/channels/1950768462-tehrart/posts?cursor=ICg%3D",
   "https://www.asriran.com/fa/news/1200708/%DA%AF%D8%A7%D9%84%D8%B1%DB%8C-%D9%87%D8%A7%DB%8C-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A2%D8%AE%D8%B1-%D9%87%D9%81%D8%AA%D9%87",
   "https://www.chtn.ir/news/1405072802891/",
+  "https://www.evand.com/events/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%86%D9%82%D8%A7%D8%B4%DB%8C-%D8%B1%D9%88%DB%8C-%D8%B3%D9%81%D8%A7%D9%84-%D8%AF%D8%B1-4-%D8%B3%D8%A7%D8%B9%D8%AA-%D9%88%DB%8C%DA%98%D9%87-%D8%B4%D8%A8-%DB%8C%D9%84%D8%AF%D8%A7-3223214",
   "https://www.galleryinfo.ir/Event/fa/21442",
   "https://www.galleryinfo.ir/Event/fa/21544",
   "https://www.galleryinfo.ir/Event/fa/21584",
@@ -21000,6 +22041,7 @@
   "https://www.iranconcert.com/concert/18037/",
   "https://www.iranconcert.com/concert/18051/",
   "https://www.iranconcert.com/concert/18068/",
+  "https://www.iranconcert.com/concert/18070/",
   "https://www.iranconcert.com/concert/18074/",
   "https://www.iranconcert.com/concert/18077/",
   "https://www.iranconcert.com/concert/18081/",
@@ -21013,7 +22055,6 @@
   "https://www.tiwall.com/p/amozeshehnaghali7",
   "https://www.tiwall.com/p/andooh",
   "https://www.tiwall.com/p/andoost",
-  "https://www.tiwall.com/p/anomie",
   "https://www.tiwall.com/p/ararat",
   "https://www.tiwall.com/p/aryannaeini4",
   "https://www.tiwall.com/p/asb14",
@@ -21041,9 +22082,6 @@
   "https://www.tiwall.com/p/bigbang2",
   "https://www.tiwall.com/p/bina",
   "https://www.tiwall.com/p/biyabarayeham",
-  "https://www.tiwall.com/p/chaykhaneh",
-  "https://www.tiwall.com/p/chelchele",
-  "https://www.tiwall.com/p/chocolate2",
   "https://www.tiwall.com/p/cholagheainishman11",
   "https://www.tiwall.com/p/clouds2",
   "https://www.tiwall.com/p/couple.therapy2",
@@ -21073,7 +22111,6 @@
   "https://www.tiwall.com/p/filmnamenevisi23",
   "https://www.tiwall.com/p/filmsazi11",
   "https://www.tiwall.com/p/finalcut4",
-  "https://www.tiwall.com/p/foroud2",
   "https://www.tiwall.com/p/gaf2",
   "https://www.tiwall.com/p/ghalbenarengi14",
   "https://www.tiwall.com/p/godo4",
@@ -21093,23 +22130,18 @@
   "https://www.tiwall.com/p/jashnetavalod15",
   "https://www.tiwall.com/p/jashnetavalod16",
   "https://www.tiwall.com/p/kabous6",
-  "https://www.tiwall.com/p/kanesk",
   "https://www.tiwall.com/p/kargah.filmnameh4",
   "https://www.tiwall.com/p/kargardani28",
   "https://www.tiwall.com/p/khabari.nist5",
   "https://www.tiwall.com/p/khosro.parviz",
   "https://www.tiwall.com/p/kianbabazadeh",
   "https://www.tiwall.com/p/kooch",
-  "https://www.tiwall.com/p/korokodil9",
   "https://www.tiwall.com/p/labkhand3",
-  "https://www.tiwall.com/p/lianshampo4",
   "https://www.tiwall.com/p/los.aldole",
-  "https://www.tiwall.com/p/m.aliz114",
   "https://www.tiwall.com/p/m.sl214",
   "https://www.tiwall.com/p/ma.gharb3",
   "https://www.tiwall.com/p/madhouse",
   "https://www.tiwall.com/p/mahi8",
-  "https://www.tiwall.com/p/mahot",
   "https://www.tiwall.com/p/makeup9",
   "https://www.tiwall.com/p/makrolarz2",
   "https://www.tiwall.com/p/man19",
@@ -21117,11 +22149,9 @@
   "https://www.tiwall.com/p/meh2",
   "https://www.tiwall.com/p/mehman6",
   "https://www.tiwall.com/p/mohitenist",
-  "https://www.tiwall.com/p/molaghat7",
   "https://www.tiwall.com/p/molavi.school6",
   "https://www.tiwall.com/p/monick.tragedy2",
   "https://www.tiwall.com/p/moonwalk",
-  "https://www.tiwall.com/p/mother26",
   "https://www.tiwall.com/p/mr2",
   "https://www.tiwall.com/p/musicacademy",
   "https://www.tiwall.com/p/n.c18",
@@ -21176,7 +22206,6 @@
   "https://www.tiwall.com/p/taherkian2",
   "https://www.tiwall.com/p/takgouyi7",
   "https://www.tiwall.com/p/tanelash",
-  "https://www.tiwall.com/p/tariki9",
   "https://www.tiwall.com/p/thebes",
   "https://www.tiwall.com/p/too",
   "https://www.tiwall.com/p/toodartoo2",

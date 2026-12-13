@@ -1,0 +1,662 @@
+{
+ "_comment": "Public event listings checked on 2026-12-13 Tehran time. Hours are left empty when only some sessions are published.",
+ "source_url": "https://davvvat.ir/events/tehran/gallery",
+ "source_published": null,
+ "context_year": 1405,
+ "events": [
+  {
+   "title_fa": "جست‌وجوی ایران در گنجینهٔ موزه هنرهای معاصر تهران",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "venue_name_fa": "موزه‌ی هنرهای معاصر تهران",
+   "venue_name_en": "Tehran Museum of Contemporary Art",
+   "venue_address": "تهران، خیابان کارگر شمالی، ضلع غربی پارک لاله",
+   "date_start_iso": "2026-10-31",
+   "date_end_iso": "2026-12-21",
+   "source_url": "https://t.me/mirasbashi/21887",
+   "source_tier": 2,
+   "also_sources": [
+    "https://s4.soumashop.ir/news/6996651/%D8%AC%D8%B3%D8%AA%D8%AC%D9%88%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%B4%D8%AF-%D8%A8%D8%A7%D8%B2%D8%AE%D9%88%D8%A7%D9%86%DB%8C-%D8%B1%DB%8C%D8%B4%D9%87-%D9%87%D8%A7%DB%8C-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D9%87%D9%88%DB%8C%D8%AA-%D9%88-%DA%AF%D8%B3%D8%B3%D8%AA"
+   ],
+   "title_en": "In Search of Iran: from the TMoCA collection"
+  },
+  {
+   "title_fa": "پری‌زادگان",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [
+    "painting"
+   ],
+   "venue_name_fa": "خانه هنر گوسان",
+   "venue_name_en": "Gusan Art House",
+   "venue_address": "تهران، خیابان ستارخان، بعد از خیابان نیایش، بن‌بست ستارخان، پلاک ۱۰",
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-18",
+   "source_url": "https://gusanarthouse.com/exhibitions/parizadegan/",
+   "source_tier": 1,
+   "participants": [
+    "شهلا کوهستانی"
+   ],
+   "closed_days": [
+    "یکشنبه"
+   ],
+   "about_fa": "پنجشنبه و جمعه ۱۶ تا ۱۹، سایر روزهای بازدید ۱۰ تا ۱۸.",
+   "about_en": "Open Thursday and Friday 16:00–19:00, other visiting days 10:00–18:00."
+  },
+  {
+   "title_fa": "طرح‌های گرافیکی هنرجویان هنرستان نور",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "venue_name_fa": "موزه هنر ایران",
+   "venue_name_en": null,
+   "venue_address": null,
+   "date_start_iso": "2026-11-30",
+   "date_end_iso": "2026-12-14",
+   "source_url": "https://davvvat.ir/event/5f0d3f7868/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%B7%D8%B1%D8%AD%D9%87%D8%A7%DB%8C-%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9%DB%8C-%D9%87%D9%86%D8%B1%D8%AC%D9%88%DB%8C%D8%A7%D9%86-%D9%87%D9%86%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%86%D9%88%D8%B1",
+   "about_fa": "برای بازدید، کارت شناسایی معتبر لازم است.",
+   "about_en": "Visitors must bring valid identification."
+  },
+  {
+   "title_fa": "هزار افسان",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [
+    "sculpture"
+   ],
+   "venue_name_fa": "گالری ویستا",
+   "venue_name_en": null,
+   "venue_address": "تهران، خیابان مطهری، خیابان میرعماد، کوچه دوازدهم، پلاک ۱۱",
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-14",
+   "source_url": "https://davvvat.ir/event/49031e2a8b/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%85%D8%AC%D8%B3%D9%85%D9%87-%D9%87%D8%B2%D8%A7%D8%B1-%D8%A7%D9%81%D8%B3%D8%A7%D9%86",
+   "participants": [
+    "سمیرا رحبانی"
+   ]
+  },
+  {
+   "title_fa": "منظره",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "venue_name_fa": "گالری جاوید",
+   "venue_name_en": null,
+   "venue_address": null,
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-14",
+   "source_url": "https://davvvat.ir/events/tehran/gallery",
+   "participants": [
+    "مهری سراج"
+   ]
+  },
+  {
+   "title_fa": "واخوانی",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "venue_name_fa": "گالری جاوید",
+   "venue_name_en": null,
+   "venue_address": null,
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-14",
+   "source_url": "https://davvvat.ir/events/tehran/gallery",
+   "participants": [
+    "نرگس شیخی"
+   ]
+  },
+  {
+   "title_fa": "صندلی‌بازی",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "venue_name_fa": "گالری میرانا",
+   "venue_name_en": null,
+   "venue_address": "جردن خیابان دریابندری (ارمغان غربی)، پلاک ۱۳",
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-14",
+   "source_url": "https://davvvat.ir/event/3e700727a4/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%B5%D9%86%D8%AF%D9%84%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C"
+  },
+  {
+   "title_fa": "باقیماندهٔ یک روز",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "venue_name_fa": "گالری باشگاه",
+   "venue_name_en": null,
+   "venue_address": null,
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-14",
+   "source_url": "https://davvvat.ir/event/4557ab19c1/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%DA%AF%D8%B1%D9%88%D9%87%DB%8C-%D8%A8%D8%A7%D9%82%DB%8C%D9%85%D8%A7%D9%86%D8%AF%D9%87-%DB%8C%DA%A9-%D8%B1%D9%88%D8%B2"
+  },
+  {
+   "title_fa": "در غیاب خدایان",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [
+    "painting"
+   ],
+   "venue_name_fa": "گالری خط سفید",
+   "venue_name_en": null,
+   "venue_address": null,
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-14",
+   "source_url": "https://davvvat.ir/events/tehran/gallery",
+   "participants": [
+    "هدیه سروری"
+   ]
+  },
+  {
+   "title_fa": "آب ما را خواهد برد",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [
+    "painting"
+   ],
+   "venue_name_fa": "گالری هما",
+   "venue_name_en": "Homa Gallery",
+   "venue_address": null,
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-15",
+   "source_url": "https://davvvat.ir/event/d3ffea7952/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%86%D9%82%D8%A7%D8%B4%DB%8C-%D8%A2%D8%A8-%D9%85%D8%A7-%D8%B1%D8%A7-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A8%D8%B1%D8%AF",
+   "participants": [
+    "شقایق ترابی"
+   ]
+  },
+  {
+   "title_fa": "تن‌کاش",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "venue_name_fa": "گالری اُ",
+   "venue_name_en": null,
+   "venue_address": "خیابان سنایی، خیابان شاهین (خدری)، پلاک ۱۸، طبقه ی اول",
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-15",
+   "source_url": "https://davvvat.ir/event/8330daa1e8/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%AA%D9%86%DA%A9%D8%A7%D8%B4-%D8%A7%D8%AB%D8%B1-%D8%A2%D9%86%D8%A7-%D8%B1%D9%86%D8%AC%D8%A8%D8%B1",
+   "participants": [
+    "آنا رنجبر"
+   ]
+  },
+  {
+   "title_fa": "در امتداد شکل‌گیری",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "venue_name_fa": "گالری اُ",
+   "venue_name_en": null,
+   "venue_address": "خیابان سنایی، خیابان شاهین (خدری)، پلاک ۱۸، طبقه ی اول",
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-15",
+   "source_url": "https://davvvat.ir/event/ac66be7f94/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%A7%D9%85%D8%AA%D8%AF%D8%A7%D8%AF-%D8%B4%DA%A9%D9%84%DA%AF%DB%8C%D8%B1%DB%8C-%D9%87%D8%AF%DB%8C%D9%87-%D8%B5%D8%A7%D8%AF%D9%82%DB%8C",
+   "participants": [
+    "هدیه صادقی"
+   ]
+  },
+  {
+   "title_fa": "ما هیچه",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [
+    "photography"
+   ],
+   "venue_name_fa": "پروژه‌های ۰۰۹۸۲۱",
+   "venue_name_en": null,
+   "venue_address": "خیابان کریمخان زند، خیابان خردمند، کوچه ۱۸، پلاک ۲۵",
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-15",
+   "source_url": "https://davvvat.ir/event/192d4745c4/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%B9%DA%A9%D8%B3-%D9%85%D8%A7-%D9%87%DB%8C%DA%86%D9%87-%D9%BE%DB%8C%D9%85%D8%A7%D9%86-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF%D8%B2%D8%A7%D8%AF%D9%87",
+   "participants": [
+    "پیمان هوشمندزاده"
+   ]
+  },
+  {
+   "title_fa": "در آغاز خط بود…",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [
+    "painting"
+   ],
+   "venue_name_fa": "گالری دنا",
+   "venue_name_en": null,
+   "venue_address": "خیابان سپهبد قرنی، بعد از چهار راه طالقانی، کوچه سوسن، پلاک۴، زنگ۲",
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-15",
+   "source_url": "https://davvvat.ir/event/92f6f25e2b/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%AE%D8%B7-%D8%A8%D9%88%D8%AF",
+   "participants": [
+    "محمد فدایی"
+   ]
+  },
+  {
+   "title_fa": "جهان دیگری",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "venue_name_fa": "گالری بستان",
+   "venue_name_en": "Bostan Gallery",
+   "venue_address": null,
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-15",
+   "source_url": "https://davvvat.ir/events/tehran/gallery",
+   "participants": [
+    "کیانا خزچین"
+   ]
+  },
+  {
+   "title_fa": "تماشا؛ ۱۵ دقیقه و ۵۴ ثانیه",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "venue_name_fa": "گالری ایرانشهر",
+   "venue_name_en": "Iranshahr Gallery",
+   "venue_address": null,
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-15",
+   "source_url": "https://davvvat.ir/event/5eb8849b92/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%AA%D9%85%D8%A7%D8%B4%D8%A7%D8%9B-%DB%B1%DB%B5-%D8%AF%D9%82%DB%8C%D9%82%D9%87-%D9%88-%DB%B5%DB%B4-%D8%AB%D8%A7%D9%86%DB%8C%D9%87",
+   "participants": [
+    "رضا بهاروند"
+   ]
+  },
+  {
+   "title_fa": "میرزا لیزا",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [
+    "painting"
+   ],
+   "venue_name_fa": "گالری آتبین",
+   "venue_name_en": null,
+   "venue_address": "خیابان ولی عصر قبل از چهارراه پارک وی کوچه خاکزاد پلاک ۴۲",
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-15",
+   "source_url": "https://davvvat.ir/event/416127118c/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%86%D9%82%D8%A7%D8%B4%DB%8C-%D9%85%DB%8C%D8%B1%D8%B2%D8%A7-%D9%84%DB%8C%D8%B2%D8%A7-%D8%A7%D8%AB%D8%B1-%D8%A7%DB%8C%D9%84%DA%AF%D8%A7%D8%B1-%D8%B1%D8%AD%DB%8C%D9%85%DB%8C",
+   "participants": [
+    "ایلگار رحیمی"
+   ]
+  },
+  {
+   "title_fa": "تونالیتهٔ مشت",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [
+    "drawing"
+   ],
+   "venue_name_fa": "گالری آرتیبیشن",
+   "venue_name_en": null,
+   "venue_address": null,
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-18",
+   "source_url": "https://davvvat.ir/event/6fa8e7f52c/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D8%AA%D9%88%D9%86%D8%A7%D9%84%DB%8C%D8%AA%D9%87-%D9%85%D8%B4%D8%AA",
+   "participants": [
+    "حسین طادی"
+   ]
+  },
+  {
+   "title_fa": "قطعه‌های اضطرار",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "venue_name_fa": "گالری مژده",
+   "venue_name_en": null,
+   "venue_address": null,
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-18",
+   "source_url": "https://davvvat.ir/event/d329ae269a/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D9%86%D9%81%D8%B1%D8%A7%D8%AF%DB%8C-%D9%82%D8%B7%D8%B9%D9%87%D9%87%D8%A7%DB%8C-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%B1",
+   "participants": [
+    "روزبه دبیری"
+   ]
+  },
+  {
+   "title_fa": "دفترچهٔ پنجم",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "venue_name_fa": "گالری افرند",
+   "venue_name_en": null,
+   "venue_address": null,
+   "date_start_iso": "2026-12-04",
+   "date_end_iso": "2026-12-18",
+   "source_url": "https://davvvat.ir/events/tehran/gallery"
+  },
+  {
+   "title_fa": "جهان‌های تراژیک و بی‌زمان",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [
+    "painting"
+   ],
+   "venue_name_fa": "نگارخانه هور",
+   "venue_name_en": null,
+   "venue_address": "تهران، خیابان مطهری، خیابان میرزای شیرازی شمالی، کوچه نعیمی، پلاک ۱۲",
+   "date_start_iso": "2026-11-27",
+   "date_end_iso": "2026-12-21",
+   "source_url": "https://telemetr.io/ru/channels/1950768462-tehrart/posts?cursor=ICg%3D",
+   "participants": [
+    "مهدی حسینی"
+   ],
+   "hours": "15:00–20:00",
+   "closed_days": [
+    "شنبه"
+   ]
+  },
+  {
+   "title_fa": "تبار یک نگاه",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [
+    "drawing"
+   ],
+   "venue_name_fa": "نگارخانه و موزه ماهر",
+   "venue_name_en": null,
+   "venue_address": "تهران، ایران‌مال، طبقه G2، باغ دیدار، تیمچه",
+   "date_start_iso": null,
+   "date_end_iso": "2026-12-21",
+   "source_url": "https://telemetr.io/ru/channels/1950768462-tehrart/posts?cursor=ICg%3D",
+   "participants": [
+    "حسین محجوبی"
+   ],
+   "hours": "16:00–20:00"
+  },
+  {
+   "title_fa": "بازارچهٔ هنری آذر عمارت روبرو",
+   "type": "other",
+   "domain_hint": "design",
+   "disciplines": [],
+   "venue_name_fa": "عمارت روبرو",
+   "venue_name_en": null,
+   "venue_address": null,
+   "date_start_iso": "2026-12-15",
+   "date_end_iso": "2026-12-18",
+   "source_url": "https://davvvat.ir/event/93a5625753/%D8%B1%D9%88%DB%8C%D8%AF%D8%A7%D8%AF-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%DA%86%D9%87-%D9%87%D9%86%D8%B1%DB%8C-%D8%A2%D8%B0%D8%B1-%D8%AF%D8%B1-%D8%B9%D9%85%D8%A7%D8%B1%D8%AA-%D8%B1%D9%88%D8%A8%D8%B1%D9%88",
+   "hours": "14:00–22:00",
+   "price": "free"
+  },
+  {
+   "title_fa": "بخش نمایشگاهی هفتهٔ دیزاین تهران",
+   "type": "other",
+   "domain_hint": "design",
+   "disciplines": [],
+   "venue_name_fa": "مرکز نمایشگاه و همایش بین‌المللی ایران‌مال",
+   "venue_name_en": null,
+   "venue_address": null,
+   "date_start_iso": "2027-01-26",
+   "date_end_iso": "2027-01-29",
+   "source_url": "https://tehrandesignw.com/",
+   "source_tier": 1,
+   "title_en": "Tehran Design Week exhibition",
+   "about_fa": "برنامهٔ شهری تا ۱۲ بهمن در سطح تهران ادامه دارد.",
+   "about_en": "The city programme continues through 1 February."
+  },
+  {
+   "title_fa": "ورکشاپ شمع‌سازی یلدایی",
+   "type": "workshop",
+   "domain_hint": "experience",
+   "disciplines": [
+    "craft_workshop"
+   ],
+   "venue_name_fa": "شهرکتاب منظریه",
+   "venue_name_en": null,
+   "venue_address": null,
+   "date_start_iso": "2026-12-17",
+   "date_end_iso": "2026-12-17",
+   "source_url": "https://davvvat.ir/event/afadcd1bc9/%D9%88%D8%B1%DA%A9%D8%B4%D8%A7%D9%BE-%D8%B4%D9%85%D8%B9%D8%B3%D8%A7%D8%B2%DB%8C-%DB%8C%D9%84%D8%AF%D8%A7%DB%8C%DB%8C",
+   "organizer": "شمع نور، شهرکتاب منظریه و من‌بوک‌کافه"
+  },
+  {
+   "title_fa": "سرایش و بدن موسیقایی",
+   "type": "workshop",
+   "domain_hint": "experience",
+   "disciplines": [
+    "performing_class"
+   ],
+   "venue_name_fa": "کمپانی تئاتر دیهیم",
+   "venue_name_en": null,
+   "venue_address": null,
+   "date_start_iso": "2026-12-15",
+   "date_end_iso": "2026-12-18",
+   "source_url": "https://davvvat.ir/event/834367dd58/%DA%A9%D8%A7%D8%B1%DA%AF%D8%A7%D9%87-%D8%B3%D8%B1%D8%A7%DB%8C%D8%B4-%D9%88-%D8%A8%D8%AF%D9%86-%D9%85%D9%88%D8%B3%DB%8C%D9%82%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7-%D9%85%D8%A7%D8%B2%DB%8C%D8%A7%D8%B1-%DB%8C%D9%88%D9%86%D8%B3%DB%8C",
+   "participants": [
+    "مازیار یونسی"
+   ],
+   "about_fa": "کارگاه دو روزه است. روز و ساعت هر جلسه در صفحهٔ برنامه آمده است.",
+   "about_en": "A two-session workshop. See the event page for individual sessions."
+  },
+  {
+   "title_fa": "نقاشی روی سفال ویژهٔ شب یلدا",
+   "type": "workshop",
+   "domain_hint": "experience",
+   "disciplines": [
+    "art_workshop"
+   ],
+   "venue_name_fa": "کانون فرهنگی هنری شهید رجایی",
+   "venue_name_en": null,
+   "venue_address": "تهران، نازی‌آباد، خیابان تولایی، پلاک ۸",
+   "date_start_iso": "2026-12-15",
+   "date_end_iso": "2026-12-15",
+   "source_url": "https://www.evand.com/events/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%86%D9%82%D8%A7%D8%B4%DB%8C-%D8%B1%D9%88%DB%8C-%D8%B3%D9%81%D8%A7%D9%84-%D8%AF%D8%B1-4-%D8%B3%D8%A7%D8%B9%D8%AA-%D9%88%DB%8C%DA%98%D9%87-%D8%B4%D8%A8-%DB%8C%D9%84%D8%AF%D8%A7-3223214",
+   "source_tier": 1
+  },
+  {
+   "title_fa": "میکروچیپ",
+   "type": "other",
+   "domain_hint": "theater",
+   "disciplines": [],
+   "venue_name_fa": "پردیس تئاتر و موسیقی دکر",
+   "venue_name_en": null,
+   "venue_address": null,
+   "date_start_iso": "2026-12-02",
+   "date_end_iso": "2026-12-21",
+   "source_url": "https://davvvat.ir/events/tehran/performance",
+   "start_time": "18:30",
+   "participants": [
+    "عطا عمرانی"
+   ]
+  },
+  {
+   "title_fa": "کتاب جادو",
+   "type": "other",
+   "domain_hint": "theater",
+   "disciplines": [],
+   "venue_name_fa": "تماشاخانه همای سعادت",
+   "venue_name_en": null,
+   "venue_address": "میدان ولیعصر، بلوار کشاورز، خیابان کبکانیان، نبش مرتضی زاده، پلاک۱۲، طبقه دوم، تماشاخانه همای سعادت",
+   "date_start_iso": "2026-12-16",
+   "date_end_iso": "2026-12-17",
+   "source_url": "https://qazieh.com/review/tehran-theatre-azar-1405/",
+   "start_time": "18:30",
+   "about_fa": "دو سانس اعلام‌شده برای ۲۵ و ۲۶ آذر، هر دو ساعت ۱۸:۳۰.",
+   "about_en": "Published showtimes: 16 and 17 December, both at 18:30."
+  },
+  {
+   "title_fa": "کنسرت گروه لیان",
+   "type": "other",
+   "domain_hint": "music",
+   "disciplines": [],
+   "venue_name_fa": "سالن میلاد نمایشگاه بین المللی",
+   "venue_name_en": null,
+   "venue_address": "بزرگراه چمران شمال، خیابان سئول، درب جنوب غربی نمایشگاه بین المللی تهران",
+   "date_start_iso": "2026-12-13",
+   "date_end_iso": "2026-12-13",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/",
+   "participants": [
+    "محسن شریفیان"
+   ],
+   "about_fa": "سانس‌های اعلام‌شده: ۱۸:۳۰ و ۲۱:۳۰.",
+   "about_en": "Published showtimes: 18:30 and 21:30."
+  },
+  {
+   "title_fa": "کنسرت ارکستر میترا",
+   "type": "other",
+   "domain_hint": "music",
+   "disciplines": [
+    "orchestral"
+   ],
+   "venue_name_fa": "تالار وحدت",
+   "venue_name_en": "Vahdat Hall",
+   "venue_address": null,
+   "date_start_iso": "2026-12-13",
+   "date_end_iso": "2026-12-13",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/"
+  },
+  {
+   "title_fa": "کنسرت محمدرضا منصوری",
+   "type": "other",
+   "domain_hint": "music",
+   "disciplines": [],
+   "venue_name_fa": "هتل اسپیناس پالاس",
+   "venue_name_en": "Espinas Palace Hotel",
+   "venue_address": null,
+   "date_start_iso": "2026-12-14",
+   "date_end_iso": "2026-12-15",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/"
+  },
+  {
+   "title_fa": "کنسرت آرمین زارعی",
+   "type": "other",
+   "domain_hint": "music",
+   "disciplines": [
+    "pop"
+   ],
+   "venue_name_fa": "سالن میلاد نمایشگاه بین المللی",
+   "venue_name_en": null,
+   "venue_address": "بزرگراه چمران شمال، خیابان سئول، درب جنوب غربی نمایشگاه بین المللی تهران",
+   "date_start_iso": "2026-12-15",
+   "date_end_iso": "2026-12-15",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/"
+  },
+  {
+   "title_fa": "کنسرت شهریار خیرخواه",
+   "type": "other",
+   "domain_hint": "music",
+   "disciplines": [],
+   "venue_name_fa": "سالن اریکه ایرانیان",
+   "venue_name_en": null,
+   "venue_address": null,
+   "date_start_iso": "2026-12-15",
+   "date_end_iso": "2026-12-15",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/"
+  },
+  {
+   "title_fa": "کنسرت موسیقی لرستان",
+   "type": "other",
+   "domain_hint": "music",
+   "disciplines": [],
+   "venue_name_fa": "تالار وحدت",
+   "venue_name_en": "Vahdat Hall",
+   "venue_address": null,
+   "date_start_iso": "2026-12-16",
+   "date_end_iso": "2026-12-16",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/",
+   "participants": [
+    "بهمن فریادرس",
+    "احسان عبدی‌پور"
+   ]
+  },
+  {
+   "title_fa": "کنسرت هم‌نوازان سایه",
+   "type": "other",
+   "domain_hint": "music",
+   "disciplines": [],
+   "venue_name_fa": "فرهنگسرای نیاوران",
+   "venue_name_en": "Niavaran Cultural Center",
+   "venue_address": null,
+   "date_start_iso": "2026-12-16",
+   "date_end_iso": "2026-12-16",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/"
+  },
+  {
+   "title_fa": "کنسرت بهنام بانی",
+   "type": "other",
+   "domain_hint": "music",
+   "disciplines": [
+    "pop"
+   ],
+   "venue_name_fa": "هتل اسپیناس پالاس",
+   "venue_name_en": "Espinas Palace Hotel",
+   "venue_address": null,
+   "date_start_iso": "2026-12-16",
+   "date_end_iso": "2026-12-18",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/",
+   "also_sources": [
+    "https://www.pixnoy.com/post/6713361524422010262871/"
+   ],
+   "corroborations": 1
+  },
+  {
+   "title_fa": "کنسرت آوای صحرا",
+   "type": "other",
+   "domain_hint": "music",
+   "disciplines": [],
+   "venue_name_fa": "فرهنگسرای نیاوران",
+   "venue_name_en": "Niavaran Cultural Center",
+   "venue_address": null,
+   "date_start_iso": "2026-12-17",
+   "date_end_iso": "2026-12-17",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/",
+   "about_fa": "ویژهٔ بانوان، به سرپرستی الهام کریمی.",
+   "about_en": "Women-only concert led by Elham Karimi."
+  },
+  {
+   "title_fa": "کنسرت معین زندی",
+   "type": "other",
+   "domain_hint": "music",
+   "disciplines": [
+    "pop"
+   ],
+   "venue_name_fa": "سالن میلاد نمایشگاه بین المللی",
+   "venue_name_en": null,
+   "venue_address": "بزرگراه چمران شمال، خیابان سئول، درب جنوب غربی نمایشگاه بین المللی تهران",
+   "date_start_iso": "2026-12-17",
+   "date_end_iso": "2026-12-17",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/"
+  },
+  {
+   "title_fa": "کنسرت فرج علیپور",
+   "type": "other",
+   "domain_hint": "music",
+   "disciplines": [],
+   "venue_name_fa": "فرهنگسرای بهمن",
+   "venue_name_en": null,
+   "venue_address": null,
+   "date_start_iso": "2026-12-18",
+   "date_end_iso": "2026-12-18",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/"
+  },
+  {
+   "title_fa": "کنسرت ارکستر فیلارمونیک ملودیکا",
+   "type": "other",
+   "domain_hint": "music",
+   "disciplines": [
+    "orchestral"
+   ],
+   "venue_name_fa": "سالن البرز",
+   "venue_name_en": null,
+   "venue_address": null,
+   "date_start_iso": "2026-12-18",
+   "date_end_iso": "2026-12-18",
+   "source_url": "https://shahrefarsi.com/culture-art-and-cinema/2026/139958/",
+   "participants": [
+    "پیمان مدنی"
+   ]
+  },
+  {
+   "title_fa": "رسیتال پیانو فریدون ناصحی",
+   "type": "other",
+   "domain_hint": "music",
+   "disciplines": [],
+   "venue_name_fa": "تالار رودکی",
+   "venue_name_en": "Rudaki Hall",
+   "venue_address": null,
+   "date_start_iso": "2026-12-15",
+   "date_end_iso": "2026-12-16",
+   "source_url": "https://www.iranconcert.com/concert/18070/",
+   "start_time": "20:00",
+   "participants": [
+    "فریدون ناصحی"
+   ],
+   "also_sources": [
+    "https://appearat.com/fa/event/%D8%B1%D8%B3%DB%8C%D8%AA%D8%A7%D9%84-%D9%BE%DB%8C%D8%A7%D9%86%D9%88-%D9%81%D8%B1%DB%8C%D8%AF%D9%88%D9%86-%D9%86%D8%A7%D8%B5%D8%AD%DB%8C-tehran-2026-12-07"
+   ]
+  }
+ ]
+}

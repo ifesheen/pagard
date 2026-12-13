@@ -618,6 +618,7 @@ function galleryView(id) {
   const shows = showsAt(g);
   const addr = g.address || shows.find((e) => e.venue.address)?.venue.address;
   const intro = L(g, "intro");
+  const visit = L(g, "visit_note");
   return `${backBar("#/galleries", t("navPlaces"))}
     <div class="page detail">
       <figure class="hero-cover" data-parallax>${picture(g.image, g.id, "cover", true, g.geo)}</figure>
@@ -634,7 +635,8 @@ function galleryView(id) {
       ${shows.length ? `<div class="group">${shows.map(card).join("")}</div>` : `<div class="group"><div class="cell static"><div class="cell-body"><div class="cell-sub">${t("noShowsNow")}</div></div></div></div>`}
       ${g.geo ? `<button class="mini-map rise" data-act="map-focus" data-id="${g.id}" aria-label="${t("onMap")}">${mapCrop(g.geo, "", 0.8)}
         <span class="mini-map-cap"><span class="tag ${g.geo.precision === "exact" ? "good" : g.geo.precision === "area" ? "warn" : ""}">${t("prec_" + g.geo.precision)}</span><span>${t("onMap")}</span></span></button>` : ""}
-      ${addr || g.website ? `<div class="group">
+      ${addr || g.website || visit ? `<div class="group">
+        ${visit ? `<div class="cell static info-row"><div class="info-label">${t("visitInfo")}</div><div class="info-value">${esc(visit)}${g.visit_checked ? `<div class="faint small">${t("visitChecked", { date: jDate(g.visit_checked, { year: true }) })}</div>` : ""}</div></div>` : ""}
         ${addr ? `<div class="cell static info-row"><div class="info-label">${t("address")}</div><div class="info-value">${ltr(addr)}${latinNote(addr)}<div class="mini-actions">
           <button class="btn tinted small" data-act="copy" data-text="${esc(addr)}">${t("copyAddr")}</button>
           <a class="btn tinted small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(addr + ", Tehran")}">${t("openMap")}</a></div></div></div>` : ""}
@@ -733,7 +735,7 @@ function daysLeft(o) {
 function deadlineChip(o) {
   const n = daysLeft(o);
   if (n === null) return `<span class="tag">${t("deadlineTba")}</span>`;
-  if (n < 0) return `<span class="tag">${t("deadlineClosed")}</span>`;
+  if (Date.parse(o.deadline) < state.now.getTime()) return `<span class="tag">${t("deadlineClosed")}</span>`;
   if (n === 0) return `<span class="tag warn">${t("deadlineToday")}</span>`;
   return `<span class="tag ${n <= 7 ? "warn" : "good"}">${n === 1 ? t("dayLeft") : t("daysLeft", { n: D(n) })}</span>`;
 }
@@ -742,7 +744,7 @@ function deadlineChip(o) {
 const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return u; } };
 const latinNote = (addr) => state.lang === "fa" && /[a-z]/i.test(addr) ? `<div class="faint small">${t("addrLatin")}</div>` : "";
 
-const openCalls = () => state.data.opportunities.filter((o) => (daysLeft(o) ?? 1) >= 0);
+const openCalls = () => state.data.opportunities.filter((o) => !o.deadline || Date.parse(o.deadline) >= state.now.getTime());
 
 // Where a competition is from, what it costs and whether it is new, as small tags.
 const isNew = (o) => { const age = (state.now.getTime() - Date.parse(o.added)) / DAY; return age >= 0 && age <= 7; };
