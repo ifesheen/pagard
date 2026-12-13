@@ -47,6 +47,7 @@ section{padding-block:64px 8px;scroll-margin-top:60px}
 .sh b{font-size:44px;color:var(--tint);line-height:1}
 .sh h2{font-size:clamp(24px,4vw,34px)}
 .lead{color:var(--mute);max-width:38em;margin-bottom:28px}
+#problem > .lead{max-width:none;text-wrap:pretty}
 /* hero */
 .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding-block:48px 8px}
 .dots{display:flex;direction:ltr;justify-content:flex-end;height:44px;margin-bottom:8px;width:max-content;cursor:pointer}
@@ -158,7 +159,7 @@ input[type=range].w{width:min(260px,100%);accent-color:var(--tint)}
 <div class="rtl" lang="fa" dir="rtl">
 <header><div class="wrap bar">
   <a href="#top" aria-label="پاگرد، ابتدای صفحه"><img class="logo d" src="img/pagard-logo-fa.svg" alt="پاگرد"><img class="logo n" src="img/pagard-logo-fa-light.svg" alt="پاگرد"></a>
-  <nav id="nav" aria-label="بخش‌ها"><a href="#film">فیلم</a><a href="#problem">مسئله</a><a href="#research">پژوهش</a><a href="#product">محصول</a><a href="#process">فرایند</a><a href="#brand">هویت</a><a href="#system">سیستم</a><a href="#result">نتیجه</a><i id="navline"></i></nav>
+  <nav id="nav" aria-label="بخش‌ها"><a href="#film">فیلم</a><a href="#problem">مسئله</a><a href="#product">محصول</a><a href="#process">فرایند</a><a href="#brand">هویت</a><a href="#system">سیستم</a><i id="navline"></i></nav>
   <button class="ib" id="theme" aria-label="تغییر حالت روز و شب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/></svg></button>
 </div><i id="prog"></i></header>
 
@@ -198,23 +199,7 @@ input[type=range].w{width:min(260px,100%);accent-color:var(--tint)}
   </div>
 </section>
 
-<section class="wrap" id="research"><div class="sh"><b>۰۳</b><h2>پژوهش طراح</h2></div>
-  <p class="lead">داده‌ی منتشرشده و آزمودن اپ به دست خود طراح. مصاحبه یا تست با کاربر انجام نشده است.</p>
-  <div class="stats">
-    <div class="stat"><b>۸۷٫۲٪</b><span>هرگز به تئاتر نمی‌روند (پیمایش ملی ۱۳۹۸، بالای ۱۵ سال)</span></div>
-    <div class="stat"><b>۳٫۳٪</b><span>از سینما و تئاتر روها تنها می‌روند (همان پیمایش)</span></div>
-    <div class="stat"><b>۶۴٫۴٪</b><span>کاربران اینترنت در اینستاگرام (ایسپا، خرداد ۱۴۰۵)</span></div>
-    <div class="stat"><b>۴<small style="font-size:.45em"> از ۶</small></b><span>کار گشت شناختی موفق بود؛ جست‌وجو شکست خورد و تب دیزاین داده نداشت</span></div>
-  </div>
-  <div class="three">
-    <div class="card"><h3>رفتن جمعی است</h3><p>اشتراک‌گذاری کنار ذخیره و یادآوری نشست.</p></div>
-    <div class="card"><h3>داده زود کهنه می‌شود</h3><p>همه‌ی تجربه‌های اینستاگرامی تا ۹ آذر تمام شده بودند. تازه‌سازی هفتگی ضروری است.</p></div>
-    <div class="card"><h3>بن‌بست ممنوع</h3><p>جست‌وجوی بی‌نتیجه حالا راه بعدی را نشان می‌دهد.</p></div>
-  </div>
-  <p style="font-size:13px;color:var(--mute);margin-top:18px">منابع: <a href="https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%81%D8%B1%D9%87%D9%86%DA%AF-%D9%87%D9%86%D8%B1-32/3740606-%D8%A2%D9%85%D8%A7%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D9%87%D8%A7-%D8%AF%D8%B1-%D9%85%D8%B5%D8%B1%D9%81-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-%D9%88%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1" target="_blank" rel="noopener">دنیای اقتصاد</a> و <a href="https://ispa-2026.netlify.app/" target="_blank" rel="noopener">ترجمه‌ی غیررسمی نظرسنجی ایسپا</a>. آمارها ملی‌اند، نه ویژه‌ی جوانان تهران.</p>
-</section>
-
-<section class="wrap" id="product"><div class="sh"><b>۰۴</b><h2>محصول</h2></div>
+<section class="wrap" id="product"><div class="sh"><b>۰۳</b><h2>محصول</h2></div>
   <div class="demo">
     <div style="min-width:0">
       <div class="tabs" role="tablist" id="tabs">
@@ -236,7 +221,7 @@ input[type=range].w{width:min(260px,100%);accent-color:var(--tint)}
   </div>
 </section>
 
-<section class="wrap" id="process"><div class="sh"><b>۰۵</b><h2>فرایند</h2></div>
+<section class="wrap" id="process"><div class="sh"><b>۰۴</b><h2>فرایند</h2></div>
   <div class="steps" id="steps">
     <button class="step" aria-expanded="true"><b>۱</b><h3>کشف</h3><ul><li>تحقیق میز و رقبا</li><li>ممیزی منابع داده</li></ul></button>
     <button class="step" aria-expanded="false"><b>۲</b><h3>تعریف</h3><ul><li>پرسونای فرضی</li><li>پنج اصل محصول</li></ul></button>
@@ -250,7 +235,7 @@ input[type=range].w{width:min(260px,100%);accent-color:var(--tint)}
   </div>
 </section>
 
-<section class="wrap" id="brand"><div class="sh"><b>۰۶</b><h2>هویت</h2></div>
+<section class="wrap" id="brand"><div class="sh"><b>۰۵</b><h2>هویت</h2></div>
   <p class="lead">پاگرد سطح صاف میان دو رشته پله است، جای مکث. سه نقطه‌ی «پ» همان پله‌ها هستند.</p>
   <div class="logos" id="logos">
     <button class="lg" aria-pressed="false" data-text="گزینه‌ی ب: ساده، ولی ایده‌ی پله را نداشت."><img src="img/b-one-coral-dot.svg" alt="گزینه‌ی ب"></button>
@@ -264,8 +249,7 @@ input[type=range].w{width:min(260px,100%);accent-color:var(--tint)}
   <div class="type"><span class="big" id="aa">استعداد</span><label>وزن <span id="wv">۸۰۰</span><br><input class="w" id="weight" type="range" min="100" max="900" step="100" value="800" aria-label="وزن فونت"></label></div>
 </section>
 
-<section class="wrap" id="system"><div class="sh"><b>۰۷</b><h2>دیزاین‌سیستم</h2></div>
-  <p class="lead">سه لایه توکن: ۶۸ پایه، ۷۰ معنایی برای روز و شب، ۱۰۳ برای ۲۱ کامپوننت. ساختار با خط ساخته می‌شود، نه جعبه.</p>
+<section class="wrap" id="system"><div class="sh"><b>۰۶</b><h2>دیزاین‌سیستم</h2></div>
   <div class="play">
     <div class="box"><h3>چیپ فیلتر</h3><div class="chips"><button class="chip" aria-pressed="true"><i></i>الان باز</button><button class="chip" aria-pressed="false">رایگان</button><button class="chip" aria-pressed="false">نزدیک من</button></div></div>
     <div class="box"><h3>سوییچ</h3><button class="sww" role="switch" aria-checked="false" aria-label="یادآوری"><i></i></button><span id="swtext" style="font-size:14px">یادآوری خاموش است</span></div>
@@ -273,15 +257,6 @@ input[type=range].w{width:min(260px,100%);accent-color:var(--tint)}
   </div>
 </section>
 
-<section class="wrap" id="result"><div class="sh"><b>۰۸</b><h2>ارزیابی و نتیجه</h2></div>
-  <p class="lead">بازبینی هیوریستیک ۱۸ صفحه و گشت شناختی ده مشکل پیدا کرد. هر کارت را بزنید تا راه‌حل را ببینید.</p>
-  <div class="fixes" id="fixes"></div>
-  <div class="three">
-    <div class="card"><h3>ساخته شد</h3><p>اپ iOS برای آیفون ۱۷، وب‌اپ، هویت بصری، دیزاین‌سیستم و کیس‌استادی کامل.</p></div>
-    <div class="card"><h3>گام بعد</h3><p>تست با ۵ کاربر واقعی، روال هفتگی داده و پایلوت ۴ هفته‌ای.</p></div>
-    <div class="card"><h3>آنچه یاد گرفتم</h3><p>در محصول اطلاعاتی، کیفیت داده خودِ تجربه است.</p></div>
-  </div>
-</section>
 </main>
 <footer class="end"><div class="wrap"><img src="img/pagard-logo-fa-light.svg" alt="پاگرد"><p>یک‌جا ببین، بعد برو.</p><p class="note">داده‌ی ۹ آذر ۱۴۰۵. عکس رویدادها از گالری‌اینفو و تیوال است و مالکیتش با هنرمندان و برگزارکنندگان. نقشه: © مشارکت‌کنندگان OpenStreetMap. فونت: Estedad.</p></div></footer>
 <div id="toast" role="status"></div>
@@ -358,11 +333,6 @@ $("#weight").addEventListener("input", (e) => { $("#aa").style.fontWeight = e.ta
 $$(".chip").forEach((c) => c.addEventListener("click", () => { c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") !== "true"); spring(c, { scale: [.9, 1] }); }));
 $(".sww").addEventListener("click", (e) => { const s = e.currentTarget, on = s.getAttribute("aria-checked") !== "true"; s.setAttribute("aria-checked", on); $("#swtext").textContent = on ? "یادآوری روشن است" : "یادآوری خاموش است"; });
 $("#save").addEventListener("click", (e) => { const b = e.currentTarget, on = !b.classList.contains("on"); b.classList.toggle("on", on); b.textContent = on ? "✓ ذخیره شد" : "ذخیره"; spring(b, { scale: [.85, 1] }); });
-
-// heuristic fixes
-const F = [["سالن تئاتر «۸ نمایشگاه» داشت", "برای همه‌ی مکان‌ها «رویداد»"], ["عکس خراب، آیکن شکسته می‌داد", "کاشی آرام به‌جای آن"], ["خبر بی‌عکس، جعبه‌ی خالی بود", "کاور نوشتاری با تاریخ"], ["سوییچ خاموش دیده نمی‌شد", "مرز پررنگ، کنتراست ۶٫۸ به ۱"], ["تاریخ هفته‌ی دیزاین کهنه بود", "چک از سایت رسمی: ۶ تا ۱۲ بهمن"], ["تب دیزاین خالی بود", "جمله‌ی صادقانه و مسابقه‌های باز"], ["«اردیبهشت» بیرون می‌زد", "کادر پهن‌تر برای ماه"], ["بخش خالی عدد «۰» داشت", "عدد صفر حذف شد"], ["جست‌وجوی خالی بن‌بست بود", "راه بعدی و جست‌وجوی برگزارکننده"], ["دکمه‌ی یادآوری دو خط می‌شد", "برچسب کوتاه‌تر"]];
-$("#fixes").innerHTML = F.map(([a, b], i) => `<button class="fix" aria-pressed="false" aria-label="${a}. راه‌حل: ${b}"><span><em><small>مشکل ${fa(i + 1)}</small>${a}</em><em><small>اصلاح</small>${b}</em></span></button>`).join("");
-$$(".fix").forEach((f) => f.addEventListener("click", () => f.setAttribute("aria-pressed", f.getAttribute("aria-pressed") !== "true")));
 
 const init = () => { place(tl, $('#tabs [aria-selected="true"]')); cur = undefined; onScroll(); };
 (document.fonts ? document.fonts.ready : Promise.resolve()).then(init); addEventListener("resize", init); addEventListener("load", init);
