@@ -103,21 +103,28 @@ VENUE_ALIASES = {"تئاتر شهر": "city-theater", "تالار وحدت": "va
                  "فرهنگسرای نیاوران": "niavaran", "هتل اسپیناس": "spinas"}
 
 
-def merge_places(galleries):
+def merge_places(galleries, overrides=None):
     """Add the places read this week; where one is already known, take its real name and exact position."""
     have = {key_text(g["name_fa"]): g for g in galleries}
-    for name in ("places_week.json", "places_music.json", "places_experiences.json"):
+    by_id = {g["id"]: g for g in galleries}
+    for name in ("places_week.json", "places_music.json", "places_experiences.json", "places_automatic.json"):
         path = os.path.join(SEED, name)
-        if not os.path.exists(path):
+        source = (overrides or {}).get(name)
+        if source is None and not os.path.exists(path):
             continue
-        for p in load(name)["places"]:
-            known = have.get(key_text(p["name_fa"]))
+        for p in (source if source is not None else load(name))["places"]:
+            known = by_id.get(p["id"]) or have.get(key_text(p["name_fa"]))
             if known is None:
                 galleries.append(p)
                 have[key_text(p["name_fa"])] = p
+                by_id[p["id"]] = p
             elif p.get("geo") and p["geo"]["precision"] == "exact":
                 known["geo"] = p["geo"]
                 known.pop("name_fa_guess", None)
+                known["sources"] = sorted(set(known.get("sources", []) + p.get("sources", [])))
+            if known and name == "places_automatic.json":
+                if p.get("address"):
+                    known["address"] = p["address"]
                 known["sources"] = sorted(set(known.get("sources", []) + p.get("sources", [])))
     return galleries
 
@@ -140,15 +147,25 @@ def gallery_for(venue, by_en, by_fa, by_id):
     return by_fa.get(key_text(base))
 
 
-def main():
+def build_document(overrides=None):
+    overrides = overrides or {}
     events_by_id = {}
-    for item in load("events.json"):
+    for item in overrides["events.json"] if "events.json" in overrides else load("events.json"):
         event = public_event(item)
         events_by_id.setdefault(event["id"], event)
     events = list(events_by_id.values())
     with open(os.path.join(ROOT, "app", "media", "credits.json"), encoding="utf-8") as f:
         credits = json.load(f)
-    galleries = merge_places(load("galleries.json")["galleries"])
+    galleries = merge_places(load("galleries.json")["galleries"], overrides)
+    visits_path = os.path.join(SEED, "museum_visits.json")
+    visits = overrides.get("museum_visits.json")
+    if visits is None:
+        visits = load("museum_visits.json") if os.path.exists(visits_path) else {}
+    for gallery in galleries:
+        visit = visits.get(gallery["id"])
+        if visit and gallery["kind"] == "museum":
+            gallery.update({k: v for k, v in visit.items() if k != "source"})
+            gallery["sources"] = list(dict.fromkeys([visit["source"], *gallery.get("sources", [])]))
     by_venue = {m: g["id"] for g in galleries for m in g.get("match", [])}
     by_fa = {key_text(g["name_fa"]): g["id"] for g in galleries}
     by_id = {g["id"]: g for g in galleries}
@@ -186,7 +203,7 @@ def main():
     taxonomy = load("taxonomy.json")
     watch = load("watchlist.json")["items"]
     sources = sorted({e["source_url"] for e in events})
-    doc = {
+    return {
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "domains": taxonomy["domains"],
         "disciplines": taxonomy["disciplines"],
@@ -200,10 +217,14 @@ def main():
         "watchlist": [w for w in watch if w["status"] != "ended" and w.get("show", True)],
         "sources": sources,
     }
+
+
+def main():
+    doc = build_document()
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, indent=1)
-    print("exported %d events, %d watchlist items -> %s" % (len(events), len(doc["watchlist"]), OUT))
+    print("exported %d events, %d watchlist items -> %s" % (len(doc["events"]), len(doc["watchlist"]), OUT))
 
 
 if __name__ == "__main__":

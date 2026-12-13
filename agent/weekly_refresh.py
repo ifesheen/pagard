@@ -1,0 +1,201 @@
+"""Refresh verifiable public data and retain the previous snapshot when sources fail."""
+
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
+import json
+from pathlib import Path
+from tempfile import NamedTemporaryFile, TemporaryDirectory
+from urllib.error import HTTPError
+from urllib.parse import urlsplit
+from urllib.request import Request, build_opener
+
+import export_app
+from jalali import TEHRAN, date_to_jalali
+from quality import key_text
+from run import run_normalize
+from weekly_sources import (SameSiteRedirects, gallery_info, gusan, national_visit, niavaran_visit,
+                            tiwall, tmoca_exhibitions, tmoca_visit)
+
+SEED = Path(export_app.SEED)
+APP = Path(export_app.OUT)
+EVENTS = "extracted_weekly_automatic.json"
+PLACES = "places_automatic.json"
+VISITS = "museum_visits.json"
+SNAPSHOT = APP.parent / "weekly-snapshot.json"
+LIVE_SNAPSHOT = "https://ifesheen.github.io/pagard/data/weekly-snapshot.json"
+SNAPSHOT_LIMIT = 12_000_000
+EVENT_SOURCES = {"Gallery Info": gallery_info, "Tiwall": tiwall, "Gusan Art House": gusan,
+                 "Tehran Museum of Contemporary Art exhibitions": tmoca_exhibitions}
+MUSEUM_SOURCES = {"tmoca": tmoca_visit, "national-museum": national_visit, "niavaran-complex": niavaran_visit}
+
+
+def load(name, fallback):
+    path = SEED / name
+    return json.loads(path.read_text(encoding="utf-8")) if path.is_file() else fallback
+
+
+def save(path, data):
+    text = json.dumps(data, ensure_ascii=False, indent=1) + "\n"
+    if path.is_file() and path.read_text(encoding="utf-8") == text:
+        return False
+    with NamedTemporaryFile("w", dir=path.parent, encoding="utf-8", delete=False) as handle:
+        handle.write(text)
+    temporary = Path(handle.name)
+    temporary.chmod(0o644)
+    temporary.replace(path)
+    return True
+
+
+def event_key(row):
+    return row["source_url"], row.get("date_start_iso") or ""
+
+
+def combine(data, new_places, new_visits, today):
+    existing = load(EVENTS, {"events": []})
+    merged = {event_key(e): e for e in existing["events"]}
+    merged.update((event_key(e), e) for e in data)
+    old_places = {p["id"]: p for p in load(PLACES, {"places": []})["places"]}
+    for row in new_places:
+        old = old_places.get(row["id"], {})
+        current = {**old, **{k: v for k, v in row.items() if v is not None}}
+        current["sources"] = sorted(set(old.get("sources", []) + row["sources"]))
+        old_places[row["id"]] = current
+    visits = load(VISITS, {})
+    visits.update(new_visits)
+    return [
+        (EVENTS, {"weekly_automatic": True, "source_url": None, "context_year": date_to_jalali(today)[0],
+                  "source_published": None, "events": list(merged.values())}),
+        (PLACES, {"places": list(old_places.values())}),
+        (VISITS, visits),
+    ]
+
+
+def collect(today, limit):
+    original = load("galleries.json", {})["galleries"]
+    catalog = {key_text(row["name_fa"]): row for row in export_app.merge_places(original)}
+    events, places, visits = [], [], {}
+    with ThreadPoolExecutor(max_workers=7) as workers:
+        requests = [(name, False, workers.submit(fn, today, catalog, limit)) for name, fn in EVENT_SOURCES.items()]
+        requests += [(pid, True, workers.submit(fn, today)) for pid, fn in MUSEUM_SOURCES.items()]
+        for label, museum, future in requests:
+            try:
+                result = future.result()
+            except (OSError, ValueError, TypeError, KeyError, IndexError, StopIteration) as error:
+                print(f"::warning::{label}: {error}")
+                continue
+            if museum:
+                visits[label] = result
+                print(f"{label}: visitor information verified")
+            else:
+                print(f"{label}: {len(result)} upcoming or ongoing events")
+                for event, place in result:
+                    events.append(event)
+                    if place:
+                        places.append(place)
+    return events, places, visits
+
+
+def validate(doc, previous):
+    place_ids = {row["id"] for row in doc["galleries"]}
+    event_ids = {row["id"] for row in doc["events"]}
+    if len(place_ids) != len(doc["galleries"]) or len(event_ids) != len(doc["events"]):
+        raise ValueError("The export contains duplicate IDs")
+    if not {p["id"] for p in previous["galleries"] if p["kind"] == "museum"} <= place_ids:
+        raise ValueError("The export lost a museum")
+    if not {e["id"] for e in previous["events"]} <= event_ids:
+        raise ValueError("The export changed existing event IDs")
+    previous_dates = {e["id"]: (e["starts_at"], e["ends_at"]) for e in previous["events"]}
+    for event in doc["events"]:
+        if event["gallery_id"] and event["gallery_id"] not in place_ids:
+            raise ValueError(f'The export lost a venue for {event["id"]}')
+        start, end = event["starts_at"], event["ends_at"]
+        if previous_dates.get(event["id"]) != (start, end) and start and end and start > end:
+            raise ValueError(f'The end date precedes the start date for {event["id"]}')
+
+
+def render_and_save(overrides, generated_at, now):
+    previous = json.loads(APP.read_text(encoding="utf-8"))
+    with TemporaryDirectory() as tmp:
+        automatic = Path(tmp) / EVENTS
+        save(automatic, overrides[EVENTS])
+        curated = sorted(path for path in SEED.glob("extracted_*.json") if path.name != EVENTS)
+        normalized = run_normalize([*curated, automatic], now)
+    normalized = [row for row in normalized if "no title" not in row["problems"]]
+    doc = export_app.build_document({**overrides, "events.json": normalized})
+    doc["generated_at"] = generated_at
+    validate(doc, previous)
+    snapshot = {"version": 1, "generated_at": generated_at, "data": overrides}
+    for name, value in overrides.items():
+        save(SEED / name, value)
+    save(SEED / "events.json", normalized)
+    save(SNAPSHOT, snapshot)
+    save(APP, doc)
+    print(f"Prepared {len(doc['events'])} event records and {len(doc['galleries'])} places.")
+
+
+def https_url(url):
+    parts = urlsplit(url)
+    return parts.scheme == "https" and bool(parts.hostname) and not parts.username and not parts.password
+
+
+def validate_snapshot(snapshot):
+    if snapshot.get("version") != 1 or not datetime.fromisoformat(snapshot["generated_at"]).tzinfo:
+        raise ValueError("Invalid snapshot version or timestamp")
+    data = snapshot["data"]
+    if set(data) != {EVENTS, PLACES, VISITS} or data[EVENTS].get("weekly_automatic") is not True:
+        raise ValueError("Invalid snapshot sections")
+    if not all(https_url(e["source_url"]) and e.get("title_fa") for e in data[EVENTS]["events"]):
+        raise ValueError("Invalid event source in published snapshot")
+    if not all(https_url(source) for p in data[PLACES]["places"] for source in p["sources"]):
+        raise ValueError("Invalid place source in published snapshot")
+    if not all(pid in MUSEUM_SOURCES and https_url(v["source"]) for pid, v in data[VISITS].items()):
+        raise ValueError("Invalid museum source in published snapshot")
+
+
+def restore(now):
+    request = Request(LIVE_SNAPSHOT, headers={"Accept": "application/json", "Cache-Control": "no-cache"})
+    try:
+        with build_opener(SameSiteRedirects()).open(request, timeout=20) as response:
+            data = response.read(SNAPSHOT_LIMIT + 1)
+    except HTTPError as error:
+        if error.code == 404:
+            print("No previous weekly snapshot published; using the checked-in data.")
+            return
+        raise
+    if len(data) > SNAPSHOT_LIMIT:
+        raise ValueError("The published snapshot exceeds the size limit")
+    snapshot = json.loads(data)
+    validate_snapshot(snapshot)
+    render_and_save(snapshot["data"], snapshot["generated_at"], now)
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--check", action="store_true", help="Fetch and report without writing data")
+    parser.add_argument("--limit", type=int, help="Limit detail pages per listing in a dry run")
+    parser.add_argument("--restore", action="store_true", help="Restore the last published Pages snapshot")
+    args = parser.parse_args()
+    if args.limit is not None and (not args.check or args.limit < 1):
+        parser.error("--limit requires --check and a positive value")
+    now = datetime.now(TEHRAN)
+    if args.restore:
+        restore(now)
+        return
+    today = now.date()
+    events, places, visits = collect(today, args.limit)
+    if not events and not visits:
+        raise SystemExit("No usable source data. The previous snapshot was kept.")
+    if args.check:
+        return
+    overrides = dict(combine(events, places, visits, today))
+    if all(load(name, None) == value for name, value in overrides.items()):
+        print("Verified sources; no data changes.")
+        return
+    generated_at = now.isoformat(timespec="seconds")
+    validate_snapshot({"version": 1, "generated_at": generated_at, "data": overrides})
+    render_and_save(overrides, generated_at, now)
+
+
+if __name__ == "__main__":
+    main()
