@@ -343,6 +343,7 @@
    "kind": "museum",
    "image": "niavaran-complex",
    "sources": [
+    "https://niavaranmu.ir/detail/3969",
     "https://niavaranmu.ir/cat/158",
     "https://www.chtn.ir/tag/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87%20%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C%20%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C%20%D9%86%DB%8C%D8%A7%D9%88%D8%B1%D8%A7%D9%86",
     "https://payamema.ir/payam/177688/میراث-پشت-درهای-بسته/",
@@ -356,9 +357,10 @@
     "via": "estimate"
    },
    "address": "تهران، میدان شهید باهنر (نیاوران)، مجموعهٔ فرهنگی‌تاریخی نیاوران",
-   "visit_note_fa": "طبق گزارش ۹ آذر، بازگشایی کاخ‌موزه‌ها هنوز اعلام نشده است.",
-   "visit_note_en": "The 30 November report says reopening of the palace museums is still pending.",
-   "visit_checked": "2026-12-13"
+   "visit_note_fa": "طبق اطلاعیهٔ رسمی، کاخ‌موزه‌های نیاوران تا اطلاع بعدی تعطیل‌اند.",
+   "visit_note_en": "The official notice says the Niavaran palace museums are closed until further notice.",
+   "visit_checked": "2026-12-14",
+   "website": "https://niavaranmu.ir/"
   },
   {
    "id": "city-theater",
