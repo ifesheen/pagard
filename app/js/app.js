@@ -172,7 +172,13 @@ function picture(img, id, cls = "cover", tag = false, geo = null) {
   if (!img) return cover(id, cls);
   const label = imgLabel(img);
   const dim = cls.includes("thumb") ? 'width="56" height="56"' : 'width="500" height="300"';
-  return `<img class="${cls} photo" src="${img.src}" alt="${esc(label)}" ${dim} loading="lazy" decoding="async">${tag && label && img.kind !== "event" ? `<span class="img-tag">${esc(label)}</span>` : ""}`;
+  const fallback = img.fallback ? `data-photo-fallback="${esc(JSON.stringify(img.fallback))}"` : "";
+  return `<img class="${cls} photo" src="${esc(img.src)}" alt="${esc(label)}" ${dim} ${fallback} ${tag ? "data-photo-label" : ""} loading="lazy" decoding="async">${tag ? photoTag(img) : ""}`;
+}
+
+function photoTag(img) {
+  const label = imgLabel(img);
+  return label && img.kind !== "event" ? `<span class="img-tag">${esc(label)}</span>` : "";
 }
 
 // Each drawing sits on a 48 grid: `f` shapes are filled at low opacity, `d` strokes and dots are drawn on top.
@@ -1401,10 +1407,24 @@ function switchSegment(btn, apply, bodyFn) {
   refreshBody(bodyFn);
 }
 
-// A photo that fails to load (offline, moved file) becomes the calm icon tile instead of a broken image with alt text.
+// If the publisher's image is unavailable, try the credited venue or neighbourhood image.
 document.addEventListener("error", (ev) => {
   const im = ev.target;
   if (!(im instanceof HTMLImageElement) || !im.classList.contains("photo")) return;
+  const fallback = JSON.parse(im.dataset.photoFallback || "null");
+  if (fallback) {
+    if (fallback.fallback) im.dataset.photoFallback = JSON.stringify(fallback.fallback);
+    else delete im.dataset.photoFallback;
+    im.alt = imgLabel(fallback);
+    if (im.hasAttribute("data-photo-label")) {
+      if (im.nextElementSibling?.classList.contains("img-tag")) im.nextElementSibling.remove();
+      im.insertAdjacentHTML("afterend", photoTag(fallback));
+    }
+    const credit = im.closest(".hero-cover")?.nextElementSibling;
+    if (credit?.classList.contains("credit")) credit.outerHTML = photoCredit(fallback);
+    im.src = fallback.src;
+    return;
+  }
   const cls = [...im.classList].filter((c) => c !== "photo").join(" ");
   im.outerHTML = `<div class="${cls} tile" aria-hidden="true">${TAB_ICONS.galleries}</div>`;
 }, true);

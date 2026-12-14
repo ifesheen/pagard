@@ -54,7 +54,10 @@ def event_key(row):
 def combine(data, new_places, new_visits, today):
     existing = load(EVENTS, {"events": []})
     merged = {event_key(e): e for e in existing["events"]}
-    merged.update((event_key(e), e) for e in data)
+    for row in data:
+        key = event_key(row)
+        previous_photo = merged.get(key, {}).get("photo")
+        merged[key] = {**row, "photo": previous_photo} if previous_photo and "photo" not in row else row
     old_places = {p["id"]: p for p in load(PLACES, {"places": []})["places"]}
     for row in new_places:
         old = old_places.get(row["id"], {})
@@ -116,6 +119,19 @@ def validate(doc, previous):
         start, end = event["starts_at"], event["ends_at"]
         if previous_dates.get(event["id"]) != (start, end) and start and end and start > end:
             raise ValueError(f'The end date precedes the start date for {event["id"]}')
+    for collection in ("events", "galleries", "news", "opportunities"):
+        for item in doc[collection]:
+            photo = item["image"]
+            if not photo:
+                raise ValueError(f'Missing photo for {collection}/{item["id"]}')
+            while photo:
+                src = photo["src"]
+                if src.startswith("media/"):
+                    if not (APP.parent.parent / src).is_file():
+                        raise ValueError(f"Missing bundled image {src}")
+                elif not export_app.verified_reference(photo) or not photo.get("fallback"):
+                    raise ValueError(f"Invalid source image or missing fallback: {src}")
+                photo = photo.get("fallback")
 
 
 def render_and_save(overrides, generated_at, now):

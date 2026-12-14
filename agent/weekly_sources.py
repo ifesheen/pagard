@@ -1,4 +1,4 @@
-"""Read public programmes and venue information without copying descriptions or images."""
+"""Read public programmes, venue information and publisher-hosted image references."""
 
 import html
 import http.cookiejar
@@ -14,6 +14,7 @@ from datetime import date, datetime, timedelta
 from build_experiences import category
 from build_week import area_from_address, is_tehran, place_id_gi
 from jalali import TEHRAN, date_to_jalali, jalali_to_date, parse_persian_date, to_ascii_digits
+from listing_photos import event_photo, gallery_profile, tiwall_venue_photos
 from quality import key_text
 from scrape_galleryinfo import parse_event, text_lines
 from scrape_tiwall import parse_show
@@ -148,11 +149,18 @@ def gallery_info(today, catalog, limit=None):
         if row.get("hours"):
             record["hours"] = row["hours"]
         record["closed_days"] = row["closed_days"]
+        photo = event_photo(page, url)
+        if photo:
+            record["photo"] = photo
         geo = None
         if row["lat"] and row["lon"] and 35.4 <= row["lat"] <= 35.95 and 51.05 <= row["lon"] <= 51.75:
             geo = {"lat": row["lat"], "lon": row["lon"], "precision": "exact", "via": "Gallery Info"}
         card = place(venue["id"] if venue else gid, name, venue["kind"] if venue else "gallery",
                      address, row["gallery_url"] if gid else url, geo) if gid or venue else None
+        if card and gid:
+            photo = gallery_profile(page, row["gallery_url"])
+            if photo:
+                card["photo"] = photo
         return [(record, card)]
 
     return detail_pages(site, [(None, f"{GALLERY_INFO}Event/fa/{gid}") for gid in ids[:limit]], convert)
@@ -181,10 +189,11 @@ def tiwall(today, catalog, limit=None):
             cards = list(tiwall_cards(listing))
             if not cards:
                 raise ValueError("Listing contains no event cards")
+            venue_photos = {key_text(name): photo for name, photo in tiwall_venue_photos(listing)}
             plausible = [slug for slug, venue in cards if not venue or is_tehran(venue, "")]
             # Use page order, skipping cards already identified as out of town.
             updates.extend(detail_pages(site, [(domain, f"{TIWALL}p/{slug}") for slug in plausible[:limit]],
-                                        lambda p, d, u: tiwall_event(p, d, u, today, catalog)))
+                                        lambda p, d, u: tiwall_event(p, d, u, today, catalog, venue_photos)))
             successful += 1
         except (OSError, ValueError) as error:
             print(f"Tiwall {name}: {error}")
@@ -193,7 +202,7 @@ def tiwall(today, catalog, limit=None):
     return updates
 
 
-def tiwall_event(page, domain, url, today, catalog):
+def tiwall_event(page, domain, url, today, catalog, venue_photos=None):
     row = parse_show(page, url, domain)
     if not row or not row["title_fa"]:
         return None
@@ -210,11 +219,21 @@ def tiwall_event(page, domain, url, today, catalog):
     disciplines = category(title) if domain == "experience" else ["drama"] if domain == "theater" else []
     record = event(title, name, address, domain, start, end, url, disciplines=disciplines,
                    participants=[row["performer"]] if row["performer"] else [])
+    photo = event_photo(page, url)
+    if photo:
+        record["photo"] = photo
     card = None
+    base_name = re.split(r"\s+-\s+", name, maxsplit=1)[0]
+    if venue_photos is not None and not venue_photos:
+        venue_photos.update((key_text(label), image) for label, image in tiwall_venue_photos(page))
+    profile = (venue_photos or {}).get(key_text(base_name))
     if not venue:
-        base_name = re.split(r"\s+-\s+", name, maxsplit=1)[0]
         card = place("tw-" + re.sub(r"\s+", "-", base_name), base_name,
                      "center" if domain == "experience" else "hall", address, url)
+    elif profile:
+        card = place(venue["id"], venue["name_fa"], venue["kind"], address, profile["page"])
+    if card and profile:
+        card["photo"] = profile
     return [(record, card)]
 
 
@@ -250,7 +269,11 @@ def gusan(today, catalog, limit=None):
             return []
         name, address = venue["name"], venue["address"]["streetAddress"]
         card = place("gusan", name, "gallery", address, venue["url"])
-        return [(event(show["name"], name, address, "visual_art", start, end, url, tier=1), card)]
+        record = event(show["name"], name, address, "visual_art", start, end, url, tier=1)
+        photo = event_photo(page, url)
+        if photo:
+            record["photo"] = photo
+        return [(record, card)]
 
     return detail_pages(site, [(None, url) for url in pages[:limit]], convert)
 
@@ -281,8 +304,12 @@ def tmoca_exhibitions(today, catalog, limit=None):
             start, end = start.isoformat() if start else None, end.isoformat() if end else None
             if not calendar_window(start, end, today):
                 return []
-            return [(event(headline[1], venue["name_fa"], venue.get("address"), "visual_art",
-                           start, end, url, tier=1), None)]
+            record = event(headline[1], venue["name_fa"], venue.get("address"), "visual_art",
+                           start, end, url, tier=1)
+            photo = event_photo(page, url)
+            if photo:
+                record["photo"] = photo
+            return [(record, None)]
         return None
 
     return detail_pages(site, [(None, url) for url in pages[:limit]], convert)

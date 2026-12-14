@@ -7,12 +7,39 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "agent"))
 from run import merge_automatic
+from listing_photos import event_photo, tiwall_venue_photos
 from weekly_refresh import combine, validate_snapshot
 from weekly_sources import HERITAGE_NEWS, NATIONAL_MUSEUM, NIAVARAN
 from weekly_sources import calendar_window, national_visit, niavaran_visit, published_hours, tiwall_cards
 
 
 class WeeklyRefreshTests(unittest.TestCase):
+    def test_gallery_info_uses_the_current_posters_image(self):
+        body = ('<img id="mainimg" src="/Images/Events/Event_21732.jpg">'
+                '<img src="/Images/Events/Event_21442.jpg">')
+        url = "https://galleryinfo.ir/Event/fa/21732"
+        self.assertEqual(event_photo(body, url)["src"], "https://galleryinfo.ir/Images/Events/Event_21732.jpg")
+        self.assertIsNone(event_photo(body.replace("21732.jpg", "21442.jpg"), url))
+
+    def test_tiwall_images_accept_only_source_media(self):
+        url = "https://www.tiwall.com/p/example"
+        page = '<meta property="og:image" content="https://zbcdn.cloud/files/cache/73091_poster.jpeg">'
+        self.assertEqual(event_photo(page, url)["page"], url)
+        self.assertIsNone(event_photo(page.replace("zbcdn.cloud", "unrelated.invalid"), url))
+        venue = ('<a href="/showcase?filters=venue:9625&amp;w=where">'
+                 '<img src="https://zbcdn.cloud/files/cache/69797_mehregan.jpeg">خانه نمایش مهرگان</a>')
+        self.assertEqual(dict(tiwall_venue_photos(venue))["خانه نمایش مهرگان"]["kind"], "profile")
+
+    def test_source_can_keep_previous_photo_when_the_new_page_has_none(self):
+        url = "https://galleryinfo.ir/Event/fa/21732"
+        old = {"source_url": url, "photo": {"src": "https://galleryinfo.ir/event.jpg"}}
+        new = {"source_url": url, "title_fa": "عنوان تازه"}
+        with patch("weekly_refresh.load", side_effect=lambda name, default:
+                   {"events": [old]} if name == "extracted_weekly_automatic.json" else default):
+            event = dict(combine([new], [], {}, date(2026, 12, 14)))["extracted_weekly_automatic.json"]["events"][0]
+        self.assertEqual(event["title_fa"], "عنوان تازه")
+        self.assertEqual(event["photo"], old["photo"])
+
     def test_partial_refresh_preserves_previous_source_records(self):
         old = {"source_url": "https://galleryinfo.ir/Event/fa/12", "date_start_iso": "2026-12-11"}
         new = {"source_url": "https://www.tiwall.com/p/play", "date_start_iso": "2026-12-18"}

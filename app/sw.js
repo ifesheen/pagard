@@ -1,14 +1,14 @@
 // App shell and data are cached for offline use.
-const VERSION = "pagard-v49";
+const VERSION = "pagard-v50";
 const SHELL = [
-  "./", "index.html", "styles.css", "js/app.js", "js/i18n.js", "js/jalali.js",
+  "./", "index.html", "styles.css", "js/app.js?v=50", "js/i18n.js", "js/jalali.js",
   "manifest.webmanifest", "icons/favicon.svg", "icons/apple-touch-icon.png",
   "icons/pagard-mark.svg", "icons/pagard-mark-light.svg",
   "icons/pagard-logo-fa.svg", "icons/pagard-logo-fa-light.svg",
   "icons/pagard-logo-en.svg", "icons/pagard-logo-en-light.svg",
   "fonts/estedad-arabic-wght-normal.woff2", "fonts/estedad-latin-wght-normal.woff2", "fonts/estedad-latin-ext-wght-normal.woff2",
   "data/app-data.json", "media/map-tehran.jpg",
-  "media/tmoca.jpg", "media/artists-house.jpg", "media/niavaran.jpg",
+  "media/tmoca.jpg", "media/artists-house.jpg", "media/niavaran.jpg", "media/area-karimkhan.jpg",
 ];
 
 self.addEventListener("install", (e) => {
