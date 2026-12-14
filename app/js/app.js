@@ -515,7 +515,8 @@ function sheetView() {
 }
 
 function eventView(id) {
-  const e = state.data.events.find((x) => x.id === id);
+  const resolved = state.data.event_aliases?.[id] || id;
+  const e = state.data.events.find((x) => x.id === resolved);
   if (!e) return `${backBar("#/", t("navHome"))}<div class="page"><div class="empty"><p>${t("tabEmpty")}</p></div></div>`;
   const s = status(e);
   const isSaved = state.saved.has(e.id);
@@ -636,7 +637,7 @@ function galleryView(id) {
       ${g.geo ? `<button class="mini-map rise" data-act="map-focus" data-id="${g.id}" aria-label="${t("onMap")}">${mapCrop(g.geo, "", 0.8)}
         <span class="mini-map-cap"><span class="tag ${g.geo.precision === "exact" ? "good" : g.geo.precision === "area" ? "warn" : ""}">${t("prec_" + g.geo.precision)}</span><span>${t("onMap")}</span></span></button>` : ""}
       ${addr || g.website || visit ? `<div class="group">
-        ${visit ? `<div class="cell static info-row"><div class="info-label">${t("visitInfo")}</div><div class="info-value">${esc(visit)}${g.visit_checked ? `<div class="faint small">${t("visitChecked", { date: jDate(g.visit_checked, { year: true }) })}</div>` : ""}</div></div>` : ""}
+        ${visit ? `<div class="cell static info-row"><div class="info-label">${t("visitInfo")}</div><div class="info-value">${esc(D(visit))}${g.visit_checked ? `<div class="faint small">${t("visitChecked", { date: jDate(g.visit_checked, { year: true }) })}</div>` : ""}</div></div>` : ""}
         ${addr ? `<div class="cell static info-row"><div class="info-label">${t("address")}</div><div class="info-value">${ltr(addr)}${latinNote(addr)}<div class="mini-actions">
           <button class="btn tinted small" data-act="copy" data-text="${esc(addr)}">${t("copyAddr")}</button>
           <a class="btn tinted small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(addr + ", Tehran")}">${t("openMap")}</a></div></div></div>` : ""}
@@ -1584,6 +1585,16 @@ async function start() {
   } catch {
     document.getElementById("app").innerHTML = `<main class="page"><div class="empty"><h2>${t("loadFailTitle")}</h2><p>${t("loadFailBody")}</p><button class="btn primary" data-act="reload">${t("retry")}</button></div></main>`;
     return;
+  }
+  for (const [alias, id] of Object.entries(state.data.event_aliases || {})) {
+    if (state.saved.delete(alias)) {
+      state.saved.add(id);
+      store("pagard.saved", [...state.saved]);
+    }
+    if (state.remind.delete("event:" + alias)) {
+      state.remind.add("event:" + id);
+      store("pagard.remind", [...state.remind]);
+    }
   }
   if (state.tab !== "all" && !state.data.domains.some((d) => d.slug === state.tab)) state.tab = state.data.domains[0].slug;
   render();

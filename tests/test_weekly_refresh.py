@@ -44,8 +44,15 @@ class WeeklyRefreshTests(unittest.TestCase):
         merge_automatic(items, [{"record": fresh, "dedupe_key": "new", "corroborations": 0}])
         self.assertEqual(len(items), 1)
         self.assertEqual(items[0]["dedupe_key"], "existing")
+        self.assertEqual(items[0]["alias_keys"], ["new"])
         self.assertEqual(base["ends_at"], fresh["ends_at"])
         self.assertEqual(base["also_sources"], [fresh["source_url"]])
+
+    def test_persian_ezafe_spellings_match(self):
+        from run import comparable
+
+        self.assertEqual(comparable("تونالیتهٔ مشت"), comparable("تونالیته‌ی مشت"))
+        self.assertNotEqual(comparable("ماهی آزاد"), comparable("ماه آزاد"))
 
     def test_nominal_schedule_does_not_invent_invalid_hours(self):
         self.assertEqual(published_hours("همه روزه از ساعت ۱۰ صبح تا ۱۸ عصر"), ("10:00", "18:00"))

@@ -103,7 +103,10 @@ def validate(doc, previous):
         raise ValueError("The export contains duplicate IDs")
     if not {p["id"] for p in previous["galleries"] if p["kind"] == "museum"} <= place_ids:
         raise ValueError("The export lost a museum")
-    if not {e["id"] for e in previous["events"]} <= event_ids:
+    aliases = doc.get("event_aliases", {})
+    if not set(aliases.values()) <= event_ids:
+        raise ValueError("An event alias has no destination")
+    if not {e["id"] for e in previous["events"]} <= event_ids | set(aliases):
         raise ValueError("The export changed existing event IDs")
     previous_dates = {e["id"]: (e["starts_at"], e["ends_at"]) for e in previous["events"]}
     for event in doc["events"]:
@@ -154,7 +157,8 @@ def validate_snapshot(snapshot):
 
 
 def restore(now):
-    request = Request(LIVE_SNAPSHOT, headers={"Accept": "application/json", "Cache-Control": "no-cache"})
+    request = Request(f"{LIVE_SNAPSHOT}?v={now:%Y%m%d%H%M}",
+                      headers={"Accept": "application/json", "Cache-Control": "no-cache"})
     try:
         with build_opener(SameSiteRedirects()).open(request, timeout=20) as response:
             data = response.read(SNAPSHOT_LIMIT + 1)
@@ -167,6 +171,9 @@ def restore(now):
         raise ValueError("The published snapshot exceeds the size limit")
     snapshot = json.loads(data)
     validate_snapshot(snapshot)
+    # Older snapshots could contain derived images from the public export.
+    for place in snapshot["data"][PLACES]["places"]:
+        place.pop("image", None)
     render_and_save(snapshot["data"], snapshot["generated_at"], now)
 
 

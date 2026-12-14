@@ -26,6 +26,8 @@ def source_key(url):
 
 def comparable(value):
     value = "".join(c for c in unicodedata.normalize("NFC", value or "") if not unicodedata.combining(c))
+    # هٔ and ه‌ی are two spellings of the same Persian ezafe.
+    value = re.sub(r"(?<=ه)‌ی(?=\W|$)", "", value)
     return quality.key_text(to_ascii_digits(value)).replace(" ", "")
 
 
@@ -55,10 +57,13 @@ def merge_automatic(items, automated):
             items.append(incoming)
             continue
         record = match["record"]
+        if incoming["dedupe_key"] != match["dedupe_key"]:
+            match.setdefault("alias_keys", []).append(incoming["dedupe_key"])
         same_source = source == source_key(record["source_url"])
         if not same_source and fresh["source_url"] not in record["also_sources"]:
             record["also_sources"].append(fresh["source_url"])
-        if fresh["source_tier"] == 1 or (same_source and not match["corroborations"]):
+        if ((fresh["source_tier"] == 1 or (same_source and not match["corroborations"]))
+                and (not record["starts_at"] or fresh["ends_at"] >= record["starts_at"])):
             record["ends_at"] = fresh["ends_at"]
         for field in ("starts_at", "venue_address", "daily_hours", "participants"):
             if not record[field] and fresh.get(field):

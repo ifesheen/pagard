@@ -115,9 +115,10 @@ def merge_places(galleries, overrides=None):
         for p in (source if source is not None else load(name))["places"]:
             known = by_id.get(p["id"]) or have.get(key_text(p["name_fa"]))
             if known is None:
-                galleries.append(p)
-                have[key_text(p["name_fa"])] = p
-                by_id[p["id"]] = p
+                entry = dict(p)
+                galleries.append(entry)
+                have[key_text(p["name_fa"])] = entry
+                by_id[p["id"]] = entry
             elif p.get("geo") and p["geo"]["precision"] == "exact":
                 known["geo"] = p["geo"]
                 known.pop("name_fa_guess", None)
@@ -150,9 +151,12 @@ def gallery_for(venue, by_en, by_fa, by_id):
 def build_document(overrides=None):
     overrides = overrides or {}
     events_by_id = {}
+    event_aliases = {}
     for item in overrides["events.json"] if "events.json" in overrides else load("events.json"):
         event = public_event(item)
         events_by_id.setdefault(event["id"], event)
+        for key in item.get("alias_keys", []):
+            event_aliases[event_id({"dedupe_key": key})] = event["id"]
     events = list(events_by_id.values())
     with open(os.path.join(ROOT, "app", "media", "credits.json"), encoding="utf-8") as f:
         credits = json.load(f)
@@ -208,6 +212,7 @@ def build_document(overrides=None):
         "domains": taxonomy["domains"],
         "disciplines": taxonomy["disciplines"],
         "events": events,
+        "event_aliases": {alias: target for alias, target in event_aliases.items() if alias not in events_by_id},
         "galleries": galleries,
         "news": news,
         "opportunities": opportunities,
