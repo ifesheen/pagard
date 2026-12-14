@@ -12,6 +12,10 @@ on:
         description: Refresh public data before deploying
         type: boolean
         default: true
+      museums_only:
+        description: Limit a manual data refresh to museum visitor information
+        type: boolean
+        default: false
 
 permissions: {}
 
@@ -34,8 +38,11 @@ jobs:
       - name: Restore the last published data
         run: python3 -B -u agent/weekly_refresh.py --restore
       - name: Fetch and validate public data
-        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh_data)
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh_data && !inputs.museums_only)
         run: python3 -B -u agent/weekly_refresh.py
+      - name: Fetch and validate museum information
+        if: github.event_name == 'workflow_dispatch' && inputs.refresh_data && inputs.museums_only
+        run: python3 -B -u agent/weekly_refresh.py --museums-only
       - name: Test
         run: |
           python3 -B -m unittest discover -s tests

@@ -9,11 +9,11 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import urllib.robotparser
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 
 from build_experiences import category
 from build_week import area_from_address, is_tehran, place_id_gi
-from jalali import date_to_jalali, parse_persian_date, to_ascii_digits
+from jalali import TEHRAN, date_to_jalali, jalali_to_date, parse_persian_date, to_ascii_digits
 from quality import key_text
 from scrape_galleryinfo import parse_event, text_lines
 from scrape_tiwall import parse_show
@@ -25,6 +25,7 @@ GUSAN = "https://gusanarthouse.com/exhibitions/"
 TMOCA = "https://tmoca.com/"
 NATIONAL_MUSEUM = "https://www.irannationalmuseum.ir/fa/"
 NIAVARAN = "https://niavaranmu.ir/"
+HERITAGE_NEWS = "https://www.chtn.ir/"
 
 
 def hostname(url):
@@ -315,7 +316,7 @@ def tmoca_visit(today):
             "visit_note_en": f"The museum publishes daily hours of {start}–{end}. See its website for closures."}
 
 
-def national_visit(today):
+def national_site_visit(today):
     site = PublicSite(NATIONAL_MUSEUM)
     lines = text_lines(site.get(NATIONAL_MUSEUM))
     i = next(i for i, line in enumerate(lines) if line.startswith("ساعات بازدید"))
@@ -329,8 +330,8 @@ def national_visit(today):
             "visit_note_en": f"The museum publishes hours of {a}–{b} Saturday to Wednesday and {c}–{d} Thursday and Friday. Confirm access with the museum."}
 
 
-def niavaran_visit(today):
-    page = PublicSite(NIAVARAN).get(NIAVARAN)
+def niavaran_site_visit(today, url):
+    page = PublicSite(NIAVARAN).get(url)
     for href, block in re.findall(r"<a\s+href=['\"](/detail/\d+)['\"][^>]*>(.*?)</a>", page, re.S):
         line = " ".join(text_lines(block))
         if re.search(r"موزه\s*های این مجموعه\s+تا اطلاع ثانوی\s+تعطیل", line):
@@ -338,3 +339,89 @@ def niavaran_visit(today):
                     "visit_note_fa": "طبق اطلاعیهٔ رسمی، کاخ‌موزه‌های نیاوران تا اطلاع بعدی تعطیل‌اند.",
                     "visit_note_en": "The official notice says the Niavaran palace museums are closed until further notice."}
     raise ValueError("No current, explicit visitor notice. Kept the previous dated information.")
+
+
+def heritage_visit(today, tag, subject, name_en):
+    """Read recent, venue-wide visitor notices from the Ministry's news site."""
+    tag_url = HERITAGE_NEWS + "tag/" + urllib.parse.quote(tag)
+    site = PublicSite(HERITAGE_NEWS)
+    tag_page = site.get(tag_url)
+    candidates = {}
+    for href, heading in re.findall(r'<h3\b[^>]*>\s*<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>',
+                                    tag_page, re.S):
+        article = re.fullmatch(r"/news/(\d{4})(\d{2})(\d{2})\d+/(?:[^/?#]+)", href)
+        if not article or not re.search(r"بازدید|بازگشایی|تعطیل", " ".join(text_lines(heading))):
+            continue
+        day = jalali_to_date(*(int(part) for part in article.groups()))
+        if timedelta(0) <= today - day <= timedelta(days=45):
+            candidates[href] = day
+    for href in sorted(candidates, key=candidates.get, reverse=True)[:8]:
+        url = urllib.parse.urljoin(HERITAGE_NEWS, urllib.parse.quote(href, safe="/%"))
+        try:
+            page = site.get(url)
+            published = re.search(r'<meta\b[^>]*property="article:published_time"[^>]*content="([^"]+)"', page)
+            if not published:
+                continue
+            timestamp = datetime.fromisoformat(published[1].replace("Z", "+00:00"))
+            if not timestamp.tzinfo or not timedelta(0) <= today - timestamp.astimezone(TEHRAN).date() <= timedelta(days=45):
+                continue
+            note = heritage_visit_note(page, subject, name_en)
+        except (OSError, ValueError):
+            continue
+        if note:
+            fa, en = note
+            return {"source": url, "visit_checked": today.isoformat(), "visit_note_fa": fa, "visit_note_en": en}
+    raise ValueError(f"No recent visitor notice for {tag} at {tag_url}")
+
+
+def heritage_visit_note(page, subject, name_en):
+    heading = re.search(r"<h1\b[^>]*>(.*?)</h1>", page, re.S)
+    body = re.search(r'<div\b[^>]*itemprop="articleBody"[^>]*>(.*?)</div>', page, re.S)
+    paragraphs = re.findall(r"<p\b[^>]*>(.*?)</p>", body[1], re.S) if body else []
+    for block in ([heading[1]] if heading else []) + paragraphs:
+        line = to_ascii_digits(" ".join(" ".join(text_lines(block)).replace("‌", " ").split()))
+        if re.fullmatch(rf"{subject} تا اطلاع ثانوی تعطیل (?:است|شد|شده است)[.!؟]?", line):
+            return ("طبق اطلاعیهٔ میراث‌آریا، بازدید عمومی تا اطلاع بعدی امکان‌پذیر نیست.",
+                    f"The Ministry's news outlet reports that {name_en} is closed to the public until further notice.")
+        if re.fullmatch(rf"{subject} برای بازدید عموم(?:ی)? بازگشایی شد[.!؟]?", line):
+            return ("میراث‌آریا بازگشایی برای بازدید عموم را اعلام کرده است. ساعت را از موزه بپرسید.",
+                    f"The Ministry's news outlet reports that {name_en} has reopened to the public. Confirm hours with the museum.")
+        hours = re.fullmatch(
+            rf"(?:ساعت|ساعات) بازدید (?:از )?{subject}[\s:،]+همه روزه از ساعت "
+            r"((?:[01]?\d|2[0-3])(?::[0-5]\d)? تا (?:[01]?\d|2[0-3])(?::[0-5]\d)?)(?: است)?[.!؟]?", line)
+        if hours:
+            start, end = published_hours(hours[1])
+            return (f"ساعت بازدید اعلام‌شده در میراث‌آریا هر روز {start} تا {end} است.",
+                    f"The Ministry's news outlet publishes daily hours of {start}–{end} for {name_en}.")
+    return None
+
+
+def first_visit(today, *sources):
+    failures = []
+    for source in sources:
+        try:
+            return source(today)
+        except (OSError, ValueError, TypeError, KeyError, IndexError, StopIteration) as error:
+            failures.append(str(error))
+    raise ValueError("; ".join(failures))
+
+
+def national_visit(today):
+    return first_visit(
+        today,
+        national_site_visit,
+        lambda day: heritage_visit(day, "موزه ملی ایران", r"موزه(?:ٔ| ی)? ملی ایران", "the National Museum of Iran"),
+    )
+
+
+def niavaran_visit(today):
+    return first_visit(
+        today,
+        lambda day: niavaran_site_visit(day, NIAVARAN + "cat/158"),
+        lambda day: niavaran_site_visit(day, NIAVARAN),
+        lambda day: heritage_visit(
+            day, "مجموعه فرهنگی تاریخی نیاوران",
+            r"(?:کاخ موزه های (?:مجموعه )?|مجموعه (?:فرهنگی[ \-ـ]+تاریخی |کاخ ))نیاوران",
+            "the Niavaran palace complex",
+        ),
+    )

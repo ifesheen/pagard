@@ -2,12 +2,14 @@ import sys
 import unittest
 from datetime import date
 from pathlib import Path
+from urllib.error import HTTPError
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "agent"))
 from run import merge_automatic
 from weekly_refresh import combine, validate_snapshot
-from weekly_sources import calendar_window, niavaran_visit, published_hours, tiwall_cards
+from weekly_sources import HERITAGE_NEWS, NATIONAL_MUSEUM, NIAVARAN
+from weekly_sources import calendar_window, national_visit, niavaran_visit, published_hours, tiwall_cards
 
 
 class WeeklyRefreshTests(unittest.TestCase):
@@ -70,6 +72,52 @@ class WeeklyRefreshTests(unittest.TestCase):
             site.return_value.get.return_value = '<a href="/detail/3969">خبر جدید موزه</a>'
             with self.assertRaises(ValueError):
                 niavaran_visit(date(2026, 12, 13))
+
+    def test_national_museum_uses_fresh_ministry_notice_when_its_site_is_blocked(self):
+        article = HERITAGE_NEWS + "news/1405092301234/visitor-hours"
+        listing = '<h3><a href="/news/1405092301234/visitor-hours">ساعت بازدید موزه ملی ایران</a></h3>'
+        notice = (
+            '<meta property="article:published_time" content="2026-12-14T05:10:00Z">'
+            '<h1>ساعت بازدید موزه ملی ایران</h1>'
+            '<div class="item-text" itemprop="articleBody">'
+            '<p>ساعات بازدید از موزهٔ ملی ایران همه‌روزه از ساعت ۹ تا ۱۷ است.</p></div>'
+        )
+        with patch("weekly_sources.PublicSite") as site:
+            site.side_effect = lambda url: self.fail_national_site(url, site.return_value)
+            site.return_value.get.side_effect = lambda url: notice if url == article else listing
+            result = national_visit(date(2026, 12, 14))
+            self.assertEqual(result["source"], article)
+            self.assertIn("09:00 تا 17:00", result["visit_note_fa"])
+            notice = notice.replace("2026-12-14", "2026-10-14")
+            with self.assertRaises(ValueError):
+                national_visit(date(2026, 12, 14))
+
+    @staticmethod
+    def fail_national_site(url, alternative):
+        if url == NATIONAL_MUSEUM:
+            raise HTTPError(url, 403, "Forbidden", {}, None)
+        return alternative
+
+    def test_ministry_announcement_does_not_apply_to_the_entire_niavaran_complex(self):
+        article = HERITAGE_NEWS + "news/1405092301234/visitor-notice"
+        listing = '<h3><a href="/news/1405092301234/visitor-notice">تعطیلی بخشی از نیاوران</a></h3>'
+        notice = (
+            '<meta property="article:published_time" content="2026-12-14T05:10:00Z">'
+            '<h1>موزه کتابخانه اختصاصی نیاوران تا اطلاع ثانوی تعطیل شد.</h1>'
+        )
+        with patch("weekly_sources.PublicSite") as site:
+            def read(url):
+                if url.startswith(NIAVARAN):
+                    raise TimeoutError("Niavaran is temporarily unavailable")
+                return notice if url == article else listing
+
+            site.return_value.get.side_effect = read
+            with self.assertRaises(ValueError):
+                niavaran_visit(date(2026, 12, 14))
+            notice = notice.replace("موزه کتابخانه اختصاصی نیاوران", "کاخ‌موزه‌های مجموعه نیاوران")
+            result = niavaran_visit(date(2026, 12, 14))
+            self.assertEqual(result["source"], article)
+            self.assertIn("تا اطلاع بعدی", result["visit_note_fa"])
 
     def test_dated_programme_and_tiwall_card_filter(self):
         today = date(2026, 12, 13)

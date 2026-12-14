@@ -71,13 +71,14 @@ def combine(data, new_places, new_visits, today):
     ]
 
 
-def collect(today, limit):
-    original = load("galleries.json", {})["galleries"]
-    catalog = {key_text(row["name_fa"]): row for row in export_app.merge_places(original)}
+def collect(today, limit, *, museums_only=False):
     events, places, visits = [], [], {}
     with ThreadPoolExecutor(max_workers=7) as workers:
-        requests = [(name, False, workers.submit(fn, today, catalog, limit)) for name, fn in EVENT_SOURCES.items()]
-        requests += [(pid, True, workers.submit(fn, today)) for pid, fn in MUSEUM_SOURCES.items()]
+        requests = [(pid, True, workers.submit(fn, today)) for pid, fn in MUSEUM_SOURCES.items()]
+        if not museums_only:
+            original = load("galleries.json", {})["galleries"]
+            catalog = {key_text(row["name_fa"]): row for row in export_app.merge_places(original)}
+            requests += [(name, False, workers.submit(fn, today, catalog, limit)) for name, fn in EVENT_SOURCES.items()]
         for label, museum, future in requests:
             try:
                 result = future.result()
@@ -86,7 +87,7 @@ def collect(today, limit):
                 continue
             if museum:
                 visits[label] = result
-                print(f"{label}: visitor information verified")
+                print(f"{label}: visitor information verified from {result['source']}")
             else:
                 print(f"{label}: {len(result)} upcoming or ongoing events")
                 for event, place in result:
@@ -182,6 +183,7 @@ def main():
     parser.add_argument("--check", action="store_true", help="Fetch and report without writing data")
     parser.add_argument("--limit", type=int, help="Limit detail pages per listing in a dry run")
     parser.add_argument("--restore", action="store_true", help="Restore the last published Pages snapshot")
+    parser.add_argument("--museums-only", action="store_true", help="Only check museum visitor information")
     args = parser.parse_args()
     if args.limit is not None and (not args.check or args.limit < 1):
         parser.error("--limit requires --check and a positive value")
@@ -190,7 +192,7 @@ def main():
         restore(now)
         return
     today = now.date()
-    events, places, visits = collect(today, args.limit)
+    events, places, visits = collect(today, args.limit, museums_only=args.museums_only)
     if not events and not visits:
         raise SystemExit("No usable source data. The previous snapshot was kept.")
     if args.check:
