@@ -2,8 +2,9 @@
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime
+from datetime import datetime, timedelta
 import json
+import os
 from pathlib import Path
 from tempfile import NamedTemporaryFile, TemporaryDirectory
 from urllib.error import HTTPError
@@ -51,6 +52,10 @@ def event_key(row):
     return row["source_url"], row.get("date_start_iso") or ""
 
 
+def scheduled_week(today):
+    return (today - timedelta(days=(today.weekday() - 3) % 7)).isoformat()
+
+
 def combine(data, new_places, new_visits, today):
     existing = load(EVENTS, {"events": []})
     merged = {event_key(e): e for e in existing["events"]}
@@ -66,9 +71,12 @@ def combine(data, new_places, new_visits, today):
         old_places[row["id"]] = current
     visits = load(VISITS, {})
     visits.update(new_visits)
+    automatic = {"weekly_automatic": True, "source_url": None, "context_year": date_to_jalali(today)[0],
+                 "source_published": None, "events": list(merged.values())}
+    if "scheduled_week" in existing:
+        automatic["scheduled_week"] = existing["scheduled_week"]
     return [
-        (EVENTS, {"weekly_automatic": True, "source_url": None, "context_year": date_to_jalali(today)[0],
-                  "source_published": None, "events": list(merged.values())}),
+        (EVENTS, automatic),
         (PLACES, {"places": list(old_places.values())}),
         (VISITS, visits),
     ]
@@ -174,7 +182,7 @@ def validate_snapshot(snapshot):
 
 
 def restore(now):
-    request = Request(f"{LIVE_SNAPSHOT}?v={now:%Y%m%d%H%M}",
+    request = Request(f"{LIVE_SNAPSHOT}?v={now:%Y%m%d%H%M%S%f}",
                       headers={"Accept": "application/json", "Cache-Control": "no-cache"})
     try:
         with build_opener(SameSiteRedirects()).open(request, timeout=20) as response:
@@ -200,20 +208,34 @@ def main():
     parser.add_argument("--limit", type=int, help="Limit detail pages per listing in a dry run")
     parser.add_argument("--restore", action="store_true", help="Restore the last published Pages snapshot")
     parser.add_argument("--museums-only", action="store_true", help="Only check museum visitor information")
+    parser.add_argument("--scheduled", action="store_true", help="Skip a week already refreshed and published by a schedule")
     args = parser.parse_args()
     if args.limit is not None and (not args.check or args.limit < 1):
         parser.error("--limit requires --check and a positive value")
+    if args.scheduled and (args.check or args.restore or args.museums_only):
+        parser.error("--scheduled requires a full data refresh")
     now = datetime.now(TEHRAN)
     if args.restore:
         restore(now)
         return
     today = now.date()
+    week = scheduled_week(today)
+    if args.scheduled and load(EVENTS, {}).get("scheduled_week") == week:
+        print(f"Scheduled event data for the week of {week} was already published.")
+        if output := os.environ.get("GITHUB_OUTPUT"):
+            with open(output, "a", encoding="utf-8") as file:
+                file.write("skip_deploy=true\n")
+        return
     events, places, visits = collect(today, args.limit, museums_only=args.museums_only)
+    if args.scheduled and not events:
+        raise SystemExit("No usable event data. The next scheduled attempt can retry.")
     if not events and not visits:
         raise SystemExit("No usable source data. The previous snapshot was kept.")
     if args.check:
         return
     overrides = dict(combine(events, places, visits, today))
+    if args.scheduled:
+        overrides[EVENTS]["scheduled_week"] = week
     if all(load(name, None) == value for name, value in overrides.items()):
         print("Verified sources; no data changes.")
         return

@@ -1,19 +1,44 @@
 import sys
 import unittest
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from urllib.error import HTTPError
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "agent"))
 from run import merge_automatic
 from listing_photos import event_photo, tiwall_venue_photos
-from weekly_refresh import combine, validate_snapshot
+from weekly_refresh import EVENTS, combine, main, scheduled_week, validate_snapshot
 from weekly_sources import HERITAGE_NEWS, NATIONAL_MUSEUM, NIAVARAN
 from weekly_sources import calendar_window, national_visit, niavaran_visit, published_hours, tiwall_cards
 
 
 class WeeklyRefreshTests(unittest.TestCase):
+    def test_scheduled_week_keeps_a_delayed_friday_run_in_the_same_week(self):
+        self.assertEqual(scheduled_week(date(2026, 12, 24)), "2026-12-24")
+        self.assertEqual(scheduled_week(date(2026, 12, 25)), "2026-12-24")
+        self.assertEqual(scheduled_week(date(2026, 12, 31)), "2026-12-31")
+
+    def test_scheduled_refresh_skips_collection_and_deployment_after_success(self):
+        with TemporaryDirectory() as working:
+            output = Path(working) / "output"
+            with patch("sys.argv", ["weekly_refresh.py", "--scheduled"]), \
+                    patch.dict("os.environ", {"GITHUB_OUTPUT": str(output)}), \
+                    patch("weekly_refresh.datetime") as clock, \
+                    patch("weekly_refresh.load", return_value={"scheduled_week": "2026-12-24"}), \
+                    patch("weekly_refresh.collect") as collect:
+                clock.now.return_value = datetime.fromisoformat("2026-12-25T00:18:00+03:30")
+                main()
+            collect.assert_not_called()
+            self.assertEqual(output.read_text(), "skip_deploy=true\n")
+
+    def test_museum_refresh_preserves_the_last_scheduled_event_week(self):
+        saved = {"events": [], "scheduled_week": "2026-12-24"}
+        with patch("weekly_refresh.load", side_effect=lambda name, default: saved if name == EVENTS else default):
+            stored = dict(combine([], [], {}, date(2026, 12, 28)))
+        self.assertEqual(stored[EVENTS]["scheduled_week"], "2026-12-24")
+
     def test_gallery_info_uses_the_current_posters_image(self):
         body = ('<img id="mainimg" src="/Images/Events/Event_21732.jpg">'
                 '<img src="/Images/Events/Event_21442.jpg">')
