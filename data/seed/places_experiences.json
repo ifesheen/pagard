@@ -1,6 +1,18 @@
 {
  "places": [
   {
+   "id": "moulian",
+   "name_fa": "خانهٔ هنر مولیان",
+   "name_en": "Moulian Art House",
+   "kind": "center",
+   "area_fa": "ونک",
+   "area_en": "Vanak",
+   "address": "تهران، شیخ بهایی، خیابان اوستا، میدان ده‌ونک، خیابان شرافتی، نبش کوچه پنجم، پلاک ۱",
+   "geo": null,
+   "sources": ["https://t.me/mouliyanacademy/1730"],
+   "match": []
+  },
+  {
    "id": "tw-موزه-تصاویر-معاصر",
    "name_fa": "موزه تصاویر معاصر",
    "name_en": null,

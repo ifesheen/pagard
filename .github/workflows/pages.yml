@@ -59,6 +59,7 @@ jobs:
         run: |
           python3 -B -m unittest discover -s tests
           node tests/jalali.test.mjs
+          node tests/occasions.test.mjs
       - name: Assemble the site
         if: steps.refresh.outputs.skip_deploy != 'true'
         run: |

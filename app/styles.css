@@ -225,6 +225,25 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .sec-head h2 { font-size: var(--fs-xl); font-weight: var(--fw-bold); }
 .count { font-size: var(--fs-md); color: var(--label-2); }
 
+.occasion-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
+  gap: var(--space-8);
+}
+.occasion-yalda { --occasion-bg: var(--tone-coral-bg); --occasion-ink: var(--tone-coral-fg); }
+.occasion-christmas { --occasion-bg: var(--tone-blue-bg); --occasion-ink: var(--tone-blue-fg); }
+.occasion-nowruz { --occasion-bg: var(--tone-green-bg); --occasion-ink: var(--tone-green-fg); }
+.occasion-tile {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-12);
+  min-height: var(--tap); padding: var(--space-12) var(--space-16);
+  border-radius: var(--r-md); background: var(--occasion-bg); color: var(--occasion-ink);
+}
+.occasion-tile h3 { font-weight: var(--fw-bold); font-size: var(--fs-lg); }
+.occasion-tile span { color: var(--label-2); font-size: var(--fs-sm); }
+.occasion-tile .ico { flex: none; }
+.tag.occasion-tag { background: var(--occasion-bg); color: var(--occasion-ink); }
+a.occasion-tag { min-height: var(--tap); }
+
 /* "open now" carousel: big colourful cards that bleed to the screen edge */
 .carousel {
   display: flex; gap: var(--space-12); overflow-x: auto; scroll-snap-type: x mandatory;

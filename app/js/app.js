@@ -1,5 +1,6 @@
-import { STR, MONTHS, WEEKDAYS, digits, fmt } from "./i18n.js";
+import { STR, MONTHS, WEEKDAYS, digits, fmt } from "./i18n.js?v=51";
 import { jalaliOf, tehranWeekday, tehranMinutes, tehranClock } from "./jalali.js";
+import { OCCASIONS, eventOccasions, occasionEvents } from "./occasions.js";
 
 const DAY = 86400000;
 // Set by artifact.html when the app runs inside a hosted viewer frame: no service worker,
@@ -268,6 +269,12 @@ function flags(e) {
   return "";
 }
 
+function occasionTags(event, linked = false) {
+  return eventOccasions(event).map((slug) => linked
+    ? `<a class="tag occasion-tag occasion-${slug}" href="#/occasion/${slug}">${t("occasion_" + slug)}</a>`
+    : `<span class="tag occasion-tag occasion-${slug}">${t("occasion_" + slug)}</span>`).join("");
+}
+
 function featureCard(e, i) {
   const s = status(e);
   return `<a class="feature rise" ${stagger(i)} href="#/event/${e.id}" data-vt="${e.id}">
@@ -276,7 +283,7 @@ function featureCard(e, i) {
       <div class="eyebrow">${whenText(e, s)}</div>
       <h3 class="feature-title">${title(e)}</h3>
       <div class="sub">${venueName(e)}</div>
-      <div class="meta">${statusPill(s)}${flags(e)}</div>
+      <div class="meta">${statusPill(s)}${occasionTags(e)}${flags(e)}</div>
     </div>
   </a>`;
 }
@@ -292,7 +299,7 @@ function card(e, i = 0) {
     <div class="cell-body">
       <div class="cell-title">${title(e)}</div>
       <div class="cell-sub">${sub}</div>
-      <div class="cell-meta">${s.phase === "live" && s.openNow ? '<i class="dot"></i>' : ""}<span>${whenText(e, s)}</span>${flags(e)}${state.f.near && e._km != null ? `<span>${fmtKm(e._km)}</span>` : ""}</div>
+      <div class="cell-meta">${s.phase === "live" && s.openNow ? '<i class="dot"></i>' : ""}<span>${whenText(e, s)}</span>${occasionTags(e)}${flags(e)}${state.f.near && e._km != null ? `<span>${fmtKm(e._km)}</span>` : ""}</div>
     </div>
     ${ICON.chev}
   </a>`;
@@ -416,8 +423,34 @@ function expPages() {
     <p class="note">${t("expPagesNote")}</p></section>`;
 }
 
+function occasionSpotlight() {
+  const cards = OCCASIONS.flatMap((slug) => {
+    const { coming, past, featured } = occasionEvents(state.data.events, slug, state.now);
+    if (!featured) return [];
+    const label = coming.length
+      ? t("occasionComingCount", { n: D(coming.length) })
+      : t("occasionPastCount", { n: D(past.length) });
+    return `<a class="occasion-tile occasion-${slug}" href="#/occasion/${slug}">
+      <div><h3>${t("occasion_" + slug)}</h3><span>${label}</span></div>${ICON.chev}</a>`;
+  });
+  if (!cards.length) return "";
+  return `<section class="sec"><div class="sec-head"><h2>${t("occasions")}</h2></div>
+    <div class="occasion-grid">${cards.join("")}</div></section>`;
+}
+
+function occasionView(slug) {
+  if (!OCCASIONS.includes(slug)) return homeView();
+  const { coming, past } = occasionEvents(state.data.events, slug, state.now);
+  return `${backBar("#/", t("navHome"))}<div class="page detail">
+    <h1 class="detail-title">${t("occasion_" + slug)}</h1>
+    ${coming.length ? section("occasionComing", coming) : `<p class="note">${t("occasionEmpty")}</p>`}
+    ${section("occasionPast", past)}
+  </div>`;
+}
+
 function homeBody() {
   if (state.q.trim()) return searchResults(state.q);
+  const occasions = filtersOn() ? "" : occasionSpotlight();
   const pool = applyFilters(state.data.events.filter((e) => inTab(e, state.tab)));
   const isShop = (e) => state.tab !== "experience" && (e.type === "workshop" || e.type === "talk");
   const shop = pool.filter((e) => isShop(e) && status(e).phase !== "ended");
@@ -427,11 +460,11 @@ function homeBody() {
   if (!any && state.tab === "design" && !filtersOn()) {
     const designNews = state.data.news.filter((n) => n.kind === "design");
     const designCalls = openCalls().filter((o) => o.domain === "design" || o.design_part).slice(0, 3);
-    return `<div class="empty-swiss rise"><h2>${t("designEmptyTitle")}</h2><p>${t("designEmptyBody")}</p></div>${watchlist()}${designCalls.length ? `<section class="sec"><div class="sec-head"><h2>${t("designCalls")}</h2><a class="more" href="#/calls">${t("seeAll")}</a></div><div class="group">${designCalls.map(callCell).join("")}</div></section>` : ""}${designNews.length ? `<section class="sec"><div class="sec-head"><h2>${t("kind_design")}</h2><a class="more" href="#/news?kind=design">${t("designEmptyCta")}</a></div><div class="news-list">${designNews.map((n, i) => newsCard(n, i)).join("")}</div></section>` : ""}`;
+    return occasions + `<div class="empty-swiss rise"><h2>${t("designEmptyTitle")}</h2><p>${t("designEmptyBody")}</p></div>${watchlist()}${designCalls.length ? `<section class="sec"><div class="sec-head"><h2>${t("designCalls")}</h2><a class="more" href="#/calls">${t("seeAll")}</a></div><div class="group">${designCalls.map(callCell).join("")}</div></section>` : ""}${designNews.length ? `<section class="sec"><div class="sec-head"><h2>${t("kind_design")}</h2><a class="more" href="#/news?kind=design">${t("designEmptyCta")}</a></div><div class="news-list">${designNews.map((n, i) => newsCard(n, i)).join("")}</div></section>` : ""}`;
   }
-  if (!any) return `<div class="empty"><p>${t("tabEmpty")}</p></div>${expPages()}`;
-  if (state.tab === "experience") return expBody(pool) + expPages();
-  return section("workshops", shop) + section("secOpenNow", s.open, true) + section("secEnding", s.ending) + section("secRunning", s.running)
+  if (!any) return occasions + `<div class="empty"><p>${t("tabEmpty")}</p></div>${expPages()}`;
+  if (state.tab === "experience") return occasions + expBody(pool) + expPages();
+  return occasions + section("workshops", shop) + section("secOpenNow", s.open, true) + section("secEnding", s.ending) + section("secRunning", s.running)
     + section("secSoon", s.soon) + (state.tab === "design" ? watchlist() : "") + expPages();
 }
 
@@ -557,7 +590,7 @@ function eventView(id) {
       <div class="hero-cover" data-parallax style="view-transition-name: hero-${e.id}">${eventPicture(e, "cover", true)}${s.phase === "live" ? `<div class="hero-pill">${statusPill(s)}</div>` : ""}</div>
       ${photoCredit(e.image)}
       <div class="detail-head rise" ${stagger(1)}>
-        <div class="tags">${disc}${flags(e)}</div>
+        <div class="tags">${occasionTags(e, true)}${disc}${flags(e)}</div>
         <h1 class="detail-title">${title(e)}</h1>
         <p class="detail-venue">${g ? `<a class="link-text" href="#/gallery/${g.id}">${name(g)}</a>` : venueName(e)}</p>
         ${about ? `<p class="about-text">${esc(about)}</p><p class="faint small">${t("aboutByUs")}</p>` : ""}
@@ -1213,6 +1246,7 @@ function render() {
   html.dir = state.lang === "fa" ? "rtl" : "ltr";
   let view;
   if (path.startsWith("/event/")) view = eventView(path.split("/")[2]);
+  else if (path.startsWith("/occasion/")) view = occasionView(path.split("/")[2]);
   else if (path.startsWith("/gallery/")) view = galleryView(path.split("/")[2]);
   else if (path === "/galleries") view = galleriesView();
   else if (path.startsWith("/news/")) view = newsItemView(path.split("/")[2]);

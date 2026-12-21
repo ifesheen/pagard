@@ -1,7 +1,7 @@
 // App shell and data are cached for offline use.
-const VERSION = "pagard-v50";
+const VERSION = "pagard-v51";
 const SHELL = [
-  "./", "index.html", "styles.css", "js/app.js?v=50", "js/i18n.js", "js/jalali.js",
+  "./", "index.html", "styles.css?v=51", "js/app.js?v=51", "js/i18n.js?v=51", "js/jalali.js", "js/occasions.js",
   "manifest.webmanifest", "icons/favicon.svg", "icons/apple-touch-icon.png",
   "icons/pagard-mark.svg", "icons/pagard-mark-light.svg",
   "icons/pagard-logo-fa.svg", "icons/pagard-logo-fa-light.svg",
