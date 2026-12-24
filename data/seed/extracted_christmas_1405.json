@@ -1,0 +1,70 @@
+{
+ "source_url": null,
+ "source_published": null,
+ "context_year": 1405,
+ "events": [
+  {
+   "title_fa": "دورهمی کریسمس در خانه دی",
+   "title_en": "Christmas gathering at Dey House",
+   "type": "other",
+   "domain_hint": "experience",
+   "venue_name_fa": "خانه دی",
+   "venue_name_en": "Dey House",
+   "venue_address": "تهران، خیابان سنایی، کوچه فریدون نژادکی، پلاک ۳",
+   "date_start_iso": "2026-12-22",
+   "date_end_iso": "2026-12-25",
+   "source_url": "https://davvvat.ir/event/10dfbaddac/دورهمی-کریسمس-در-خانه-دی",
+   "also_sources": ["https://www.deyhouse.com/about"],
+   "source_tier": 2
+  },
+  {
+   "title_fa": "نمایش «تنها در خانه» و دورهمی کریسمس نورلند",
+   "title_en": "Home Alone and a Christmas gathering by Neverland",
+   "type": "other",
+   "domain_hint": "experience",
+   "organizer": "نورلند",
+   "venue_address": "تهران، محدودهٔ نیاوران",
+   "date_start_iso": "2026-12-25",
+   "date_end_iso": "2026-12-25",
+   "start_time": "12:20",
+   "hours": "12:20 تا 15:00",
+   "price": "paid",
+   "source_url": "https://t.me/welcometoneverland13/965",
+   "source_tier": 1,
+   "about_fa": "برنامه شامل نمایش فیلم «تنها در خانه» و دورهمی شنیدن موسیقی کریسمس است. نشانی دقیق و ظرفیت را از برگزارکننده بپرسید.",
+   "about_en": "The program includes a screening of Home Alone and a Christmas listening party. Ask the organizer for the exact venue and availability."
+  },
+  {
+   "title_fa": "ساخت کلبهٔ زنجبیلی کریسمس",
+   "title_en": "Christmas gingerbread house workshop",
+   "type": "workshop",
+   "domain_hint": "experience",
+   "organizer": "تهران ایونت",
+   "venue_address": "تهران، محدودهٔ خیابان سنایی",
+   "date_start_iso": "2026-12-25",
+   "date_end_iso": "2026-12-25",
+   "start_time": "19:00",
+   "hours": "19:00 تا 21:00",
+   "source_url": "https://t.me/tehrangrd/7895",
+   "also_sources": ["https://t.me/tehrangrd/7928"],
+   "source_tier": 1,
+   "about_fa": "کارگاه ساخت و تزئین کلبهٔ زنجبیلی. برگزارکننده اعلام کرده ظرفیت سانس جمعه ساعت ۱۹ تکمیل شده است.",
+   "about_en": "A workshop to assemble and decorate a gingerbread house. The organizer announced that the Friday 19:00 session is sold out."
+  },
+  {
+   "title_fa": "تزئین کوکی و انیمیشن کریسمسی",
+   "title_en": "Christmas cookie decorating and animation",
+   "type": "workshop",
+   "domain_hint": "experience",
+   "organizer": "تهران ایونت",
+   "venue_address": "تهران، محدودهٔ خیابان سنایی",
+   "date_start_iso": "2026-12-24",
+   "date_end_iso": "2026-12-24",
+   "start_time": "15:30",
+   "hours": "15:30 تا 17:30",
+   "source_url": "https://t.me/tehrangrd/7901",
+   "also_sources": ["https://t.me/tehrangrd/7903"],
+   "source_tier": 1
+  }
+ ]
+}

@@ -1,6 +1,18 @@
 {
  "places": [
   {
+   "id": "dey-house",
+   "name_fa": "خانه دی",
+   "name_en": "Dey House",
+   "kind": "center",
+   "area_fa": "سنایی",
+   "area_en": "Sanayi",
+   "address": "تهران، خیابان سنایی، کوچه فریدون نژادکی، پلاک ۳",
+   "geo": null,
+   "sources": ["https://www.deyhouse.com/about"],
+   "match": []
+  },
+  {
    "id": "moulian",
    "name_fa": "خانهٔ هنر مولیان",
    "name_en": "Moulian Art House",

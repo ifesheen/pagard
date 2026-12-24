@@ -12,6 +12,11 @@ HOSTS = {
     "gusanarthouse.com": "خانهٔ هنر گوسان",
     "tmoca.com": "موزهٔ هنرهای معاصر تهران",
     "espinashotels.com": "هتل اسپیناس پالاس",
+    "deyhouse.com": "خانه دی",
+}
+TELEGRAM_ORGANIZERS = {
+    "tehrangrd": "تهران ایونت",
+    "welcometoneverland13": "نورلند",
 }
 LABELS = {
     "event": ("تصویر منتشرشده برای رویداد", "Image published for this event"),
@@ -36,12 +41,20 @@ def remote_photo(src, page, kind):
         path = urlsplit(src).path
     except ValueError:
         return None
-    if (origin not in HOSTS or kind not in LABELS or
-            host not in ({origin, "zbcdn.cloud"} if origin == "tiwall.com" else {origin}) or
-            not IMAGE_PATH.search(path)):
+    if kind not in LABELS or not IMAGE_PATH.search(path):
+        return None
+    credit = HOSTS.get(origin)
+    if origin == "t.me":
+        post = re.fullmatch(r"/([a-z0-9_]+)/\d+/?", urlsplit(page).path, re.I)
+        if kind != "event" or not post or not re.fullmatch(r"cdn\d+\.telesco\.pe", host) or not path.startswith("/file/"):
+            return None
+        credit = TELEGRAM_ORGANIZERS.get(post[1].lower())
+    elif host not in ({origin, "zbcdn.cloud"} if origin == "tiwall.com" else {origin}):
+        return None
+    if not credit:
         return None
     fa, en = LABELS[kind]
-    return {"src": src, "page": page, "kind": kind, "credit": f"{HOSTS[origin]} ({origin})",
+    return {"src": src, "page": page, "kind": kind, "credit": f"{credit} ({origin})",
             "label_fa": fa, "label_en": en}
 
 

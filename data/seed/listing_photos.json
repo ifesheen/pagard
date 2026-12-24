@@ -536,6 +536,30 @@
    "page": "https://gusanarthouse.com/exhibitions/parizadegan/",
    "src": "https://gusanarthouse.com/assets/img/exhibitions/parizadegan/poster-720.jpg?v=1796206170"
   },
+  "https://t.me/tehrangrd/7895": {
+   "credit": "تهران ایونت (t.me)",
+   "kind": "event",
+   "label_en": "Image published for this event",
+   "label_fa": "تصویر منتشرشده برای رویداد",
+   "page": "https://t.me/tehrangrd/7895",
+   "src": "https://cdn4.telesco.pe/file/kI3Ny2duEZg2sGNbGSXlsq6L-wZPuPoaefMC7ihiq0eW97jMEBh_A-4J2XPsvFdCde_T9J29ZCS1fi3fRAFwjzEXnoZgM0-aUkJ790pvtgEfQyYqbyA8a1eMfkIWKtENRuyzfsOwOQoQwdp7V6yiIjDmHCiiftZeOcpUa6t44Jv21AV0vywxYajoJVIyVnu85Sm4jUUo1SSMmdqQmo1apWQmNQ3xahRnbijt5VN2lcDWarP7IFtEN0P8kYkz5MqqPCBmi7E532VnBQCpoe6tnF5mpu-xyydkDDgOnxChessebSNOgG7nXX7bB0KX5YEUrmObi63jSiJZcMtJfR-hjw.jpg"
+  },
+  "https://t.me/tehrangrd/7901": {
+   "credit": "تهران ایونت (t.me)",
+   "kind": "event",
+   "label_en": "Image published for this event",
+   "label_fa": "تصویر منتشرشده برای رویداد",
+   "page": "https://t.me/tehrangrd/7901",
+   "src": "https://cdn4.telesco.pe/file/r2poNljn780XiRY_dR_NuaLYzGlqPlvH0H_QcuB04kOUdpYR5B6-VUNYUm8CIceGQsrLS2NXQqvQC5bWdUdj56MzXqdS0GQmN9X_J5-4qUOkozy9iCrcKUx9nkOBo-wNWhAU_xleSaUUC7OX6okYkoR-yXh1BRqybp1nwkKGitNlfwHmCXDzEx76utTnZxiduR_4D2VQC4RFQt2cNL56QeJJbAdIk1jom3kqMLAqrE_90S65HkClPPOZVIFkj8mm4gydcAvJo2PfiWav8TxG0sXqjlibV2OylrDYJYfQSKyzIDVQtnrjotBdJm-IBWaX7EvV9oH78FG8bR8xYpUPKA.jpg"
+  },
+  "https://t.me/welcometoneverland13/965": {
+   "credit": "نورلند (t.me)",
+   "kind": "event",
+   "label_en": "Image published for this event",
+   "label_fa": "تصویر منتشرشده برای رویداد",
+   "page": "https://t.me/welcometoneverland13/965",
+   "src": "https://cdn4.telesco.pe/file/kWDJN7GFV0bHKZS03GgUFsSqGbaeXhDuVM7ITwfITkAZow6dehgQx-8YMHKmZ-TQp0cDAFa4lAS86vXFP9_N23CresxiYmfGDsnW_1ayMUEgCkKjfbkWGh9XDLzSK5WVNtHYJ6zlqvORDlTlqnf2TBcG2ozFgPUxtuQKqzJG6CMBfpC2peI-6m_eO92aAVsGmPrNVGdCRVk3g138z5yyaCW3g4aw1hOXZkJViNZu4a5EMaFwLiymM_-FuvjTQHfoL6N_4Q5tL-lQKpO_mgOq-eQbz1ZUbw-KCtJKed9cNeTxFOVz_rIZdfL_L1HXTK3J1PpvfrsX-KPT4J6hvF4fFg.jpg"
+  },
   "https://tmoca.com/exhibitions/current/%d9%86%d9%85%d8%a7%db%8c%d8%b4%da%af%d8%a7%d9%87-%d8%ac%d8%b3%d8%aa%d9%88%d8%ac%d9%88%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%aa%d9%85%d8%af%db%8c%d8%af-%d8%b4%d8%af/": {
    "credit": "موزهٔ هنرهای معاصر تهران (tmoca.com)",
    "kind": "event",
@@ -1761,6 +1785,14 @@
    "label_fa": "تصویر معرفی مکان",
    "page": "https://galleryinfo.ir/Gallery/fa/938",
    "src": "https://galleryinfo.ir/Images/Galleries/Gallery_938.jpg"
+  },
+  "dey-house": {
+   "credit": "خانه دی (deyhouse.com)",
+   "kind": "venue",
+   "label_en": "Venue photograph",
+   "label_fa": "عکس محل برگزاری",
+   "page": "https://www.deyhouse.com/about",
+   "src": "https://www.deyhouse.com/images/about/about-main.jpg"
   },
   "gi-1003": {
    "credit": "گالری‌اینفو (galleryinfo.ir)",
