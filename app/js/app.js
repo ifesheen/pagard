@@ -1,6 +1,6 @@
-import { STR, MONTHS, WEEKDAYS, digits, fmt } from "./i18n.js?v=52";
+import { STR, MONTHS, WEEKDAYS, digits, fmt } from "./i18n.js?v=53";
 import { jalaliOf, tehranWeekday, tehranMinutes, tehranClock } from "./jalali.js";
-import { OCCASIONS, eventOccasions, occasionEvents } from "./occasions.js?v=52";
+import { OCCASIONS, eventOccasions, occasionEvents } from "./occasions.js?v=53";
 
 const DAY = 86400000;
 // Set by artifact.html when the app runs inside a hosted viewer frame: no service worker,

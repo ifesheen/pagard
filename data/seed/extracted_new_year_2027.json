@@ -1,0 +1,58 @@
+{
+ "source_url": null,
+ "source_published": null,
+ "context_year": 1405,
+ "events": [
+  {
+   "title_fa": "جشن شب سال نو میلادی ۲۰۲۷ در غرب تهران",
+   "title_en": "New Year’s Eve celebration in western Tehran",
+   "type": "other",
+   "domain_hint": "experience",
+   "organizer": "بانک تور",
+   "venue_address": "غرب تهران، باغ‌عمارت؛ نشانی دقیق از برگزارکننده",
+   "date_start_iso": "2026-12-31",
+   "date_end_iso": "2026-12-31",
+   "start_time": "20:00",
+   "price": "paid",
+   "source_url": "https://t.me/irangardiii/7258",
+   "source_tier": 1,
+   "about_fa": "جشن شب سال نو با شام و پذیرایی، از ساعت ۲۰ تا نیمه‌شب. نشانی دقیق و ظرفیت را از برگزارکننده بپرسید.",
+   "about_en": "A New Year’s Eve gathering with dinner and refreshments, from 20:00 until midnight. Contact the organizer for the exact address and availability."
+  },
+  {
+   "title_fa": "ویژه‌برنامهٔ سال نو میلادی و کریسمس موزهٔ عروسک‌های ملل",
+   "title_en": "Gregorian New Year and Christmas with the International Dolls Museum",
+   "type": "workshop",
+   "domain_hint": "experience",
+   "organizer": "موزهٔ عروسک‌های ملل",
+   "venue_name_fa": "آموزشگاه آزاد هنرهای تجسمی بادبان",
+   "venue_name_en": "Badban Visual Arts School",
+   "venue_address": "تهران، میدان تجریش، خیابان دربندی (مقصودبیگ)، خیابان جلیل شهناز، نبش کوچهٔ سالور، آموزشگاه بادبان",
+   "date_start_iso": "2027-01-01",
+   "date_end_iso": "2027-01-01",
+   "start_time": "11:00",
+   "hours": "11:00 تا 17:00",
+   "source_url": "https://davvvat.ir/event/1266c34605/ویژه-برنامه-سال-نو-میلادی-و-جشن-کریسمس",
+   "source_tier": 2,
+   "about_fa": "برنامهٔ کودکان و نوجوانان ۵ تا ۷ و ۸ تا ۱۶ سال با قصه‌گویی، نمایش سایه، شکلات‌سازی و پخت شیرینی. شمارهٔ ثبت‌نام در صفحهٔ منبع آمده است.",
+   "about_en": "A program for ages 5–7 and 8–16 with stories, shadow theatre, chocolate-making and baking. Registration details are on the source page."
+  },
+  {
+   "title_fa": "مهمانی لباس مبدل و نمایش کودکانهٔ سال نو میلادی در خانهٔ روسی",
+   "title_en": "Gregorian New Year costume party and children’s play at the Russian House",
+   "type": "other",
+   "domain_hint": "experience",
+   "organizer": "خانهٔ روسی در تهران",
+   "venue_name_fa": "مرکز فرهنگی روسیه در تهران",
+   "venue_name_en": "Russian Cultural Centre in Tehran",
+   "venue_address": "تهران، مرکز فرهنگی روسیه",
+   "date_start_iso": "2026-12-24",
+   "date_end_iso": "2026-12-24",
+   "start_time": "15:00",
+   "source_url": "https://t.me/rossotrudnichestvo_in_iran/3791",
+   "source_tier": 1,
+   "about_fa": "جشن لباس مبدل برای کودکان ۶ تا ۱۲ سال همراه یک بزرگسال، با نمایش بر پایهٔ قصه‌های ایرانی و روسی و بازی‌های گروهی.",
+   "about_en": "A costume party for children aged 6–12 with an accompanying adult, featuring a play based on Iranian and Russian folk tales and group games."
+  }
+ ]
+}

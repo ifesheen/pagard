@@ -1,5 +1,13 @@
 {
  "events": {
+  "https://davvvat.ir/event/1266c34605/ویژه-برنامه-سال-نو-میلادی-و-جشن-کریسمس": {
+   "credit": "Living in Tehran (livingintehran.com)",
+   "kind": "collection",
+   "label_en": "Archive photo of the organizer’s collection",
+   "label_fa": "عکس آرشیوی مجموعهٔ برگزارکننده",
+   "page": "https://livingintehran.com/2019/10/16/international-dolls-museum-in-tehran/",
+   "src": "https://livingintehran.com/wp-content/uploads/2019/10/Dolls-Museum-Tehran1-jpg.webp"
+  },
   "https://galleryinfo.ir/Event/fa/21442": {
    "credit": "گالری‌اینفو (galleryinfo.ir)",
    "kind": "event",
@@ -535,6 +543,22 @@
    "label_fa": "تصویر منتشرشده برای رویداد",
    "page": "https://gusanarthouse.com/exhibitions/parizadegan/",
    "src": "https://gusanarthouse.com/assets/img/exhibitions/parizadegan/poster-720.jpg?v=1796206170"
+  },
+  "https://t.me/irangardiii/7258": {
+   "credit": "محمد برنو / آوش، CC BY 4.0 (commons.wikimedia.org)",
+   "kind": "context",
+   "label_en": "Archive photo of holiday decorations in Tehran",
+   "label_fa": "عکس آرشیوی تزئینات تعطیلات در تهران",
+   "page": "https://commons.wikimedia.org/wiki/File:Christmas_Eve_Atmosphere_-_Tehran_5_Avash.webp",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Christmas_Eve_Atmosphere_-_Tehran_5_Avash.webp"
+  },
+  "https://t.me/rossotrudnichestvo_in_iran/3791": {
+   "credit": "خانهٔ روسی در تهران (t.me)",
+   "kind": "event",
+   "label_en": "Image published for this event",
+   "label_fa": "تصویر منتشرشده برای رویداد",
+   "page": "https://t.me/rossotrudnichestvo_in_iran/3791",
+   "src": "https://cdn4.telesco.pe/file/a50yK7aTIqEu3Uo-rMTP3bXFqMyYlOuHh6_KRhNpcZmuyYXQysdYcnpUPyj9TOwz_0DZ-NnKDhKrxAsTmXC5CYDULBhOl7nSzjGFXUIRPlgnyiEb0RFv62LMkOdsBVQ_tjM0Xi4BWzr4TwwrfYK9NSgs8FU9jTKQ2EZCE53268ksUjI4smDL9YtA3ZQzotsYTmTas6abibn2wXHdbccaoDkrhqRBAdCnLAyR4IOgVM5GjDhS0SzAIqCNfyovKaa0fogymvjbxcGmCmBYkb45MaG_FZkGVNZEIB4If3twbA2bxpgxNk0clc1XvulVBquxJMP7VIrgQQAWR5vlYDTadA.jpg"
   },
   "https://t.me/tehrangrd/7895": {
    "credit": "تهران ایونت (t.me)",

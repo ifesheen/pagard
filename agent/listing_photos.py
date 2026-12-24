@@ -13,15 +13,19 @@ HOSTS = {
     "tmoca.com": "موزهٔ هنرهای معاصر تهران",
     "espinashotels.com": "هتل اسپیناس پالاس",
     "deyhouse.com": "خانه دی",
+    "livingintehran.com": "Living in Tehran",
 }
 TELEGRAM_ORGANIZERS = {
     "tehrangrd": "تهران ایونت",
     "welcometoneverland13": "نورلند",
+    "rossotrudnichestvo_in_iran": "خانهٔ روسی در تهران",
 }
 LABELS = {
     "event": ("تصویر منتشرشده برای رویداد", "Image published for this event"),
     "venue": ("عکس محل برگزاری", "Venue photograph"),
     "profile": ("تصویر معرفی مکان", "Venue profile image"),
+    "collection": ("عکس آرشیوی مجموعهٔ برگزارکننده", "Archive photo of the organizer’s collection"),
+    "context": ("عکس آرشیوی تزئینات تعطیلات در تهران", "Archive photo of holiday decorations in Tehran"),
 }
 IMAGE_PATH = re.compile(r"\.(?:jpe?g|png|webp|avif)$", re.I)
 
@@ -49,6 +53,12 @@ def remote_photo(src, page, kind):
         if kind != "event" or not post or not re.fullmatch(r"cdn\d+\.telesco\.pe", host) or not path.startswith("/file/"):
             return None
         credit = TELEGRAM_ORGANIZERS.get(post[1].lower())
+    elif origin == "commons.wikimedia.org":
+        if (kind != "context" or host != "upload.wikimedia.org"
+                or urlsplit(page).path != "/wiki/File:Christmas_Eve_Atmosphere_-_Tehran_5_Avash.webp"
+                or path != "/wikipedia/commons/9/99/Christmas_Eve_Atmosphere_-_Tehran_5_Avash.webp"):
+            return None
+        credit = "محمد برنو / آوش، CC BY 4.0"
     elif host not in ({origin, "zbcdn.cloud"} if origin == "tiwall.com" else {origin}):
         return None
     if not credit:

@@ -231,6 +231,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   gap: var(--space-8);
 }
 .occasion-christmas { --occasion-bg: var(--tone-blue-bg); --occasion-ink: var(--tone-blue-fg); }
+.occasion-new-year { --occasion-bg: var(--tone-amber-bg); --occasion-ink: var(--tone-amber-fg); }
 .occasion-nowruz { --occasion-bg: var(--tone-green-bg); --occasion-ink: var(--tone-green-fg); }
 .occasion-tile {
   display: flex; align-items: center; justify-content: space-between; gap: var(--space-12);

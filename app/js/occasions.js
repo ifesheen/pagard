@@ -4,6 +4,7 @@ const DAY = 86_400_000;
 
 const RULES = {
   christmas: /(?:^|[^\p{L}\p{N}])(?:کریسمس(?:ی)?|کرسمس(?:ی)?|جشن نوئل|christmas|xmas|x mas)(?=$|[^\p{L}\p{N}])/u,
+  "new-year": /(?:^|[^\p{L}\p{N}])(?:سال نو(?:ی)? میلادی|سال جدید میلادی|(?:gregorian )?new year(?:['’]s)? (?:eve|day|celebration|party)|gregorian new year)(?=$|[^\p{L}\p{N}])/u,
   nowruz: /(?:^|[^\p{L}\p{N}])(?:نوروز(?:ی)?|nowruz|nowrooz|norouz|norooz|navruz)(?=$|[^\p{L}\p{N}])/u,
 };
 
@@ -21,11 +22,13 @@ export function eventOccasions(event) {
 }
 
 function inSeason(slug, now) {
-  if (slug === "christmas") {
+  if (slug === "christmas" || slug === "new-year") {
     const time = tehranClock(now);
     const month = time.getUTCMonth();
     const day = time.getUTCDate();
-    return (month === 11 && day >= 17) || (month === 0 && day <= 3);
+    const firstDay = slug === "christmas" ? 17 : 24;
+    const lastDay = slug === "christmas" ? 3 : 7;
+    return (month === 11 && day >= firstDay) || (month === 0 && day <= lastDay);
   }
   const { jm, jd } = jalaliOf(now);
   return (jm === 12 && jd >= 20) || (jm === 1 && jd <= 13);
