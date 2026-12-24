@@ -1,12 +1,12 @@
 {
  "events": {
   "https://davvvat.ir/event/1266c34605/ویژه-برنامه-سال-نو-میلادی-و-جشن-کریسمس": {
-   "credit": "Living in Tehran (livingintehran.com)",
-   "kind": "collection",
-   "label_en": "Archive photo of the organizer’s collection",
-   "label_fa": "عکس آرشیوی مجموعهٔ برگزارکننده",
-   "page": "https://livingintehran.com/2019/10/16/international-dolls-museum-in-tehran/",
-   "src": "https://livingintehran.com/wp-content/uploads/2019/10/Dolls-Museum-Tehran1-jpg.webp"
+   "credit": "دعوت (davvvat.ir)",
+   "kind": "event",
+   "label_en": "Image published for this event",
+   "label_fa": "تصویر منتشرشده برای رویداد",
+   "page": "https://davvvat.ir/event/1266c34605/ویژه-برنامه-سال-نو-میلادی-و-جشن-کریسمس",
+   "src": "https://davvvat-dastyar-pjkyk.hs3.ir/dvvvt-img/tg-8259287050-1798110849277.webp"
   },
   "https://galleryinfo.ir/Event/fa/21442": {
    "credit": "گالری‌اینفو (galleryinfo.ir)",

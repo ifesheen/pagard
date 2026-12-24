@@ -14,6 +14,7 @@ HOSTS = {
     "espinashotels.com": "هتل اسپیناس پالاس",
     "deyhouse.com": "خانه دی",
     "livingintehran.com": "Living in Tehran",
+    "davvvat.ir": "دعوت",
 }
 TELEGRAM_ORGANIZERS = {
     "tehrangrd": "تهران ایونت",
@@ -53,6 +54,11 @@ def remote_photo(src, page, kind):
         if kind != "event" or not post or not re.fullmatch(r"cdn\d+\.telesco\.pe", host) or not path.startswith("/file/"):
             return None
         credit = TELEGRAM_ORGANIZERS.get(post[1].lower())
+    elif origin == "davvvat.ir":
+        if (kind != "event" or host != "davvvat-dastyar-pjkyk.hs3.ir"
+                or not re.fullmatch(r"/event/[0-9a-f]{10}/[^/]+/?", urlsplit(page).path)
+                or not re.fullmatch(r"/dvvvt-img/tg-\d+-\d+\.webp", path)):
+            return None
     elif origin == "commons.wikimedia.org":
         if (kind != "context" or host != "upload.wikimedia.org"
                 or urlsplit(page).path != "/wiki/File:Christmas_Eve_Atmosphere_-_Tehran_5_Avash.webp"
