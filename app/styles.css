@@ -230,7 +230,6 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
   gap: var(--space-8);
 }
-.occasion-yalda { --occasion-bg: var(--tone-coral-bg); --occasion-ink: var(--tone-coral-fg); }
 .occasion-christmas { --occasion-bg: var(--tone-blue-bg); --occasion-ink: var(--tone-blue-fg); }
 .occasion-nowruz { --occasion-bg: var(--tone-green-bg); --occasion-ink: var(--tone-green-fg); }
 .occasion-tile {

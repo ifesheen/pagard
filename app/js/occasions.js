@@ -3,7 +3,6 @@ import { jalaliOf, tehranClock } from "./jalali.js";
 const DAY = 86_400_000;
 
 const RULES = {
-  yalda: /(?:^|[^\p{L}\p{N}])(?:یلدا(?:یی)?|شب چله|جشن چله|yalda)(?=$|[^\p{L}\p{N}])/u,
   christmas: /(?:^|[^\p{L}\p{N}])(?:کریسمس(?:ی)?|کرسمس(?:ی)?|جشن نوئل|christmas|xmas|x mas)(?=$|[^\p{L}\p{N}])/u,
   nowruz: /(?:^|[^\p{L}\p{N}])(?:نوروز(?:ی)?|nowruz|nowrooz|norouz|norooz|navruz)(?=$|[^\p{L}\p{N}])/u,
 };
@@ -29,7 +28,6 @@ function inSeason(slug, now) {
     return (month === 11 && day >= 17) || (month === 0 && day <= 3);
   }
   const { jm, jd } = jalaliOf(now);
-  if (slug === "yalda") return (jm === 9 && jd >= 20) || (jm === 10 && jd <= 4);
   return (jm === 12 && jd >= 20) || (jm === 1 && jd <= 13);
 }
 

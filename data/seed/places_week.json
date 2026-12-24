@@ -1501,6 +1501,60 @@
     "https://www.tiwall.com/"
    ],
    "match": []
+  },
+  {
+   "id": "gi-61",
+   "name_fa": "گالری ویستا پلاس",
+   "name_en": null,
+   "kind": "gallery",
+   "area_fa": "مطهری",
+   "address": "خیابان مطهری، خیابان میرعماد، کوچه دوازدهم، پلاک 11",
+   "geo": {
+    "lat": 35.7287266,
+    "lon": 51.4268807,
+    "precision": "exact",
+    "via": "Gallery Info"
+   },
+   "sources": [
+    "https://galleryinfo.ir/Gallery/fa/61"
+   ],
+   "match": []
+  },
+  {
+   "id": "gi-390",
+   "name_fa": "گالری باغ موزه هنر ایرانی",
+   "name_en": null,
+   "kind": "gallery",
+   "area_fa": "ولیعصر",
+   "address": "خیابان ولیعصر، بالاتر از پارک‌وی، خیابان فیاضی، خیابان بوسنی هرزگوین، سه‌راه دکتر حسابی",
+   "geo": {
+    "lat": 35.7989962,
+    "lon": 51.4244596,
+    "precision": "exact",
+    "via": "Gallery Info"
+   },
+   "sources": [
+    "https://galleryinfo.ir/Gallery/fa/390"
+   ],
+   "match": []
+  },
+  {
+   "id": "gi-176",
+   "name_fa": "گالری خانه هنرمندان ایران پاییز",
+   "name_en": null,
+   "kind": "gallery",
+   "area_fa": "طا‌لقانی",
+   "address": "خیابان طا‌لقانی، خیابان موسوی شمالی(فرصت)، ضلع جنوبی باغ هنر،خانه‌ی هنرمندان ایران",
+   "geo": {
+    "lat": 35.7093776,
+    "lon": 51.4203861,
+    "precision": "exact",
+    "via": "Gallery Info"
+   },
+   "sources": [
+    "https://galleryinfo.ir/Gallery/fa/176"
+   ],
+   "match": []
   }
  ]
 }

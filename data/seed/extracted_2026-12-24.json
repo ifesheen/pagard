@@ -1,0 +1,200 @@
+{
+ "source_url": "https://galleryinfo.ir/",
+ "source_published": null,
+ "context_year": 1405,
+ "events": [
+  {
+   "title_fa": "خانه‌ی عروسک",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "participants": [
+    "فروغ فروغی"
+   ],
+   "venue_name_fa": "گالری کارشیو",
+   "venue_address": "تهران، خیابان کریمخان، زیر پل کریمخان، خیابان سنایی، میدان سنایی، کوچه دوازدهم، پلاک ۱۳",
+   "date_start_iso": "2026-12-25",
+   "date_end_iso": "2027-01-04",
+   "source_url": "https://galleryinfo.ir/Event/fa/21771",
+   "source_tier": 2,
+   "hours": "16 - 20",
+   "closed_days": [
+    "شنبه"
+   ]
+  },
+  {
+   "title_fa": "بازتاب؛ آینه در هنر معاصر ایران",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "participants": [],
+   "venue_name_fa": "گالری ثالث",
+   "venue_address": "کریم خان زند بین ایرانشهر و ماهشهر شماره١٤٨",
+   "date_start_iso": "2026-12-25",
+   "date_end_iso": "2027-01-05",
+   "source_url": "https://galleryinfo.ir/Event/fa/21772",
+   "source_tier": 2,
+   "hours": "10 - 21",
+   "closed_days": []
+  },
+  {
+   "title_fa": "۲۰ سال پس از او ؛ نگاهی به آثار ایرج زند",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "participants": [
+    "ایرج زند"
+   ],
+   "venue_name_fa": "نگارخانه هور",
+   "venue_address": "خیابان مطهری، خیابان میرزای شیرازی شمالی، کوچه نعیمی، شماره ۱۲",
+   "date_start_iso": "2026-12-25",
+   "date_end_iso": "2027-01-18",
+   "source_url": "https://galleryinfo.ir/Event/fa/21775",
+   "source_tier": 2,
+   "hours": "15 - 20",
+   "closed_days": [
+    "شنبه"
+   ]
+  },
+  {
+   "title_fa": "مشق طبیعت",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "participants": [
+    "رویا نجف زاده"
+   ],
+   "venue_name_fa": "گالری ویستا",
+   "venue_address": "خیابان مطهری، خیابان میرعماد، کوچه دوازدهم، پلاک 11",
+   "date_start_iso": "2026-12-25",
+   "date_end_iso": "2027-01-04",
+   "source_url": "https://galleryinfo.ir/Event/fa/21773",
+   "source_tier": 2,
+   "hours": "16 - 19",
+   "closed_days": [
+    "شنبه"
+   ]
+  },
+  {
+   "title_fa": "درخت",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "participants": [],
+   "venue_name_fa": "گالری کاما",
+   "venue_address": "جردن ،خیابان دیدار شمالی  کوچه کیش شرقی پلاک ۲۰ ،طبقه اول",
+   "date_start_iso": "2026-12-25",
+   "date_end_iso": "2027-01-05",
+   "source_url": "https://galleryinfo.ir/Event/fa/21774",
+   "source_tier": 2,
+   "hours": "16 - 20",
+   "closed_days": [
+    "شنبه"
+   ]
+  },
+  {
+   "title_fa": "یک تمرین ساده",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "participants": [],
+   "venue_name_fa": "گالری عصر",
+   "venue_address": "میرزای شیرازی شمالی، خیابان دلاویز، پلاک ۱۸",
+   "date_start_iso": "2026-12-25",
+   "date_end_iso": "2027-01-04",
+   "source_url": "https://galleryinfo.ir/Event/fa/21780",
+   "source_tier": 2,
+   "hours": "16 - 20",
+   "closed_days": [
+    "شنبه"
+   ]
+  },
+  {
+   "title_fa": "انگاره‌ی انکار",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "participants": [
+    "فروغ رحیمی مقدم"
+   ],
+   "venue_name_fa": "نگارخانه آریا",
+   "venue_address": "خیابان ولیعصر، بالاتر از سه راه عباس آباد، کوی زرین، پلاک 10",
+   "date_start_iso": "2026-12-25",
+   "date_end_iso": "2027-01-05",
+   "source_url": "https://galleryinfo.ir/Event/fa/21770",
+   "source_tier": 2,
+   "hours": "16 - 20",
+   "closed_days": [
+    "شنبه"
+   ]
+  },
+  {
+   "title_fa": "آفانیوس",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "participants": [
+    "هانی نجم"
+   ],
+   "venue_name_fa": "گالری ویستا پلاس",
+   "venue_address": "خیابان مطهری، خیابان میرعماد، کوچه دوازدهم، پلاک 11",
+   "date_start_iso": "2026-12-25",
+   "date_end_iso": "2027-01-01",
+   "source_url": "https://galleryinfo.ir/Event/fa/21776",
+   "source_tier": 2,
+   "hours": "16 - 19",
+   "closed_days": [
+    "شنبه"
+   ]
+  },
+  {
+   "title_fa": "چارچوب",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "participants": [],
+   "venue_name_fa": "گالری باغ موزه هنر ایرانی",
+   "venue_address": "خیابان ولیعصر، بالاتر از پارک‌وی، خیابان فیاضی، خیابان بوسنی هرزگوین، سه‌راه دکتر حسابی",
+   "date_start_iso": "2026-12-25",
+   "date_end_iso": "2026-12-30",
+   "source_url": "https://galleryinfo.ir/Event/fa/21782",
+   "source_tier": 2,
+   "hours": "11 - 18",
+   "closed_days": []
+  },
+  {
+   "title_fa": "خلسه قلم",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "participants": [],
+   "venue_name_fa": "گالری خانه هنرمندان ایران پاییز",
+   "venue_address": "خیابان طا‌لقانی، خیابان موسوی شمالی(فرصت)، ضلع جنوبی باغ هنر،خانه‌ی هنرمندان ایران",
+   "date_start_iso": "2026-12-24",
+   "date_end_iso": "2027-01-01",
+   "source_url": "https://galleryinfo.ir/Event/fa/21783",
+   "source_tier": 2,
+   "hours": "14 - 21",
+   "closed_days": [
+    "شنبه"
+   ]
+  },
+  {
+   "title_fa": "نور فراتر از روشنایی",
+   "type": "exhibition",
+   "domain_hint": "visual_art",
+   "disciplines": [],
+   "participants": [],
+   "venue_name_fa": "گالری میرانا",
+   "venue_address": "جردن خیابان دریابندری (ارمغان غربی)، پلاک ۱۳",
+   "date_start_iso": "2026-12-25",
+   "date_end_iso": "2026-12-30",
+   "source_url": "https://galleryinfo.ir/Event/fa/21778",
+   "source_tier": 2,
+   "hours": "15 - 19",
+   "closed_days": [
+    "شنبه"
+   ]
+  }
+ ]
+}
